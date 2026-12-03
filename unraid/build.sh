@@ -10,7 +10,7 @@ TEMPLATE_DIR="${TEMPLATE_DIR:-/boot/config/plugins/dockerMan/templates-user}"
 TEMPLATE="$TEMPLATE_DIR/my-lernwelt.xml"
 NAME=lernwelt
 # Gleicher Name wie das Image aus der GitHub Container Registry, damit Template und Container passen
-IMAGE=ghcr.io/nilsgaertner/lernwelt:latest
+IMAGE=ghcr.io/gaertnernils/lernwelt:latest
 
 manual_steps() {
   echo "Bitte von Hand aktualisieren:"
@@ -91,6 +91,10 @@ elif grep -q '<Repository>lernwelt</Repository>' "$TEMPLATE"; then
   # Älteres Template mit dem nur lokal gebauten Image: auf das Image von GitHub umstellen
   sed -i "s#<Repository>lernwelt</Repository>#<Repository>$IMAGE</Repository>#" "$TEMPLATE"
   echo "==> Template auf $IMAGE umgestellt"
+elif grep -q '<Repository>ghcr.io/nilsgaertner/lernwelt' "$TEMPLATE"; then
+  # Template mit dem Image vom alten GitHub-Account: auf den neuen Ort umstellen
+  sed -i "s#ghcr.io/nilsgaertner/lernwelt:latest#$IMAGE#; s#github.com/NilsGaertner/#github.com/GaertnerNils/#g; s#githubusercontent.com/NilsGaertner/#githubusercontent.com/GaertnerNils/#g" "$TEMPLATE"
+  echo "==> Template auf $IMAGE umgestellt (GitHub-Account umgezogen)"
 fi
 
 if ! docker container inspect "$NAME" >/dev/null 2>&1; then

@@ -301,14 +301,14 @@ Das **Fahrtenbuch** listet jede abgeschlossene Fahrt aller Kinder: Uhrzeit, Stat
 
 ## Installation auf Unraid
 
-Das Image wird bei jedem Push auf `main` automatisch von GitHub gebaut und als `ghcr.io/nilsgaertner/lernwelt:latest` veröffentlicht. Auf dem Server musst du nichts bauen.
+Das Image wird bei jedem Push auf `main` automatisch von GitHub gebaut und als `ghcr.io/gaertnernils/lernwelt:latest` veröffentlicht. Auf dem Server musst du nichts bauen.
 
 ### 1. Template holen
 
 Im Unraid-Terminal (Symbol `>_` oben rechts):
 ```bash
 wget -O /boot/config/plugins/dockerMan/templates-user/my-lernwelt.xml \
-  https://raw.githubusercontent.com/NilsGaertner/lernwelt/main/unraid/lernwelt.xml
+  https://raw.githubusercontent.com/GaertnerNils/lernwelt/main/unraid/lernwelt.xml
 ```
 
 ### 2. Container in Unraid anlegen
@@ -359,7 +359,7 @@ Fortschritt, Sterne und Einstellungen liegen in `appdata/lernwelt/data` und blei
 Hast du die Lernwelt früher mit `build.sh` gebaut, steht im Container noch das Image `lernwelt`. Einmal umstellen:
 
 1. **Docker** → auf **lernwelt** klicken → **Edit**.
-2. Bei **Repository** `ghcr.io/nilsgaertner/lernwelt:latest` eintragen → **Apply**.
+2. Bei **Repository** `ghcr.io/gaertnernils/lernwelt:latest` eintragen → **Apply**.
 
 Einstellungen und Daten bleiben erhalten. Danach kommen Updates wie oben beschrieben. Das alte Image kannst du danach im Terminal mit `docker rmi lernwelt` entfernen.
 
@@ -368,10 +368,10 @@ Einstellungen und Daten bleiben erhalten. Danach kommen Updates wie oben beschri
 Falls GitHub einmal nicht erreichbar ist oder du eine Version testen willst, die noch nicht auf `main` liegt, kannst du das Image auch auf dem Server bauen:
 
 ```bash
-git clone https://github.com/NilsGaertner/lernwelt.git /mnt/user/appdata/lernwelt/app   # nur beim ersten Mal
+git clone https://github.com/GaertnerNils/lernwelt.git /mnt/user/appdata/lernwelt/app   # nur beim ersten Mal
 bash /mnt/user/appdata/lernwelt/app/unraid/build.sh
 ```
-Das Skript holt die neueste Version, baut das Image unter demselben Namen (`ghcr.io/nilsgaertner/lernwelt:latest`) und stellt den laufenden Container gleich darauf um. Port, Datenordner und die übrigen Einstellungen bleiben erhalten. Startet die neue Version nicht, stellt es automatisch die alte wieder her. Ein älteres Template stellt es dabei auch gleich auf das Image von GitHub um.
+Das Skript holt die neueste Version, baut das Image unter demselben Namen (`ghcr.io/gaertnernils/lernwelt:latest`) und stellt den laufenden Container gleich darauf um. Port, Datenordner und die übrigen Einstellungen bleiben erhalten. Startet die neue Version nicht, stellt es automatisch die alte wieder her. Ein älteres Template stellt es dabei auch gleich auf das Image von GitHub um.
 
 Mit **Force Update** in der Docker-Liste kommst du danach wieder auf die Version von GitHub.
 

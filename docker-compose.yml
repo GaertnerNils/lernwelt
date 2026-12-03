@@ -1,7 +1,7 @@
 services:
   lernwelt:
     # Fertiges Image von GitHub. Update: docker compose pull && docker compose up -d
-    image: ghcr.io/nilsgaertner/lernwelt:latest
+    image: ghcr.io/gaertnernils/lernwelt:latest
     # Stattdessen selbst bauen: die nächste Zeile einkommentieren und docker compose up -d --build
     # build: .
     container_name: lernwelt

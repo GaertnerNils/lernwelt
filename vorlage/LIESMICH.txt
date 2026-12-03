@@ -50,7 +50,7 @@ Notepad++ zeigt Tippfehler an. Speichern als UTF-8.
 Alle Felder (Wortlisten, Auswahl, Eintippen, Satz bauen, Merke-Seite,
 Blitzrunden, Mathe-Generatoren) erklärt die Anleitung im Abschnitt
 "Inhalte ändern und erweitern":
-https://github.com/NilsGaertner/lernwelt#inhalte-ändern-und-erweitern
+https://github.com/GaertnerNils/lernwelt#inhalte-ändern-und-erweitern
 
 Mathe-Stationen mit "generator" (z. B. schriftlich rechnen) funktionieren
 auch hier: die Station aus _mitgeliefert/mathe kopieren und die Zahlen in

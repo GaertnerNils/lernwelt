@@ -1,19 +1,19 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>lernwelt</Name>
-  <Repository>ghcr.io/nilsgaertner/lernwelt:latest</Repository>
-  <Registry>https://github.com/NilsGaertner/lernwelt/pkgs/container/lernwelt</Registry>
+  <Repository>ghcr.io/gaertnernils/lernwelt:latest</Repository>
+  <Registry>https://github.com/GaertnerNils/lernwelt/pkgs/container/lernwelt</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/NilsGaertner/lernwelt</Support>
-  <Project>https://github.com/NilsGaertner/lernwelt</Project>
+  <Support>https://github.com/GaertnerNils/lernwelt</Support>
+  <Project>https://github.com/GaertnerNils/lernwelt</Project>
   <Overview>Lernwelt: Übungen fürs Heimnetz. Das Kind sammelt Sterne und Abzeichen und tauscht die Sterne gegen Medienzeit, die Eltern im Elternbereich bestätigen. Neue Versionen erscheinen in der Docker-Liste als Update.</Overview>
   <Category>Tools: Other:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
   <TemplateURL/>
-  <Icon>https://raw.githubusercontent.com/NilsGaertner/lernwelt/main/public/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/GaertnerNils/lernwelt/main/public/icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

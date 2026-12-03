@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  IMAGE: ghcr.io/nilsgaertner/lernwelt
+  IMAGE: ghcr.io/gaertnernils/lernwelt
 
 jobs:
   build:
