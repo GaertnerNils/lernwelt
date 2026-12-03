@@ -1,0 +1,56 @@
+{
+  "id": "buch-apostroph",
+  "line": "buch",
+  "order": 2,
+  "title": "Mum's or Mums'?",
+  "subtitle": "Wohin kommt der Apostroph? Und: its oder it's?",
+  "icon": "✏️",
+  "card": "Merke: Bei **einem** Besitzer kommt **'s** dran (the boy's ball). Endet der Plural auf -s, nur der Apostroph (the boys' balls).",
+  "explain": [
+    { "p": "Wenn etwas jemandem gehört, benutzt du den **s-Genitiv**. Anders als im Deutschen steht im Englischen ein **Apostroph**." },
+    { "ex": [
+      ["Lily's best friend", "Lilys beste Freundin"],
+      ["Noah is in Mr Lee's class.", "Noah ist in Mr Lees Klasse."],
+      ["This is Mr Jones' book.", "Das ist Mr Jones' Buch."],
+      ["the boys' chairs", "die Stühle der Jungen"],
+      ["I'm at the Adebayos' house.", "Ich bin bei den Adebayos."]
+    ] },
+    { "table": { "head": ["", "so geht's", "Beispiel"], "rows": [
+      ["**ein** Besitzer", "**'s** anhängen", "the girl's bedroom (ein Mädchen)"],
+      ["Plural auf **-s**", "nur **'** anhängen", "the girls' bedroom (mehrere Mädchen)"]
+    ] } },
+    { "tip": "Erst überlegen: **Wie viele** Besitzer sind es? the girl**'s** = ein Mädchen, the girl**s'** = mehrere Mädchen. Hören kann man den Unterschied nicht, nur sehen." },
+    { "p": "**its oder it's?** Das sieht fast gleich aus, bedeutet aber etwas ganz anderes:" },
+    { "ex": [
+      ["The cat plays with its ball.", "Die Katze spielt mit ihrem Ball. – its = sein/ihr"],
+      ["It's a nice ball.", "Das ist ein schöner Ball. – it's = it is"]
+    ] },
+    { "tip": "Test: Kannst du **it is** einsetzen? Dann schreib **it's**. Sonst **its** – ohne Apostroph." },
+    { "table": { "head": ["Person", "Begleiter", "Beispiel"], "rows": [
+      ["I", "**my**", "my ball"], ["you", "**your**", "your ball"], ["he", "**his**", "his ball"], ["she", "**her**", "her ball"],
+      ["it", "**its**", "its ball"], ["we", "**our**", "our ball"], ["you", "**your**", "your ball"], ["they", "**their**", "their ball"]
+    ] } }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Grandma Linda is ___.", "de": "Oma Linda ist Mamas Mutter.", "options": ["Mum's mother", "Mums' mother", "Mums mother's"], "answer": "Mum's mother", "explain": "Es gibt **eine** Mama: Mum**'s** mother." },
+    { "type": "choice", "q": "The pictures are ___.", "de": "Die Bilder sind Roberts Bilder.", "options": ["Robert's pictures", "Roberts' pictures", "Roberts picture's"], "answer": "Robert's pictures", "explain": "Ein Besitzer (Robert): Robert**'s**. Die Bilder sind einfach nur Plural – ohne Apostroph." },
+    { "type": "choice", "q": "My chair is next to ___.", "de": "Mein Stuhl steht neben den Stühlen der Jungen.", "options": ["the boys' chairs", "the boy's chairs", "the boys chair's"], "answer": "the boys' chairs", "explain": "Mehrere Jungen (boys, Plural auf -s): nur der Apostroph – the boy**s'** chairs." },
+    { "type": "choice", "q": "I like my ___.", "de": "Ich mag das Haus meiner Großeltern.", "options": ["grandparents' house", "grandparent's house's", "grandparents houses"], "answer": "grandparents' house", "explain": "grandparents ist Plural auf -s, also nur ein Apostroph: grandparent**s'** house." },
+    { "type": "choice", "q": "___ is upstairs.", "de": "Das Zimmer des Mädchens ist oben. (ein Mädchen)", "options": ["The girl's bedroom", "The girls' bedroom", "The girls bedroom"], "answer": "The girl's bedroom", "explain": "**Ein** Mädchen: the girl**'s** bedroom." },
+    { "type": "choice", "q": "___ is upstairs.", "de": "Das Zimmer der Mädchen ist oben. (zwei Mädchen)", "options": ["The girls' bedroom", "The girl's bedroom", "The girls bedroom"], "answer": "The girls' bedroom", "explain": "**Zwei** Mädchen, Plural auf -s: the girl**s'** bedroom." },
+    { "type": "choice", "q": "The ___ shirts are blue.", "de": "Die Trikots der Spieler sind blau. (die ganze Mannschaft)", "options": ["players'", "player's", "players"], "answer": "players'", "explain": "Viele Spieler (players) – Plural auf -s, also nur der Apostroph: the player**s'** shirts." },
+    { "type": "choice", "q": "This is ___ diamond pickaxe.", "de": "Das ist Steves Diamantspitzhacke.", "options": ["Steve's", "Steves'", "Steves"], "answer": "Steve's", "explain": "Ein Besitzer: Steve**'s**." },
+    { "type": "input", "q": "This is ___ bike. (Tom)", "de": "Das ist Toms Fahrrad.", "answer": "Tom's", "explain": "Ein Besitzer: Tom**'s** – mit Apostroph." },
+    { "type": "input", "q": "I'm at the ___ house. (the Smiths)", "de": "Ich bin bei den Smiths zu Hause.", "answer": "Smiths'", "explain": "Die ganze Familie Smith (Plural auf -s): nur der Apostroph – the Smith**s'** house." },
+    { "type": "choice", "q": "The dog is hungry. ___ bowl is empty.", "de": "Der Hund hat Hunger. Sein Napf ist leer.", "options": ["Its", "It's"], "answer": "Its", "explain": "Hier geht nicht „It is bowl“. Gemeint ist **sein** Napf: **its** – ohne Apostroph." },
+    { "type": "choice", "q": "Look at the creeper! ___ green.", "de": "Schau dir den Creeper an! Er ist grün.", "options": ["It's", "Its"], "answer": "It's", "explain": "Hier passt **it is**: It is green. Also **it's**." },
+    { "type": "choice", "q": "The parrot is red and yellow. I like ___ colours.", "de": "Der Papagei ist rot und gelb. Ich mag seine Farben.", "options": ["its", "it's", "their"], "answer": "its", "explain": "Die Farben **des Papageis** – ein Tier, also **its**." },
+    { "type": "choice", "q": "Dan and Kevin are brothers. ___ room is big.", "de": "Dan und Kevin sind Brüder. Ihr Zimmer ist groß.", "options": ["Their", "Her", "His", "There"], "answer": "Their", "explain": "Dan **und** Kevin = they → **their**. (there heißt „dort“.)" },
+    { "type": "choice", "task": "Wem gehört es?", "q": "you and Ella / house", "options": ["your house", "our house", "their house", "her house"], "answer": "your house", "speak": false, "explain": "Du und Ella = ihr = **you** → **your** house." },
+    { "type": "choice", "task": "Wem gehört es?", "q": "you and I / dog", "options": ["our dog", "your dog", "their dog", "my dog"], "answer": "our dog", "speak": false, "explain": "Du und ich = wir = **we** → **our** dog." },
+    { "type": "choice", "task": "Wem gehört es?", "q": "Mum and Dad / room", "options": ["their room", "his room", "her room", "our room"], "answer": "their room", "speak": false, "explain": "Mum und Dad = they → **their** room." },
+    { "type": "choice", "task": "Wem gehört es?", "q": "Mary / exercise book", "options": ["her exercise book", "his exercise book", "its exercise book", "their exercise book"], "answer": "her exercise book", "speak": false, "explain": "Mary = she → **her** exercise book." },
+    { "type": "order", "de": "Ich bin im Haus meiner Großeltern.", "answer": "I'm at my grandparents' house.", "accept": ["I am at my grandparents' house."], "explain": "grandparents endet auf -s: nur der Apostroph." },
+    { "type": "order", "de": "Die Katze spielt mit ihrem Ball.", "answer": "The cat plays with its ball.", "explain": "Gehört der Ball der Katze: **its** ball – ohne Apostroph." }
+  ]
+}

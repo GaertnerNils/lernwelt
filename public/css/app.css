@@ -530,9 +530,10 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
 .geo-map .bg { fill: var(--paper-2); }
 .geo-map .body { fill: var(--bone-body); }
 .geo-map .bone { fill: var(--bone); }
+.geo-map .hoof { fill: var(--ink-2); } /* Hufe (Rind) */
 .geo-map .tooth { fill: var(--tooth); stroke: var(--tooth-edge); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.geo-map.colored .area.show :is(.bone, .tooth) { fill: inherit; }
-.geo-map .area.mark :is(.bone, .tooth) { fill: var(--focus); } /* Linienfarbe wäre auf Beige oft zu blass */
+.geo-map.colored .area.show :is(.bone, .tooth, .hoof) { fill: inherit; }
+.geo-map .area.mark :is(.bone, .tooth, .hoof) { fill: var(--focus); } /* Linienfarbe wäre auf Beige oft zu blass */
 .geo-map .labels { display: none; }
 .geo-map.colored .labels { display: inline; }
 .geo-map .leader { stroke: var(--ink-2); stroke-width: 2; }

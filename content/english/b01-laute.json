@@ -1,0 +1,55 @@
+{
+  "id": "buch-laute",
+  "line": "buch",
+  "order": 1,
+  "title": "Snake or bee?",
+  "subtitle": "Wie klingt das Plural-s? Und: a oder an?",
+  "icon": "🐝",
+  "card": "Merke: Das Plural-s zischt wie eine Schlange [s], summt wie eine Biene [z] oder bekommt eine eigene Silbe [ɪz].",
+  "explain": [
+    { "p": "Für den Plural hängst du meist ein **-s** an: one house – two house**s**. Wie das -s **klingt**, entscheidet der **letzte Laut** des Wortes." },
+    { "table": { "head": ["Laut", "wann?", "Beispiele"], "rows": [
+      ["**[s]** 🐍 zischt wie eine Schlange", "nach stimmlosen Lauten wie [t], [p], [k]", "tablets, students, books, bikes, cups"],
+      ["**[z]** 🐝 summt wie eine Biene", "nach Vokalen und stimmhaften Lauten wie [b], [d], [g], [l], [m], [n]", "bags, rooms, boys, trees, pens, words"],
+      ["**[ɪz]** eine Silbe mehr", "nach Zischlauten wie [s], [z], [ʃ], [tʃ], [dʒ]", "classes, boxes, houses, places, sandwiches"]
+    ] } },
+    { "tip": "Trick: Leg die Hand an deinen Hals und sag das Wort. **Summt** es beim letzten Laut? Dann summt auch das -s: [z]." },
+    { "tip": "Nach Zischlauten hängst du **-es** an: box → box**es**, class → class**es**, sandwich → sandwich**es**. Endet das Wort schon auf **-e** (house, place), reicht ein **-s**." },
+    { "p": "**a oder an?** Es zählt der erste **Laut**, nicht der erste Buchstabe. Vor einem Konsonant-Laut steht **a**, vor einem Vokal-Laut **an**." },
+    { "ex": [
+      ["a uniform", "eine Uniform – klingt vorne wie „ju…“, also ein Konsonant-Laut"],
+      ["an umbrella", "ein Regenschirm – klingt wie „a…“"],
+      ["a house", "ein Haus – das h hört man"],
+      ["an hour", "eine Stunde – das h ist stumm: „auer“"],
+      ["an old house", "ein altes Haus"],
+      ["a new house", "ein neues Haus"]
+    ] },
+    { "tip": "Steht ein Adjektiv davor, zählt **dessen** erster Laut: **an** old house, aber **a** new house." }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **bags**", "audio": "bags", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[z] 🐝", "explain": "bag endet auf **[g]** – das summt. Also summt auch das -s: [z]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "three **books**", "audio": "books", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[s] 🐍", "explain": "book endet auf **[k]** – das ist stimmlos. Das -s zischt: [s]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **boxes**", "audio": "boxes", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[ɪz]", "explain": "box endet auf **[ks]**, einen Zischlaut. Dann bekommt das Wort eine Silbe mehr: box-**es**." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "four **chairs**", "audio": "chairs", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[z] 🐝", "explain": "chair endet auf einem Vokal-Laut (das r spricht man im britischen Englisch kaum). Nach Vokalen summt das -s: [z]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "five **rabbits**", "audio": "rabbits", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[s] 🐍", "explain": "rabbit endet auf **[t]** – stimmlos. Also [s]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **sandwiches**", "audio": "sandwiches", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[ɪz]", "explain": "sandwich endet auf **[tʃ]**, einen Zischlaut. Darum: sandwich-**es** mit einer Silbe mehr." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "three **pencils**", "audio": "pencils", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[z] 🐝", "explain": "pencil endet auf **[l]** – das summt. Also [z]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **desks**", "audio": "desks", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[s] 🐍", "explain": "desk endet auf **[k]** – stimmlos. Also [s]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "many **places**", "audio": "places", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[ɪz]", "explain": "place endet auf dem Laut **[s]** – ein Zischlaut. Das e ist schon da, du hängst nur -s an. Gesprochen: plac-**es** [ɪz]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **teachers**", "audio": "teachers", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[z] 🐝", "explain": "teacher endet auf einem Vokal-Laut [ə]. Nach Vokalen summt das -s: [z]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "three **clocks**", "audio": "clocks", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[s] 🐍", "explain": "clock endet auf **[k]** – stimmlos. Also [s]." },
+    { "type": "choice", "task": "Wie klingt das -s hier?", "q": "two **languages**", "audio": "languages", "options": ["[s] 🐍", "[z] 🐝", "[ɪz]"], "answer": "[ɪz]", "explain": "language endet auf **[dʒ]** wie in „Dschungel“ – ein Zischlaut. Also [ɪz]." },
+    { "type": "choice", "task": "Bei welchem Plural hörst du eine Silbe mehr – [ɪz]?", "q": "Welches Wort?", "options": ["classes", "bikes", "flowers", "days"], "answer": "classes", "speak": false, "explain": "class endet auf **[s]**, einem Zischlaut. bikes [s], flowers [z] und days [z] bleiben gleich lang." },
+    { "type": "choice", "task": "Bei welchem Plural hörst du eine Silbe mehr – [ɪz]?", "q": "Welches Wort?", "options": ["exercises", "poems", "things", "skateboards"], "answer": "exercises", "speak": false, "explain": "exercise endet auf **[z]**, einem Zischlaut. Darum: exercis-**es** [ɪz]." },
+    { "type": "input", "q": "one box – two ___", "answer": "boxes", "explain": "Nach x (einem Zischlaut) hängst du **-es** an: box**es**." },
+    { "type": "input", "q": "one class – two ___", "answer": "classes", "explain": "Nach s hängst du **-es** an: class**es**." },
+    { "type": "input", "q": "one sandwich – two ___", "answer": "sandwiches", "explain": "Nach ch hängst du **-es** an: sandwich**es**." },
+    { "type": "input", "q": "one house – two ___", "answer": "houses", "explain": "house endet schon auf **-e**. Da reicht ein **-s**: house**s**." },
+    { "type": "choice", "q": "My cousin has ___ hour of basketball training.", "de": "Mein Cousin hat eine Stunde Basketballtraining.", "options": ["an", "a"], "answer": "an", "explain": "Bei **hour** ist das h stumm. Es beginnt mit einem Vokal-Laut: **an** hour." },
+    { "type": "choice", "q": "We don't have ___ uniform at my school.", "de": "Wir haben an meiner Schule keine Uniform.", "options": ["a", "an"], "answer": "a", "explain": "**uniform** klingt vorne wie „ju…“ – ein Konsonant-Laut. Darum **a** uniform." },
+    { "type": "choice", "q": "Steve lives in ___ old house.", "de": "Steve wohnt in einem alten Haus.", "options": ["an", "a"], "answer": "an", "explain": "Es zählt das erste Wort nach dem Artikel: **old** beginnt mit einem Vokal-Laut. Also **an** old house." },
+    { "type": "choice", "q": "Steve builds ___ new house.", "de": "Steve baut ein neues Haus.", "options": ["a", "an"], "answer": "a", "explain": "**new** beginnt mit einem Konsonant-Laut: **a** new house." },
+    { "type": "choice", "q": "That's ___ awesome question!", "de": "Das ist eine super Frage!", "options": ["an", "a"], "answer": "an", "explain": "**awesome** beginnt mit einem Vokal-Laut: **an** awesome question." },
+    { "type": "choice", "q": "You spell 'six' with ___ 's'.", "de": "Man schreibt „six“ mit einem s.", "options": ["an", "a"], "answer": "an", "explain": "Den Buchstaben s spricht man **[es]** – mit einem Vokal-Laut vorne. Darum **an** s. Knifflig!" }
+  ]
+}

@@ -237,7 +237,8 @@ function exerciseQuestion(subjectId, cand, canSpeak, stat = null, mode = 'unit')
   if (ex.type === 'choice') {
     return {
       ...base,
-      pub: { type: 'choice', prompt: ex.task ?? 'Was passt?', text: ex.q, textDe: ex.de ?? null, map, options: shuffle(ex.options), sound: ex.sound ?? null },
+      // "audio": ein Wort zum Anhören (🔊), z. B. bei Aussprache-Aufgaben („Wie klingt das -s in bags?“)
+      pub: { type: 'choice', prompt: ex.task ?? 'Was passt?', text: ex.q, textDe: ex.de ?? null, map, options: shuffle(ex.options), sound: ex.sound ?? null, audio: canSpeak && ex.audio ? ex.audio : null },
       expected: [ex.answer], qtype: 'choice',
     };
   }

@@ -4,6 +4,7 @@
   "icon": "🐾",
   "order": 4,
   "lines": [
+    { "id": "rind", "name": "Rind-Linie", "short": "Rind", "color": "#C0392B" },
     { "id": "heimtier", "name": "Heimtier-Linie", "short": "Heimtier", "color": "#B7791F" },
     { "id": "reiz", "name": "Reiz-Linie", "short": "Reiz & Reaktion", "color": "#1565C0" },
     { "id": "hundkatze", "name": "Hund-und-Katze-Linie", "short": "Hund & Katze", "color": "#6D4C9F" },
@@ -19,8 +20,8 @@
       "units": ["schleichjaeger", "katze-koerper", "katze-fortpflanzung", "merkmale-leben", "lebewesen-oder-nicht", "reiz-reaktion", "arbeitsweisen", "versuch-planen", "diagramme", "was-loest-aus", "sinnesorgane", "beobachten-deuten"]
     },
     {
-      "id": "hunde", "title": "Haustier-Blitz", "icon": "⚡", "subtitle": "Heimtiere, Meerschweinchen, Hunde, Wolf und Welpen", "types": ["choice"],
-      "units": ["heimtier-nutztier", "meerschweinchen-halten", "meerschweinchen-pflege", "hunde-helfen", "skelett", "gebiss", "vom-wolf", "hunderassen", "welpen", "wolf-rudel", "pfoten-krallen", "katzensinne", "hund-oder-katze"]
+      "id": "hunde", "title": "Haustier-Blitz", "icon": "⚡", "subtitle": "Heimtiere, Meerschweinchen, Hunde, Wolf, Welpen und Rind", "types": ["choice"],
+      "units": ["rind-gebiss", "wiederkaeuermagen", "rind-nutztier", "heimtier-nutztier", "meerschweinchen-halten", "meerschweinchen-pflege", "hunde-helfen", "skelett", "gebiss", "vom-wolf", "hunderassen", "welpen", "wolf-rudel", "pfoten-krallen", "katzensinne", "hund-oder-katze"]
     }
   ]
 }

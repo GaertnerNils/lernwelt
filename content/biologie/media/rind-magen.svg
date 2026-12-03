@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Wiederkäuermagen des Rindes">
+<!-- rind-magen: Wiederkäuermagen, schematisch. Gebiete: speiseroehre, pansen, netzmagen, blaettermagen, labmagen, darm -->
+<defs><marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" style="fill:var(--ink-2)"/></marker></defs>
+<rect class="bg" x="0" y="0" width="900" height="540"/>
+<path id="darm" class="area organ" style="--c:#8E5BD0" d="M786 420C816 410 846 404 886 402L886 430C850 432 826 438 800 450Z"/>
+<path id="speiseroehre" class="area organ" style="--c:#E67E22" d="M40 96L62 72L318 226L294 262Z"/>
+<path id="pansen" class="area organ" style="--c:#2E86DE" d="M300 200C290 120 350 50 450 42C540 34 580 84 640 74C720 60 800 76 832 146C862 214 812 282 712 292C612 302 520 286 440 290C380 292 314 280 300 200Z"/>
+<path id="labmagen" class="area organ" style="--c:#E0475B" d="M560 418C568 384 610 376 646 388C690 402 730 404 776 406C804 408 812 426 804 444C794 466 760 474 712 470C660 466 612 474 584 460C564 450 554 436 560 418Z"/>
+<circle id="netzmagen" class="area organ" style="--c:#F0A30A" cx="300" cy="340" r="72"/>
+<ellipse id="blaettermagen" class="area organ" style="--c:#2EAD6B" cx="466" cy="384" rx="58" ry="46"/>
+<g style="fill:none;stroke:var(--ink-2);stroke-width:4;stroke-linecap:round">
+<path marker-end="url(#pfeil)" d="M84 48L272 168"/>
+<path marker-end="url(#pfeil)" d="M246 296L56 168" style="stroke-dasharray:10 8"/>
+<path marker-end="url(#pfeil)" d="M420 130C500 80 620 90 720 150"/>
+<path marker-end="url(#pfeil)" d="M740 220C640 260 470 236 360 276"/>
+<path marker-end="url(#pfeil)" d="M374 356L404 366"/>
+<path marker-end="url(#pfeil)" d="M526 394L556 402"/>
+<path marker-end="url(#pfeil)" d="M806 428L874 418"/>
+</g>
+<g class="labels">
+<text class="on-c" x="580" y="200">Pansen</text>
+<text x="300" y="446">Netzmagen</text>
+<text x="472" y="466">Blättermagen</text>
+<text class="on-c" x="684" y="440">Labmagen</text>
+<text x="200" y="40">Speiseröhre</text>
+<text x="836" y="480">Darm</text>
+</g>
+</svg>

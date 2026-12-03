@@ -11,6 +11,7 @@
     { "id": "glueck", "name": "Glücks-Linie", "short": "Glück", "color": "#2E7D32" },
     { "id": "besuch", "name": "Besuchs-Linie", "short": "Besuch", "color": "#0277BD" },
     { "id": "rundgang", "name": "Rundgang-Linie", "short": "Rundgang", "color": "#D81B60" },
+    { "id": "buch", "name": "Grammatikbuch-Linie", "short": "Grammatikbuch", "color": "#5C6BC0" },
     { "id": "heft", "name": "Heft-Linie", "short": "Heft", "color": "#7B3FA0" },
     { "id": "test", "name": "Test-Linie", "short": "Test No 2", "color": "#B71C1C" },
     { "id": "trainer", "name": "Satz-Trainer-Linie", "short": "Satz-Trainer", "color": "#4A148C" },
@@ -40,7 +41,7 @@
     },
     {
       "id": "grammatik", "title": "Grammatik-Blitz", "icon": "🌩️", "subtitle": "Welche Form passt?", "types": ["choice"],
-      "units": ["short-answers", "where-is-the-ball", "trainer-be-have", "trainer-s", "trainer-do", "test-be-have", "test-pronouns", "test-possessives", "pronouns", "to-be", "to-be-not", "a-an", "plural", "have-got", "possessives", "genitive", "this-that", "there-is", "prepositions", "can", "question-words", "simple-present", "dont-doesnt", "do-does", "frequency", "present-progressive", "present-vs-progressive", "object-pronouns", "ing-bauen", "signalwoerter", "an-vor-vokal"]
+      "units": ["buch-laute", "buch-apostroph", "buch-he-flies", "short-answers", "where-is-the-ball", "trainer-be-have", "trainer-s", "trainer-do", "test-be-have", "test-pronouns", "test-possessives", "pronouns", "to-be", "to-be-not", "a-an", "plural", "have-got", "possessives", "genitive", "this-that", "there-is", "prepositions", "can", "question-words", "simple-present", "dont-doesnt", "do-does", "frequency", "present-progressive", "present-vs-progressive", "object-pronouns", "ing-bauen", "signalwoerter", "an-vor-vokal"]
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "rind-gebiss",
+  "line": "rind",
+  "order": 1,
+  "title": "Wie frisst ein Rind?",
+  "subtitle": "Ein Pflanzenfressergebiss",
+  "icon": "🐄",
+  "card": "Wusstest du? Ein Rind hat **oben vorne gar keine Zähne**, sondern eine harte **Kauplatte**.",
+  "explain": [
+    { "p": "Das Rind ist ein **Pflanzenfresser**. Mit gesenktem Kopf steht es auf der Weide und grast." },
+    { "p": "**Hohes Gras** umfasst es mit seiner langen, rauen **Zunge** und reißt es mit einem Ruck des Kopfes ab. **Kurzes Gras** klemmt es zwischen die Schneide- und Eckzähne des **Unterkiefers** und die **Kauplatte** des Oberkiefers. Hebt es den Kopf, wird das Gras durchtrennt." },
+    { "tip": "Im **Oberkiefer** hat das Rind vorne **keine** Schneide- und Eckzähne. Dort sitzt die harte **Kauplatte**." },
+    { "p": "Das Rind **schluckt das Gras zuerst unzerkaut** hinunter. So kann es in kurzer Zeit sehr viel fressen. Nach stundenlangem Weiden legt es sich hin und **kaut in Ruhe**. Dabei bewegt es den Unterkiefer **seitlich mahlend** hin und her." },
+    { "map": "rind-zahn", "legend": [["schmelz", "harter Zahnschmelz: bildet die Schmelzfalten mit scharfen Kanten"], ["zahnbein", "weiches Zahnbein"], ["zement", "Zahnzement: auch weicher als der Schmelz"]] },
+    { "p": "Die breiten **Backenzähne** zerreiben das Gras mit ihren scharfen Kanten, den **Schmelzfalten**. Die Schmelzfalten sind aus hartem **Zahnschmelz**. Dazwischen liegt weicheres Material: **Zahnbein** und **Zahnzement**." },
+    { "tip": "Das weiche Material nutzt sich **schneller ab** als der harte Schmelz. Darum stehen die Schmelzfalten immer ein bisschen über – die Kanten bleiben **von selbst scharf**, wie eine Reibe." },
+    { "p": "Die **Zahnformel** des Rindes (B = Backenzähne, E = Eckzahn, S = Schneidezähne):" },
+    { "table": { "head": ["", "B", "E", "S", "S", "E", "B"], "rows": [["**Oberkiefer**", "6", "0", "0", "0", "0", "6"], ["**Unterkiefer**", "6", "1", "3", "3", "1", "6"]] } },
+    { "tip": "Zusammen hat das Rind **32 Zähne**: 12 oben, 20 unten. Der Hund hat 42 – und dazu Fangzähne und Reißzähne für Fleisch." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was frisst ein Rind?", "options": ["Pflanzen, vor allem Gras", "Fleisch", "Insekten", "Fische"], "answer": "Pflanzen, vor allem Gras", "explain": "Das Rind ist ein **Pflanzenfresser**." },
+    { "type": "choice", "q": "Was hat das Rind im Oberkiefer vorne statt Schneidezähnen?", "options": ["eine Kauplatte", "Reißzähne", "Fangzähne", "eine zweite Zunge"], "answer": "eine Kauplatte", "recall": true, "accept": ["Kauplatte"], "placeholder": "eine …" },
+    { "type": "choice", "q": "Wie rupft das Rind hohes Gras ab?", "options": ["Es umfasst es mit der langen, rauen Zunge und reißt es mit einem Ruck des Kopfes ab.", "Es beißt es mit den Eckzähnen des Oberkiefers ab.", "Es zieht es mit den Hufen heraus.", "Es schneidet es mit den Reißzähnen ab."], "answer": "Es umfasst es mit der langen, rauen Zunge und reißt es mit einem Ruck des Kopfes ab." },
+    { "type": "choice", "q": "Wie trennt das Rind kurzes Gras ab?", "options": ["Es klemmt es zwischen die unteren Schneide- und Eckzähne und die Kauplatte und hebt den Kopf.", "Es reißt es mit den Fangzähnen ab.", "Es zerreibt es gleich mit den Backenzähnen.", "Es leckt es mit der Zunge auf."], "answer": "Es klemmt es zwischen die unteren Schneide- und Eckzähne und die Kauplatte und hebt den Kopf." },
+    { "type": "choice", "q": "Was macht das Rind mit dem Gras, gleich nachdem es abgerupft ist?", "options": ["Es schluckt es unzerkaut hinunter.", "Es kaut es lange gründlich.", "Es spuckt es wieder aus.", "Es sammelt es im Maul."], "answer": "Es schluckt es unzerkaut hinunter." },
+    { "type": "choice", "q": "Warum schluckt das Rind das Gras zuerst unzerkaut hinunter?", "options": ["So kann es schnell sehr viel fressen und später in Ruhe kauen.", "Weil es keine Backenzähne hat.", "Weil unzerkautes Gras besser schmeckt.", "Weil es nur im Stehen kauen kann."], "answer": "So kann es schnell sehr viel fressen und später in Ruhe kauen.", "explain": "Gekaut wird später im Liegen – beim **Wiederkäuen**." },
+    { "type": "choice", "q": "Wie bewegt das Rind beim Kauen den Unterkiefer?", "options": ["seitlich mahlend hin und her", "nur auf und ab wie eine Schere", "gar nicht", "nach vorne und hinten"], "answer": "seitlich mahlend hin und her" },
+    { "id": "karte-schmelz", "type": "choice", "task": "Was ist markiert? Das ist ein Backenzahn des Rindes.", "map": "rind-zahn", "mark": "schmelz", "options": ["Zahnschmelz", "Zahnbein", "Zahnzement"], "answer": "Zahnschmelz", "recall": true, "accept": ["Schmelz", "Schmelzfalten", "Schmelzfalte"], "explain": "Der harte **Zahnschmelz** bildet die Schmelzfalten. Er steht etwas über – das sind die scharfen Kanten." },
+    { "id": "karte-zahnbein", "type": "choice", "task": "Was ist markiert? Das ist ein Backenzahn des Rindes.", "map": "rind-zahn", "mark": "zahnbein", "options": ["Zahnbein", "Zahnschmelz", "Zahnzement"], "answer": "Zahnbein", "recall": true, "explain": "Das weiche **Zahnbein** liegt zwischen den Schmelzfalten." },
+    { "id": "karte-zement", "type": "choice", "task": "Was ist markiert? Das ist ein Backenzahn des Rindes.", "map": "rind-zahn", "mark": "zement", "options": ["Zahnzement", "Zahnschmelz", "Zahnbein"], "answer": "Zahnzement", "recall": true, "accept": ["Zement"], "explain": "Der **Zahnzement** liegt außen herum und in den Schmelzfalten. Er ist weicher als der Schmelz." },
+    { "type": "choice", "q": "Was sind die Schmelzfalten?", "options": ["scharfe Kanten aus hartem Zahnschmelz auf den Backenzähnen", "Falten in der Zunge", "weiche Stellen im Zahnfleisch", "die Rillen auf der Kauplatte"], "answer": "scharfe Kanten aus hartem Zahnschmelz auf den Backenzähnen" },
+    { "type": "choice", "q": "Warum bleiben die Kanten der Backenzähne immer scharf?", "options": ["Zahnbein und Zahnzement nutzen sich schneller ab als der harte Schmelz.", "Das Rind schärft sie an Steinen.", "Jedes Jahr wachsen neue Zähne nach.", "Der Schmelz nutzt sich schneller ab als das Zahnbein."], "answer": "Zahnbein und Zahnzement nutzen sich schneller ab als der harte Schmelz.", "explain": "Das weiche Material wird schneller abgerieben. Der harte Schmelz bleibt als Kante stehen – wie bei einer Reibe." },
+    { "type": "choice", "q": "Woran erkennt man, dass das Rindergebiss ein Pflanzenfressergebiss ist?", "options": ["breite Backenzähne mit Schmelzfalten zum Zerreiben, keine Fangzähne", "lange Fangzähne zum Festhalten der Beute", "Reißzähne, die wie eine Schere schneiden", "nur spitze Zähne"], "answer": "breite Backenzähne mit Schmelzfalten zum Zerreiben, keine Fangzähne" },
+    { "type": "choice", "q": "Welche Zähne hat der Hund, das Rind aber nicht?", "options": ["Reißzähne und Fangzähne", "Backenzähne", "Schneidezähne im Unterkiefer", "Zähne mit Zahnschmelz"], "answer": "Reißzähne und Fangzähne", "explain": "Der Hund hat ein **Fleischfressergebiss**. Das Rind braucht keine Zähne zum Festhalten oder Zerschneiden von Beute." },
+    { "type": "choice", "q": "Wie viele Zähne hat ein Rind im Oberkiefer?", "options": ["12", "20", "32", "0"], "answer": "12", "explain": "Oben nur Backenzähne: 6 auf jeder Seite = **12**." },
+    { "type": "choice", "q": "Wie viele Schneidezähne hat ein Rind im Unterkiefer?", "options": ["6", "3", "0", "12"], "answer": "6", "explain": "Auf jeder Seite 3, zusammen **6**. Dazu kommt auf jeder Seite 1 Eckzahn." },
+    { "type": "input", "task": "Mit der Zahnformel:", "q": "Unterkiefer: 6 1 3 | 3 1 6. Wie viele Zähne sind das zusammen? ___", "answer": "20", "numeric": true },
+    { "type": "input", "task": "Mit der Zahnformel:", "q": "Oberkiefer 12 und Unterkiefer 20. Wie viele Zähne hat ein Rind insgesamt? ___", "answer": "32", "numeric": true },
+    { "type": "input", "q": "Ein Tier, das nur Pflanzen frisst, heißt ___.", "answer": "Pflanzenfresser", "accept": ["ein Pflanzenfresser"] }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "buch-he-flies",
+  "line": "buch",
+  "order": 3,
+  "title": "He flies, she does",
+  "subtitle": "He, she, it – das -s muss mit! Aber wie schreibt man es?",
+  "icon": "🪽",
+  "card": "Merke: Konsonant + y → **-ies** (fly → flies). Vokal + y bleibt (play → plays). Und: have → **has**, go → **goes**, do → **does**.",
+  "explain": [
+    { "p": "Im **simple present** bekommt das Verb nur bei **he, she, it** ein **-s**. Bei manchen Verben ändert sich dabei die Schreibweise:" },
+    { "table": { "head": ["Regel", "Beispiele"], "rows": [
+      ["Konsonant + **y** → **-ies**", "fly → fl**ies**, try → tr**ies**, cry → cr**ies**, carry → carr**ies**"],
+      ["Vokal + **y** → bleibt, nur **-s**", "play → play**s**, say → say**s**, buy → buy**s**"],
+      ["nach **s, sh, ch, x** und bei **go, do** → **-es**", "watch → watch**es**, wash → wash**es**, fix → fix**es**, go → go**es**, do → do**es**"],
+      ["**have** ist ganz anders", "have → **has**"]
+    ] } },
+    { "ex": [
+      ["Scout always flies to the pier.", "Scout fliegt immer zum Pier."],
+      ["Jake plays rugby for the school.", "Jake spielt Rugby für die Schule."],
+      ["Zane's dad has a café.", "Zanes Vater hat ein Café."],
+      ["Alice goes to Varndean School.", "Alice geht auf die Varndean School."],
+      ["He always does his homework in his room.", "Er macht seine Hausaufgaben immer in seinem Zimmer."]
+    ] },
+    { "tip": "Bei **does** und **says** ändert sich auch die **Aussprache**: do [duː] – does [dʌz] (klingt fast wie „das“), say [seɪ] – says [sez] (klingt wie „ses“)." },
+    { "tip": "**can** bekommt nie ein -s: He **can** swim. Nicht: He cans swims." },
+    { "tip": "Bei **doesn't** steckt das -s schon in **does**. Das Verb danach bleibt ohne -s: He doesn't **like** dogs. Nicht: He doesn't likes dogs." }
+  ],
+  "exercises": [
+    { "type": "input", "q": "Scout always ___ to the pier. (fly)", "de": "Scout fliegt immer zum Pier.", "answer": "flies", "explain": "Konsonant + y → **-ies**: fly → fl**ies**." },
+    { "type": "input", "q": "My little brother ___ to build a big castle. (try)", "de": "Mein kleiner Bruder versucht, eine große Burg zu bauen.", "answer": "tries", "explain": "Konsonant + y → **-ies**: try → tr**ies**." },
+    { "type": "input", "q": "The baby ___ at night. (cry)", "de": "Das Baby weint nachts.", "answer": "cries", "explain": "Konsonant + y → **-ies**: cry → cr**ies**." },
+    { "type": "input", "q": "Jake ___ basketball after school. (play)", "de": "Jake spielt nach der Schule Basketball.", "answer": "plays", "explain": "Vokal (a) + y bleibt: play → play**s**." },
+    { "type": "input", "q": "Mrs Bond ___, \"Put your hand up, please.\" (say)", "de": "Mrs Bond sagt: „Meldet euch bitte.“", "answer": "says", "explain": "Vokal + y bleibt: say → say**s**. Aussprache: [sez]." },
+    { "type": "input", "q": "Steve ___ a diamond sword. (have)", "de": "Steve hat ein Diamantschwert.", "answer": "has", "explain": "have ist besonders: he/she/it **has**." },
+    { "type": "input", "q": "Alice ___ to Varndean School. (go)", "de": "Alice geht auf die Varndean School.", "answer": "goes", "explain": "go bekommt **-es**: go**es**." },
+    { "type": "input", "q": "Peter ___ his homework in his bedroom. (do)", "de": "Peter macht seine Hausaufgaben in seinem Zimmer.", "answer": "does", "explain": "do bekommt **-es**: do**es**." },
+    { "type": "input", "q": "After dinner, Mum ___ TV. (watch)", "de": "Nach dem Abendessen sieht Mama fern.", "answer": "watches", "explain": "Nach **ch** kommt **-es**: watch**es**." },
+    { "type": "input", "q": "Dad ___ the bike in the garden. (fix)", "de": "Papa repariert das Fahrrad im Garten.", "answer": "fixes", "explain": "Nach **x** kommt **-es**: fix**es**." },
+    { "type": "choice", "q": "My friend ___ new trainers every year.", "de": "Mein Freund kauft jedes Jahr neue Turnschuhe.", "options": ["buys", "buies", "buyes", "buy"], "answer": "buys", "explain": "Vor dem y steht ein Vokal (u). Dann bleibt das y: buy → buy**s**." },
+    { "type": "choice", "q": "Jack and John ___ their homework at the table.", "de": "Jack und John machen ihre Hausaufgaben am Tisch.", "options": ["do", "does", "dos"], "answer": "do", "explain": "Jack **und** John = they. Bei they gibt es **kein** -s: they **do**." },
+    { "type": "choice", "q": "My sister ___ swim very fast.", "de": "Meine Schwester kann sehr schnell schwimmen.", "options": ["can", "cans", "can to"], "answer": "can", "explain": "**can** bekommt nie ein -s – auch nicht bei he/she/it." },
+    { "type": "choice", "q": "Steve can ___ in the dark.", "de": "Steve kann im Dunkeln sehen.", "options": ["see", "sees", "to see"], "answer": "see", "explain": "Nach **can** kommt das Verb ohne -s und ohne to: can **see**." },
+    { "type": "choice", "q": "My sister Jennie doesn't ___ cats.", "de": "Meine Schwester Jennie mag keine Katzen.", "options": ["like", "likes", "liking"], "answer": "like", "explain": "Das -s steckt schon in does**n't**. Danach: **like** ohne -s." },
+    { "type": "choice", "q": "Peter ___ his school uniform in PE.", "de": "Peter trägt seine Schuluniform nicht im Sportunterricht.", "options": ["doesn't wear", "don't wear", "doesn't wears", "not wears"], "answer": "doesn't wear", "explain": "Peter = he → **doesn't** + Verb ohne -s: doesn't **wear**." },
+    { "type": "choice", "task": "Wie spricht man das aus?", "q": "**does**", "audio": "does", "options": ["[dʌz] – klingt fast wie „das“", "[duːz] – klingt wie „duhs“", "[dəʊz] – klingt wie „dous“"], "answer": "[dʌz] – klingt fast wie „das“", "explain": "do [duː] – aber does [dʌz]. Die Aussprache ändert sich!" },
+    { "type": "choice", "task": "Wie spricht man das aus?", "q": "**says**", "audio": "says", "options": ["[sez] – klingt wie „ses“", "[seɪz] – klingt wie „seis“", "[saɪz] – klingt wie „sais“"], "answer": "[sez] – klingt wie „ses“", "explain": "say [seɪ] – aber says [sez]. Die Aussprache ändert sich!" },
+    { "type": "order", "de": "Er macht seine Hausaufgaben immer in seinem Zimmer.", "answer": "He always does his homework in his room.", "explain": "do → **does**. always steht vor dem Verb." },
+    { "type": "order", "de": "Die Lehrerin hilft immer den Schülern.", "answer": "The teacher always helps the students.", "explain": "the teacher = she → help**s**." }
+  ]
+}

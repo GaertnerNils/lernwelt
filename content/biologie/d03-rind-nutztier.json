@@ -1,0 +1,57 @@
+{
+  "id": "rind-nutztier",
+  "line": "rind",
+  "order": 3,
+  "title": "Huftier und Nutztier",
+  "subtitle": "Hufe, Rassen und wie Rinder leben",
+  "icon": "🥛",
+  "card": "Merke: Das Rind ist ein **Zehenspitzengänger** und ein **Paarhufer** zugleich.",
+  "explain": [
+    { "p": "Vor etwa **8000 Jahren** hat der Mensch das Rind aus dem **Auerochsen** gezüchtet. Der Auerochse lebte in sumpfigen Auenwäldern." },
+    { "map": "rind-bein", "legend": [["wirbelsaeule", "Wirbelsäule"], ["becken", "Beckenknochen"], ["oberschenkel", "Oberschenkelknochen"], ["unterschenkel", "Unterschenkelknochen"], ["fersenbein", "Fersenbein"], ["fusswurzel", "Fußwurzelknochen"], ["mittelfuss", "Mittelfußknochen"], ["zehen", "Zehenknochen"], ["huf", "Huf"]] },
+    { "p": "Der Fuß des Rindes hat **2 Zehen** aus je **3 Knochen**. Das Rind tritt nur mit den **vordersten Zehenknochen** auf: Es ist ein **Zehenspitzengänger**." },
+    { "p": "Die vordersten Zehenknochen sind sehr kräftig und haben einen Überzug aus **Horn**: den **Huf**. Darum ist das Rind ein **Huftier**. Weil die behuften Zehen **paarweise** angeordnet sind, gehört es zu den **Paarhufern**." },
+    { "tip": "Im weichen Boden spreizen sich die beiden Zehen auseinander. So sinkt das Rind im Sumpf nicht ein." },
+    { "table": { "head": ["Wort", "Bedeutung"], "rows": [
+      ["**Kalb**", "ein junges Rind"],
+      ["**Kuh**", "ein weibliches Rind – sie gibt erst Milch, wenn sie ein Kalb geboren hat"],
+      ["**Bulle** oder **Stier**", "ein männliches Rind – vor allem für die **Mast** (Fleisch)"],
+      ["**Milchrinderrasse**", "Kühe, die besonders viel Milch geben: über **7500 Liter** im Jahr, mehr als doppelt so viel wie eine „normale“ Kuh"],
+      ["**Fleischrinderrasse**", "Rinder, die besonders viel Muskelfleisch ansetzen"],
+      ["**Einnutzungsrasse**", "gezüchtet für **eine** Leistung: Milch **oder** Fleisch"],
+      ["**Zweinutzungsrasse**", "gezüchtet für **beides**: viel Milch **und** viel Fleisch"]
+    ] } },
+    { "p": "**So werden Rinder gehalten:**" },
+    { "table": { "head": ["Haltung", "so ist es"], "rows": [
+      ["**Intensivhaltung** (Massentierhaltung)", "viele Tiere auf engstem Raum, kaum Bewegung. Die Energie aus dem Kraftfutter geht in die Muskeln. Spaltenböden, durch die Kot und Urin abfließen. Krankheiten stecken schnell an, darum kommt oft der Tierarzt."],
+      ["**Stallhaltung mit Laufhof**", "Stall **und** Außenbereich. Mehr Platz zum Bewegen, Beschäftigungsfutter und Stroh zum Hinlegen."],
+      ["**Freilandhaltung**", "weiträumig im Freien. Passt am besten zu dem, was Rinder von Natur aus brauchen. Sie wachsen aber langsamer, weil sie bei der Bewegung viele Nährstoffe verbrauchen."]
+    ] } }
+  ],
+  "exercises": [
+    { "id": "karte-huf", "type": "choice", "task": "Was ist markiert?", "map": "rind-bein", "mark": "huf", "options": ["Huf", "Fersenbein", "Mittelfußknochen", "Zehenknochen"], "answer": "Huf", "recall": true, "accept": ["Hufe", "der Huf"] },
+    { "id": "karte-fersenbein", "type": "choice", "task": "Wie heißt der markierte Knochen?", "map": "rind-bein", "mark": "fersenbein", "options": ["Fersenbein", "Oberschenkelknochen", "Beckenknochen", "Zehenknochen"], "answer": "Fersenbein", "recall": true },
+    { "id": "karte-mittelfuss", "type": "choice", "task": "Wie heißt der markierte Knochen?", "map": "rind-bein", "mark": "mittelfuss", "options": ["Mittelfußknochen", "Unterschenkelknochen", "Oberschenkelknochen", "Fußwurzelknochen"], "answer": "Mittelfußknochen", "recall": true, "accept": ["Mittelfussknochen", "Mittelfuß", "Mittelfuss"] },
+    { "id": "karte-zehen", "type": "choice", "task": "Wie heißen die markierten Knochen?", "map": "rind-bein", "mark": "zehen", "options": ["Zehenknochen", "Fußwurzelknochen", "Mittelfußknochen", "Rippen"], "answer": "Zehenknochen", "recall": true, "accept": ["Zehen"] },
+    { "id": "karte-oberschenkel", "type": "choice", "task": "Wie heißt der markierte Knochen?", "map": "rind-bein", "mark": "oberschenkel", "options": ["Oberschenkelknochen", "Unterschenkelknochen", "Beckenknochen", "Mittelfußknochen"], "answer": "Oberschenkelknochen", "recall": true, "accept": ["Oberschenkel"] },
+    { "type": "choice", "q": "Aus welchem Wildtier hat der Mensch das Rind gezüchtet?", "options": ["aus dem Auerochsen", "aus dem Wolf", "aus dem Wildschwein", "aus dem Reh"], "answer": "aus dem Auerochsen", "recall": "Das Rind wurde aus dem ___ gezüchtet.", "accept": ["Auerochsen", "Auerochse", "dem Auerochsen"] },
+    { "type": "choice", "q": "Vor wie vielen Jahren wurde das Rind gezüchtet?", "options": ["vor etwa 8000 Jahren", "vor etwa 80 Jahren", "vor etwa 800 Jahren", "vor etwa 8 Millionen Jahren"], "answer": "vor etwa 8000 Jahren" },
+    { "type": "choice", "q": "Wie viele ausgebildete Zehen hat ein Rinderfuß?", "options": ["2", "1", "4", "5"], "answer": "2", "explain": "2 Zehen aus je **3 Knochen**." },
+    { "type": "choice", "q": "Warum heißt das Rind Zehenspitzengänger?", "options": ["Es tritt nur mit den vordersten Zehenknochen auf.", "Es läuft auf der ganzen Fußsohle.", "Es hat keine Zehen.", "Es geht nur rückwärts."], "answer": "Es tritt nur mit den vordersten Zehenknochen auf." },
+    { "type": "choice", "q": "Was ist ein Huf?", "options": ["ein Überzug aus Horn über den vordersten Zehenknochen", "ein besonders großer Zahn", "ein Knochen im Becken", "ein Teil des Magens"], "answer": "ein Überzug aus Horn über den vordersten Zehenknochen" },
+    { "type": "choice", "q": "Warum gehört das Rind zu den Paarhufern?", "options": ["Die behuften Zehen sind paarweise angeordnet – es sind 2.", "Es hat 4 Beine, also 2 Paar.", "Es lebt immer zu zweit.", "Kühe und Bullen leben als Paar."], "answer": "Die behuften Zehen sind paarweise angeordnet – es sind 2." },
+    { "type": "choice", "q": "„Das Rind ist ein Zehenspitzengänger und ein Paarhufer zugleich.“ Wie erklärst du das?", "options": ["Es tritt nur mit den vordersten Zehenknochen auf, und die sind als 2 Hufe paarweise angeordnet.", "Es läuft auf Zehenspitzen und lebt mit einem Partner.", "Es hat zwei Beine mit Hufen und zwei ohne.", "Das stimmt nicht, beides geht nicht gleichzeitig."], "answer": "Es tritt nur mit den vordersten Zehenknochen auf, und die sind als 2 Hufe paarweise angeordnet." },
+    { "type": "choice", "q": "Warum sinkt ein Rind im Sumpf nicht ein?", "options": ["Im weichen Boden spreizen sich seine zwei Zehen auseinander.", "Es ist sehr leicht.", "Es läuft nur auf hartem Boden.", "Es hat Schwimmhäute."], "answer": "Im weichen Boden spreizen sich seine zwei Zehen auseinander." },
+    { "type": "choice", "q": "Welches Tier ist KEIN Paarhufer?", "options": ["Pferd", "Rind", "Schaf", "Ziege"], "answer": "Pferd", "explain": "Das Pferd tritt nur mit **einer** Zehe pro Fuß auf. Es ist ein **Unpaarhufer**." },
+    { "type": "choice", "q": "Wann gibt eine Kuh Milch?", "options": ["erst nachdem sie ein Kalb geboren hat", "immer, schon als Kalb", "nur im Winter", "nur wenn sie Kraftfutter frisst"], "answer": "erst nachdem sie ein Kalb geboren hat" },
+    { "type": "choice", "q": "Wie heißt ein männliches Rind?", "options": ["Bulle oder Stier", "Kuh", "Kalb", "Ziege"], "answer": "Bulle oder Stier", "recall": "Ein männliches Rind heißt Stier oder ___.", "accept": ["Bulle"] },
+    { "type": "choice", "q": "Wie viel Milch gibt eine Kuh einer Milchrinderrasse im Jahr?", "options": ["über 7500 Liter", "etwa 75 Liter", "etwa 750 Liter", "über 75 000 Liter"], "answer": "über 7500 Liter", "explain": "Das ist mehr als doppelt so viel wie eine „normale“ Kuh." },
+    { "type": "choice", "q": "Rinder, die besonders viel Muskelfleisch ansetzen, gehören zur …", "options": ["Fleischrinderrasse", "Milchrinderrasse", "Freilandrasse", "Wildrinderrasse"], "answer": "Fleischrinderrasse" },
+    { "type": "choice", "q": "Was ist der Unterschied zwischen Einnutzungs- und Zweinutzungsrasse?", "options": ["Einnutzung: nur Milch oder nur Fleisch. Zweinutzung: Milch und Fleisch.", "Einnutzung: ein Kalb pro Jahr. Zweinutzung: zwei Kälber.", "Einnutzung: ein Bauer. Zweinutzung: zwei Bauern.", "Es gibt keinen Unterschied."], "answer": "Einnutzung: nur Milch oder nur Fleisch. Zweinutzung: Milch und Fleisch." },
+    { "type": "choice", "q": "Bei welcher Haltung können sich Rinder am wenigsten bewegen?", "options": ["Intensivhaltung", "Stallhaltung mit Laufhof", "Freilandhaltung"], "answer": "Intensivhaltung", "explain": "Viele Tiere auf engstem Raum – sie können sich kaum bewegen." },
+    { "type": "choice", "q": "Warum kommt bei der Intensivhaltung oft der Tierarzt?", "options": ["Wenn ein Tier krank wird, stecken sich die anderen leicht an.", "Weil die Rinder dort zu viel laufen.", "Weil die Rinder dort draußen frieren.", "Weil der Tierarzt dort wohnt."], "answer": "Wenn ein Tier krank wird, stecken sich die anderen leicht an." },
+    { "type": "choice", "q": "Welche Haltung passt am besten zu dem, was Rinder von Natur aus brauchen?", "options": ["Freilandhaltung", "Intensivhaltung", "Stallhaltung ohne Auslauf"], "answer": "Freilandhaltung", "recall": true, "accept": ["Freiland"] },
+    { "type": "choice", "q": "Warum dauert es bei Freilandhaltung länger, bis die Rinder schlachtreif sind?", "options": ["Sie verbrauchen bei der Bewegung viele Nährstoffe und setzen langsamer Muskeln an.", "Sie bekommen draußen nichts zu fressen.", "Sie schlafen draußen mehr.", "Draußen ist es immer zu kalt."], "answer": "Sie verbrauchen bei der Bewegung viele Nährstoffe und setzen langsamer Muskeln an." },
+    { "type": "choice", "q": "Was haben Rinder bei der Stallhaltung mit Laufhof?", "options": ["einen Stall und einen Außenbereich, Beschäftigungsfutter und Stroh", "nur einen engen Stall mit Spaltenboden", "nur eine Weide ohne Stall", "einen Käfig für jedes Tier"], "answer": "einen Stall und einen Außenbereich, Beschäftigungsfutter und Stroh" }
+  ]
+}

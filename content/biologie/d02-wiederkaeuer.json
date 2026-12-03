@@ -1,0 +1,44 @@
+{
+  "id": "wiederkaeuermagen",
+  "line": "rind",
+  "order": 2,
+  "title": "Der Wiederkäuermagen",
+  "subtitle": "Vier Mägen und zweimal kauen",
+  "icon": "🌾",
+  "card": "Wusstest du? Der Pansen eines Rindes fasst bis zu **200 Liter** – so viel wie eine volle Badewanne.",
+  "explain": [
+    { "p": "Pflanzennahrung hat wenig Nährstoffe und ist **schwer verdaulich**. Darum frisst ein Rind bis zu **80 Kilogramm** Pflanzen am Tag. Sein Magen hat **vier Teile**." },
+    { "map": "rind-magen", "legend": [["speiseroehre", "Speiseröhre"], ["pansen", "Pansen"], ["netzmagen", "Netzmagen"], ["blaettermagen", "Blättermagen"], ["labmagen", "Labmagen"], ["darm", "Darm"]] },
+    { "table": { "head": ["Teil", "Was passiert dort?"], "rows": [
+      ["**Pansen**", "Hier landet das Gras unzerkaut. Er fasst bis zu 200 Liter. **Bakterien** und winzige **Wimpertierchen** zersetzen die Pflanzennahrung. Die Wand bewegt sich und mischt alles durch."],
+      ["**Netzmagen**", "Seine Innenwände sind wie ein **Netz** gefaltet. Dort entstehen **Nahrungsballen**, die durch die Speiseröhre zurück ins **Maul** wandern."],
+      ["**Maul**", "Die Nahrungsballen werden mit viel **Speichel** vermischt und zwischen den Backenzähnen zu dünnem Brei zerkaut: das **Wiederkäuen**."],
+      ["**Blättermagen**", "Dem Brei wird **Wasser entzogen**. Er wird dicker."],
+      ["**Labmagen**", "Hier und im **Darm** wird weiter verdaut, bis die Nahrung in ihre **Nährstoffe** zerlegt ist."]
+    ] } },
+    { "p": "Nach dem Wiederkäuen gelangt der feine Brei zurück in Pansen und Netzmagen. Von dort kommen die feinen Teilchen in den Blättermagen und dann in den Labmagen." },
+    { "tip": "Der Weg: **Pansen → Netzmagen → Maul (wiederkäuen) → Pansen und Netzmagen → Blättermagen → Labmagen → Darm**." },
+    { "p": "Die Bausteine der Nährstoffe gehen durch die Wand des Darms ins **Blut**. Der Darm eines Rindes ist **über 50 Meter** lang." }
+  ],
+  "exercises": [
+    { "id": "karte-pansen", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "rind-magen", "mark": "pansen", "options": ["Pansen", "Netzmagen", "Blättermagen", "Labmagen"], "answer": "Pansen", "recall": true },
+    { "id": "karte-netzmagen", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "rind-magen", "mark": "netzmagen", "options": ["Netzmagen", "Pansen", "Blättermagen", "Labmagen"], "answer": "Netzmagen", "recall": true },
+    { "id": "karte-blaettermagen", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "rind-magen", "mark": "blaettermagen", "options": ["Blättermagen", "Netzmagen", "Labmagen", "Pansen"], "answer": "Blättermagen", "recall": true, "accept": ["Blaettermagen"] },
+    { "id": "karte-labmagen", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "rind-magen", "mark": "labmagen", "options": ["Labmagen", "Blättermagen", "Netzmagen", "Pansen"], "answer": "Labmagen", "recall": true },
+    { "id": "karte-speiseroehre", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "rind-magen", "mark": "speiseroehre", "options": ["Speiseröhre", "Darm", "Pansen", "Netzmagen"], "answer": "Speiseröhre", "recall": true, "accept": ["Speiseroehre"] },
+    { "type": "choice", "q": "Wie viele Kilogramm Pflanzen kann ein Rind an einem Tag fressen?", "options": ["bis zu 80 kg", "bis zu 8 kg", "bis zu 800 kg", "bis zu 2 kg"], "answer": "bis zu 80 kg", "explain": "Pflanzen haben wenig Nährstoffe. Darum muss das Rind so viel fressen." },
+    { "type": "choice", "q": "Warum muss ein Rind so viel fressen?", "options": ["Pflanzennahrung hat wenig Nährstoffe und ist schwer verdaulich.", "Weil es so viel Milch trinkt.", "Weil es den ganzen Tag rennt.", "Weil Gras sehr fett ist."], "answer": "Pflanzennahrung hat wenig Nährstoffe und ist schwer verdaulich." },
+    { "type": "choice", "q": "Wohin gelangt das unzerkaute Gras zuerst?", "options": ["in den Pansen", "in den Labmagen", "in den Blättermagen", "direkt in den Darm"], "answer": "in den Pansen" },
+    { "type": "choice", "q": "Wie viel kann der Pansen aufnehmen?", "options": ["bis zu 200 Liter", "bis zu 2 Liter", "bis zu 20 Liter", "bis zu 2000 Liter"], "answer": "bis zu 200 Liter" },
+    { "type": "choice", "q": "Wer hilft im Pansen bei der Verdauung?", "options": ["Bakterien und winzige Wimpertierchen", "Würmer", "der Speichel allein", "kleine Steine"], "answer": "Bakterien und winzige Wimpertierchen", "explain": "Sie **zersetzen** die Pflanzennahrung. Ohne sie könnte das Rind Gras kaum verdauen." },
+    { "type": "choice", "q": "Wo entstehen die Nahrungsballen, die zurück ins Maul wandern?", "options": ["im Netzmagen", "im Labmagen", "im Blättermagen", "im Darm"], "answer": "im Netzmagen", "explain": "Die **netzartig** gefalteten Innenwände formen die Ballen." },
+    { "type": "choice", "q": "Was passiert beim Wiederkäuen?", "options": ["Die Nahrungsballen kommen zurück ins Maul und werden mit Speichel zu Brei zerkaut.", "Das Rind frisst dasselbe Gras von der Wiese noch einmal.", "Das Rind spuckt das Gras aus.", "Das Gras wird im Darm noch einmal gekaut."], "answer": "Die Nahrungsballen kommen zurück ins Maul und werden mit Speichel zu Brei zerkaut." },
+    { "type": "choice", "q": "Was passiert im Blättermagen?", "options": ["Dem Nahrungsbrei wird Wasser entzogen.", "Die Nahrungsballen werden geformt.", "Bakterien zersetzen das Gras.", "Das Gras wird gekaut."], "answer": "Dem Nahrungsbrei wird Wasser entzogen.", "recall": "Im Blättermagen wird dem Nahrungsbrei ___ entzogen.", "accept": ["Wasser"] },
+    { "type": "choice", "q": "Wo wird die Nahrung in ihre Nährstoffe zerlegt?", "options": ["im Labmagen und im Darm", "im Netzmagen", "im Maul", "in der Speiseröhre"], "answer": "im Labmagen und im Darm" },
+    { "type": "choice", "q": "Wie kommen die Bausteine der Nährstoffe ins Blut?", "options": ["durch die Wand des Darms", "durch die Haut", "durch die Zunge", "durch die Wand des Pansens"], "answer": "durch die Wand des Darms" },
+    { "type": "choice", "q": "Wie lang ist der Darm eines Rindes?", "options": ["über 50 Meter", "etwa 5 Meter", "etwa 1 Meter", "über 500 Meter"], "answer": "über 50 Meter" },
+    { "type": "choice", "task": "Welche Reihenfolge stimmt?", "q": "Der Weg der Nahrung:", "options": ["Pansen → Netzmagen → Maul → Pansen/Netzmagen → Blättermagen → Labmagen → Darm", "Labmagen → Blättermagen → Netzmagen → Pansen → Darm", "Maul → Labmagen → Pansen → Darm", "Pansen → Labmagen → Netzmagen → Blättermagen → Darm"], "answer": "Pansen → Netzmagen → Maul → Pansen/Netzmagen → Blättermagen → Labmagen → Darm" },
+    { "type": "choice", "q": "Welcher Teil gehört NICHT zum Wiederkäuermagen?", "options": ["Kropf", "Pansen", "Netzmagen", "Labmagen"], "answer": "Kropf", "explain": "Einen Kropf haben Vögel, zum Beispiel Hühner. Die vier Teile beim Rind: Pansen, Netzmagen, Blättermagen, Labmagen." },
+    { "type": "input", "q": "Ein Tier, das seine Nahrung ein zweites Mal kaut, heißt ___.", "answer": "Wiederkäuer", "accept": ["ein Wiederkäuer", "Wiederkaeuer"] }
+  ]
+}
