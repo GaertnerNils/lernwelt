@@ -31,9 +31,10 @@ export function earnedBadges(childId) {
 function badgeStats(childId) {
   const s = db
     .prepare(
-      `SELECT COALESCE(SUM(mode != 'blitz'), 0) AS sessions,
+      // Fahrten unter der Hälfte richtig zählen fürs Abzeichen nicht mit (siehe enoughRight)
+      `SELECT COALESCE(SUM(mode != 'blitz' AND ${ENOUGH_RIGHT_SQL}), 0) AS sessions,
               COALESCE(SUM(correct = total AND mode != 'blitz'), 0) AS perfect,
-              COALESCE(SUM(mode = 'review'), 0) AS reviews,
+              COALESCE(SUM(mode = 'review' AND ${ENOUGH_RIGHT_SQL}), 0) AS reviews,
               COALESCE(MAX(best_combo), 0) AS bestCombo,
               COALESCE(SUM(mode = 'blitz'), 0) AS blitzRuns,
               COALESCE(MAX(CASE WHEN mode = 'blitz' THEN correct END), 0) AS blitzBest
@@ -128,13 +129,14 @@ export const BONUS = { mastered: 4, exam: 6, firstToday: 2 };
 
 /**
  * Sterne für eine Fahrt. Wer dieselbe Station (bzw. denselben Endbahnhof) am selben Tag wiederholt,
- * bekommt weniger: 1. Fahrt Bewertung × 2, 2. Fahrt Bewertung × 1, danach 1 Stern.
+ * bekommt weniger: 1. Fahrt Bewertung × 2, 2. Fahrt Bewertung × 1, danach keine mehr (am nächsten Tag wieder).
+ * Sonst lohnt es sich, dieselbe kurze Station immer wieder durchzuklicken.
  * Das Fehler-Training zählt immer als erste Fahrt – es begrenzt sich selbst, weil es nur Fehler übt.
  */
 export function sessionStars(rating, runToday) {
   if (runToday <= 1) return rating * 2;
   if (runToday === 2) return rating;
-  return 1;
+  return 0;
 }
 
 /**
@@ -143,8 +145,13 @@ export function sessionStars(rating, runToday) {
  * So lohnt es sich nicht, viele kurze statt einer langen Fahrt zu machen.
  */
 export function shortRideStars(rating, runToday, total, full) {
-  return Math.max(1, Math.round((sessionStars(Math.min(rating, 2), runToday) * total) / full));
+  const stars = sessionStars(Math.min(rating, 2), runToday);
+  return stars ? Math.max(1, Math.round((stars * total) / full)) : 0;
 }
+
+/** Sterne gibt es erst, wenn mindestens die Hälfte richtig war (halbe Punkte zählen mit) – mit Raten kommt man da kaum hin. */
+export const ENOUGH_RIGHT_SQL = 'correct * 2 >= total';
+export const enoughRight = (correct, total) => correct * 2 >= total;
 
 /**
  * Schließt eine Übung ab: speichert sie, vergibt Sterne (mit Tageslimit), Abzeichen, Fahrplan-Stempel, XP, Lootboxen und den Bonus der Wochenkarte.
@@ -190,21 +197,23 @@ export function completeSession({
     const countsToday = !!station && rating === 3 && !station.perfectToday;
     const justRetired = !!station && !station.retired && countsToday && station.limit > 0 && station.perfect + 1 >= station.limit;
     if (station?.retired && !parked) useExtraRide(childId, subject, unitId);
-    // Ohne eine einzige richtige Antwort gibt es keine Sterne – sonst lohnt es sich, kurze Fahrten einfach durchzuklicken.
-    const noneRight = correct <= 0 && mode !== 'blitz' && !parked;
+    // Unter der Hälfte richtig gibt es keine Sterne – sonst lohnt es sich, kurze Fahrten einfach durchzuklicken und zu raten.
+    const tooFewRight = !enoughRight(correct, total) && mode !== 'blitz' && !parked;
     // Der Tagesbonus gehört zur ersten Fahrt, die Sterne bringt.
-    const firstToday = !parked && !noneRight
-      && !db.prepare('SELECT 1 FROM sessions WHERE child_id = ? AND day = ? AND parked = 0 AND correct > 0').get(childId, day);
+    const firstToday = !parked && !tooFewRight
+      && !db.prepare(`SELECT 1 FROM sessions WHERE child_id = ? AND day = ? AND parked = 0 AND mode != 'blitz' AND ${ENOUGH_RIGHT_SQL}`).get(childId, day);
+    // Die wievielte Fahrt mit genug richtigen Antworten auf dieser Station heute? Fahrten darunter zählen nicht mit –
+    // wer einmal danebenliegt, verliert dadurch keine Sterne für später.
     const runToday =
       mode === 'unit' || mode === 'exam'
-        ? db.prepare('SELECT COUNT(*) AS n FROM sessions WHERE child_id = ? AND day = ? AND mode = ? AND subject = ? AND unit_id = ?')
+        ? db.prepare(`SELECT COUNT(*) AS n FROM sessions WHERE child_id = ? AND day = ? AND mode = ? AND subject = ? AND unit_id = ? AND ${ENOUGH_RIGHT_SQL}`)
             .get(childId, day, mode, subject, unitId).n + 1
         : 1;
 
     const duration = Math.max(0, Math.round((Date.now() - new Date(startedAt).getTime()) / 1000));
     // Sterne der Fahrt selbst (ohne Boni und Tageslimit) – zählen auch für die Serie
     const rideStars =
-      mode === 'blitz' || parked || noneRight ? 0 : short ? shortRideStars(rating, runToday, total, full) : sessionStars(rating, runToday);
+      mode === 'blitz' || parked || tooFewRight ? 0 : short ? shortRideStars(rating, runToday, total, full) : sessionStars(rating, runToday);
     db.prepare(
       `INSERT INTO sessions (id, child_id, subject, unit_id, mode, day, started_at, finished_at, total, correct, rating, stars, duration_sec, best_combo, run_today, boosted, parked, ride_stars)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?)`
@@ -215,7 +224,7 @@ export function completeSession({
 
     const W = worldOf(childId);
     const rewards = [];
-    if (mode !== 'blitz' && !parked && !noneRight) {
+    if (rideStars > 0) {
       const repeat = runToday > 1 ? ` (${runToday}. ${W.ride.s} heute)` : '';
       const stars = rideStars;
       rewards.push({ kind: 'session', amount: stars, note: `${unitTitle}: ${fmtScore(correct)} von ${total} richtig${repeat}` });
@@ -301,7 +310,7 @@ export function completeSession({
       correct,
       rating,
       short,
-      noneRight,
+      tooFewRight,
       awarded,
       capped,
       adult,

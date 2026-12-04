@@ -198,11 +198,15 @@ Jede Fahrt wird mit 1 bis 3 Sternen bewertet (unter 70 % richtig: 1 Stern, ab 70
 |---|---|
 | 1. Fahrt | Bewertung × 2 (2, 4 oder 6) |
 | 2. Fahrt | Bewertung × 1 (1, 2 oder 3) |
-| ab der 3. Fahrt | 1 |
-
-Eine Fahrt, bei der keine einzige Antwort richtig war, bringt keine Sterne (auch keinen Tagesbonus). Sie zählt trotzdem als Übung. So lohnt es sich nicht, kurze Fahrten einfach durchzuklicken.
+| ab der 3. Fahrt | keine (am nächsten Tag wieder) |
 
 So lohnt sich Wiederholen weiterhin, aber eine leichte Station immer wieder abzufahren bringt kaum etwas. Die Endbahnhof-Prüfung ist genauso gestaffelt (pro Linie). Das Fehler-Training und die Wiederholung bringen immer Bewertung × 2: Sie enthalten nur Aufgaben, die noch nicht sitzen oder gerade fällig sind.
+
+Sterne gibt es erst, wenn **mindestens die Hälfte** der Antworten richtig war (bei einer 3er-Fahrt also 2, halbe Punkte zählen mit). Eine Fahrt darunter bringt keine Sterne und auch keinen Tagesbonus, zählt aber als Übung und nicht als Fahrt für die Staffel oben. Wer einmal danebenliegt, verliert also nichts für später.
+
+Wer in ein Eingabefeld nur einen einzelnen Buchstaben tippt, obwohl die Lösung ein ganzes Wort ist, hat die Aufgabe **übersprungen**: Sie bringt keinen Punkt und ändert nichts an der Wiederholung mit Abständen. Zahlen und kurze Lösungen wie „a“ oder „an“ sind davon ausgenommen.
+
+Diese Regeln gibt es, weil sich sonst Raten lohnt: Kurze Fahrten auf immer derselben Station, in ein paar Sekunden durchgeklickt, brachten mit einem Zufallstreffer genauso einen Stern wie eine fehlerfreie Fahrt.
 
 | Bonus | Sterne |
 |---|---|
