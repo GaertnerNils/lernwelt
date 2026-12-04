@@ -937,7 +937,9 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       if (res.note) lines.push(h('p.explain', res.note));
     } else {
       // Bei Zahlen ist es eine Ziffer – und dort ein echter Rechenfehler, darum ohne zweiten Versuch.
-      title = res.caseOnly ? 'Fast! Nur groß und klein stimmen noch nicht.'
+      // Nur ein Buchstabe, wo ein ganzes Wort gefragt war: zählt als übersprungen (kein Punkt, keine Wiederholung).
+      title = res.skipped ? 'Übersprungen – hier ist die Lösung.'
+        : res.caseOnly ? 'Fast! Nur groß und klein stimmen noch nicht.'
         : res.almost ? (/^[\d\s.]+$/.test(res.solution ?? '') ? 'Fast! Nur eine Ziffer falsch.' : 'Fast! Nur ein Buchstabe falsch.') : 'Nicht ganz.';
       // Beim schriftlichen Rechnen stehen in den Kästchen jetzt die richtigen Ziffern – die eigene Eingabe soll sichtbar bleiben.
       if (q.type === 'column' && q.entered) lines.push(h('p.explain', `Du hast ${q.entered} eingetragen.`));
@@ -1160,14 +1162,16 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
             result.week && !result.weekDay && !result.week.countedToday
               ? h('p.muted', weekHint(result.week))
               : null,
-            result.noneRight
-              ? h('p.muted', 'Diesmal war noch keine Antwort richtig – dafür gibt es keine Sterne. Magst du es nochmal in Ruhe probieren?')
+            result.tooFewRight
+              ? h('p.muted', 'Diesmal war weniger als die Hälfte richtig – Sterne gibt es ab der Hälfte. Magst du es nochmal in Ruhe probieren?')
               : null,
             result.capped > 0 ? h('p.muted', 'Dein Sterne-Limit für heute ist erreicht. Morgen gibt es wieder neue – üben lohnt sich trotzdem!') : null,
-            !result.capped && !result.noneRight && result.runToday >= 2 && ['unit', 'exam'].includes(result.mode)
+            !result.capped && !result.tooFewRight && result.runToday >= 2 && ['unit', 'exam'].includes(result.mode)
               ? h('p.muted', result.runToday === 2
                   ? `${cap(W.ride.art('dein', 'nom'))} 2. ${W.ride.s} ${result.mode === 'exam' ? `zu ${W.terminus.dies('dat')}` : W.station.onThis} heute – dafür gibt es halbe Sterne. Neue ${W.station.p} bringen mehr!`
-                  : `${cap(W.station.onThis)} gibt es heute nur noch 1 Stern. ${cap(W.station.onOthers)} gibt es wieder die vollen Sterne.`)
+                  : result.mode === 'exam'
+                    ? `Für ${W.terminus.dies('acc')} gibt es heute keine Sterne mehr – morgen wieder.`
+                    : `${cap(W.station.onThis)} gibt es heute keine Sterne mehr – morgen wieder. ${cap(W.station.onOthers)} gibt es die vollen Sterne.`)
               : null,
             h('p', h('strong', 'Du hast jetzt ', balanceEl, ' Sterne.'))),
       result.newBadges.length

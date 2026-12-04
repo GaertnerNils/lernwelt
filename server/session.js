@@ -436,6 +436,17 @@ function checkAnswer(q, given) {
   return result;
 }
 
+/**
+ * Höchstens ein Zeichen getippt, wo die Lösung ein ganzes Wort ist: Das ist kein Versuch, sondern übersprungen.
+ * Es bringt keinen Punkt und ändert nichts an der Wiederholung (sonst landen Aufgaben wieder ganz vorn, die das
+ * Kind vielleicht kann). Zahlen und kurze Lösungen wie „a“ oder „an“ sind ausgenommen – dort ist ein Zeichen eine echte Antwort.
+ */
+function isSkip(q, given) {
+  if (q.pub.type !== 'input' || q.pub.numeric || q.expected.some((e) => /\d/.test(e))) return false;
+  const len = (t) => normalize(t).replace(/\s/g, '').length;
+  return len(given) <= 1 && q.expected.every((e) => len(e) >= 3);
+}
+
 const logAnswer = db.prepare(
   `INSERT INTO answers (session_id, child_id, subject, unit_id, item_key, qtype, correct, first_try, given, expected, created_at)
    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
@@ -456,7 +467,7 @@ export function answerQuestion(sessionId, qid, given) {
     givenText = `${mistakes} Fehler`;
   } else {
     givenText = Array.isArray(given) ? given.join(' ') : String(given ?? '');
-    result = checkAnswer(q, givenText);
+    result = isSkip(q, givenText) ? { correct: false, skipped: true } : checkAnswer(q, givenText);
     // Angetippt statt geschrieben: Ein Buchstabe Unterschied ist dann kein Vertipper, sondern eine andere Antwort.
     if (q.switched) delete result.almost;
   }
@@ -489,7 +500,7 @@ export function answerQuestion(sessionId, qid, given) {
   s.bestCombo = Math.max(s.bestCombo, s.combo);
 
   log(result.correct, firstTry && !helped);
-  if (q.key && firstTry) {
+  if (q.key && firstTry && !result.skipped) {
     const { becameKnown } = recordAnswer({
       childId: s.childId, key: q.key, subject: s.subject, unitId: q.unitId, at: now, blitz: s.mode === 'blitz',
       outcome: credit === 1 ? 'right' : credit ? 'half' : 'wrong',
