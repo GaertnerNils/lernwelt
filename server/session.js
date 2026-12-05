@@ -1,7 +1,7 @@
 import { db } from './db.js';
 import { subjects, vocabKey, exerciseKey, getGenerator, mediaUrl, publicUnit, rideCap } from './content.js';
 import { completeSession, activeBoost, boostApplies } from './rewards.js';
-import { lineStatus, lineUnits, blitzTopics, archivedUnits, worldOf } from './progress.js';
+import { lineStatus, lineUnits, blitzTopics, archivedUnits, worldOf, starRunsToday, nextRideStars, stationState } from './progress.js';
 import { practiceItems, recordAnswer } from './srs.js';
 import { normalize, levenshtein, shuffle, pick, randomId, nowIso, localDay } from './util.js';
 
@@ -385,6 +385,9 @@ export function startSession({ childId, subjectId, unitId, line: lineId, topic: 
     mode,
     seconds: mode === 'blitz' ? BLITZ_SECONDS : null,
     boosted: session.boosted,
+    // Diese Fahrt bringt keine Sterne (ab der 3. Fahrt mit Sternen heute, oder Abstellgleis) – das zeigt die Fahrt oben an.
+    noStars: (mode === 'unit' || mode === 'exam')
+      && (nextRideStars(starRunsToday(childId, mode, subjectId, refId)) === 'none' || (mode === 'unit' && stationState(childId, subjectId, refId).parked)),
     speechLang: mode === 'blitz' ? null : subject.meta.speechLang ?? null,
     spelling,
     // copy: nach einem Fehler die Lösung einmal abschreiben – bei Vokabeln und Schulkarten, wo es um die Schreibweise geht

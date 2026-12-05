@@ -4,7 +4,7 @@ import { subjects, itemLabel } from './content.js';
 import { localDay, nowIso, fmtScore } from './util.js';
 import {
   streak, dailyPlan, stampCount, examsPassed, xpOf, rankInfo, worldOf, PASSED_SQL, stationState, useExtraRide, nextStation,
-  rideStarsOn, weekBonus, weekInfo, STREAK_MIN_STARS,
+  rideStarsOn, weekBonus, weekInfo, STREAK_MIN_STARS, ENOUGH_RIGHT_SQL, enoughRight, starRunsToday, nextRideStars,
 } from './progress.js';
 import { grantLootbox } from './lootbox.js';
 import { grantRandomSkin } from './avatars.js';
@@ -149,10 +149,6 @@ export function shortRideStars(rating, runToday, total, full) {
   return stars ? Math.max(1, Math.round((stars * total) / full)) : 0;
 }
 
-/** Sterne gibt es erst, wenn mindestens die Hälfte richtig war (halbe Punkte zählen mit) – mit Raten kommt man da kaum hin. */
-export const ENOUGH_RIGHT_SQL = 'correct * 2 >= total';
-export const enoughRight = (correct, total) => correct * 2 >= total;
-
 /**
  * Schließt eine Übung ab: speichert sie, vergibt Sterne (mit Tageslimit), Abzeichen, Fahrplan-Stempel, XP, Lootboxen und den Bonus der Wochenkarte.
  * mode: 'unit' | 'review' | 'due' | 'exam' (unitId = Linie) | 'blitz' (unitId = Blitz-Thema, keine Sterne für die Runde selbst)
@@ -205,10 +201,7 @@ export function completeSession({
     // Die wievielte Fahrt mit genug richtigen Antworten auf dieser Station heute? Fahrten darunter zählen nicht mit –
     // wer einmal danebenliegt, verliert dadurch keine Sterne für später.
     const runToday =
-      mode === 'unit' || mode === 'exam'
-        ? db.prepare(`SELECT COUNT(*) AS n FROM sessions WHERE child_id = ? AND day = ? AND mode = ? AND subject = ? AND unit_id = ? AND ${ENOUGH_RIGHT_SQL}`)
-            .get(childId, day, mode, subject, unitId).n + 1
-        : 1;
+      mode === 'unit' || mode === 'exam' ? starRunsToday(childId, mode, subject, unitId, day) + 1 : 1;
 
     const duration = Math.max(0, Math.round((Date.now() - new Date(startedAt).getTime()) / 1000));
     // Sterne der Fahrt selbst (ohne Boni und Tageslimit) – zählen auch für die Serie
@@ -326,6 +319,8 @@ export function completeSession({
       comboRecord: mode !== 'blitz' && bestCombo >= 3 && bestCombo > prevCombo,
       newCard: mode === 'unit' && rating === 3 && prevBest < 3,
       runToday,
+      // Was die nächste Fahrt hier heute bringt ('full' | 'half' | 'none') – für den Nochmal-Knopf am Ziel
+      nextStars: mode === 'unit' || mode === 'exam' ? nextRideStars(runToday - (tooFewRight ? 1 : 0)) : 'full',
       boosted: boosted && mode !== 'blitz' && !parked,
       station: station
         ? {

@@ -157,6 +157,23 @@ const PERFECT_SQL = 'COUNT(DISTINCT CASE WHEN rating = 3 THEN (CASE WHEN finishe
 const PERFECT_TODAY_SQL = 'COALESCE(MAX(rating = 3 AND day = ? AND finished_at >= ?), 0)';
 const retireSince = () => getSetting('retireDaysSince') ?? '';
 
+/** Sterne gibt es erst, wenn mindestens die Hälfte richtig war (halbe Punkte zählen mit) – mit Raten kommt man da kaum hin. */
+export const ENOUGH_RIGHT_SQL = 'correct * 2 >= total';
+export const enoughRight = (correct, total) => correct * 2 >= total;
+
+/**
+ * Was bringt die nächste Fahrt auf einer Station (bzw. zu einem Endbahnhof) heute, nach so vielen Fahrten mit Sternen?
+ * 'full' · 'half' (2. Fahrt) · 'none' (ab der 3. Fahrt, am nächsten Tag wieder). Siehe sessionStars in rewards.js.
+ */
+export const nextRideStars = (starRunsToday) => (starRunsToday <= 0 ? 'full' : starRunsToday === 1 ? 'half' : 'none');
+
+/** Wie viele Fahrten auf dieser Station (mode 'unit') bzw. zu diesem Endbahnhof (mode 'exam', unitId = Linie) heute schon Sterne bringen durften. */
+export function starRunsToday(childId, mode, subjectId, unitId, day = localDay()) {
+  return db
+    .prepare(`SELECT COUNT(*) AS n FROM sessions WHERE child_id = ? AND day = ? AND mode = ? AND subject = ? AND unit_id = ? AND ${ENOUGH_RIGHT_SQL}`)
+    .get(childId, day, mode, subjectId, unitId).n;
+}
+
 /** SQL-Bedingung: die Station der Zeile (subject, unit_id) ist für das Kind nicht archiviert. */
 export const notArchivedSql = (t) =>
   `NOT EXISTS (SELECT 1 FROM unit_state us WHERE us.child_id = ${t}.child_id AND us.subject = ${t}.subject AND us.unit_id = ${t}.unit_id AND us.archived = 1)`;
@@ -213,18 +230,20 @@ export function unitProgress(childId) {
   const rows = db
     .prepare(
       `SELECT subject, unit_id, MAX(rating) AS best, COUNT(*) AS runs, ${PERFECT_SQL} AS perfect,
-              ${PERFECT_TODAY_SQL} AS perfectToday, SUM(day = ?) AS today,
+              ${PERFECT_TODAY_SQL} AS perfectToday, SUM(day = ?) AS today, SUM(day = ? AND ${ENOUGH_RIGHT_SQL}) AS starRuns,
               ROUND(AVG(correct * 100.0 / total)) AS avg, MAX(finished_at) AS last
        FROM sessions WHERE child_id = ? AND mode = 'unit' GROUP BY subject, unit_id`
     )
-    .all(since, today, since, today, childId);
+    .all(since, today, since, today, today, childId);
   const states = db.prepare('SELECT subject, unit_id, archived, extra_rides FROM unit_state WHERE child_id = ?').all(childId);
   const out = {};
   const entry = (sid, uid) =>
-    ((out[sid] ??= {})[uid] ??= { best: 0, runs: 0, perfect: 0, perfectToday: false, today: 0, avg: null, last: null });
+    ((out[sid] ??= {})[uid] ??= { best: 0, runs: 0, perfect: 0, perfectToday: false, today: 0, nextStars: 'full', avg: null, last: null });
   for (const r of rows) {
     Object.assign(entry(r.subject, r.unit_id), {
       best: r.best, runs: r.runs, perfect: r.perfect, perfectToday: !!r.perfectToday, today: r.today, avg: r.avg, last: r.last,
+      // Was die nächste Fahrt hier heute bringt – die Karte und die Station zeigen es vorher an
+      nextStars: nextRideStars(r.starRuns),
     });
   }
   const stateOf = new Map(states.map((s) => [`${s.subject}/${s.unit_id}`, s]));
@@ -295,10 +314,11 @@ export function lineStatus(childId) {
   const progress = unitProgress(childId);
   const exams = db
     .prepare(
-      `SELECT subject, unit_id AS line, MAX(ROUND(correct * 100.0 / total)) AS best, MAX(${PASSED_SQL}) AS passed
+      `SELECT subject, unit_id AS line, MAX(ROUND(correct * 100.0 / total)) AS best, MAX(${PASSED_SQL}) AS passed,
+              SUM(day = ? AND ${ENOUGH_RIGHT_SQL}) AS starRuns
        FROM sessions WHERE child_id = ? AND mode = 'exam' GROUP BY subject, unit_id`
     )
-    .all(childId);
+    .all(localDay(), childId);
   const out = {};
   for (const [sid, { meta }] of subjects) {
     out[sid] = {};
@@ -310,6 +330,7 @@ export function lineStatus(childId) {
         unlocked: units.every((u) => (progress[sid]?.[u.id]?.best ?? 0) >= 2),
         passed: !!e?.passed,
         best: e?.best ?? null,
+        nextStars: nextRideStars(e?.starRuns ?? 0),
       };
     }
     // Frühere Linien (nach einer Neuaufteilung): nur, wenn der Endbahnhof dort schon bestanden war
