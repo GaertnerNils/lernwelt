@@ -200,7 +200,7 @@ Jede Fahrt wird mit 1 bis 3 Sternen bewertet (unter 70 % richtig: 1 Stern, ab 70
 | 2. Fahrt | Bewertung × 1 (1, 2 oder 3) |
 | ab der 3. Fahrt | keine (am nächsten Tag wieder) |
 
-So lohnt sich Wiederholen weiterhin, aber eine leichte Station immer wieder abzufahren bringt kaum etwas. Die Endbahnhof-Prüfung ist genauso gestaffelt (pro Linie). Das Fehler-Training und die Wiederholung bringen immer Bewertung × 2: Sie enthalten nur Aufgaben, die noch nicht sitzen oder gerade fällig sind.
+So lohnt sich Wiederholen weiterhin, aber eine leichte Station immer wieder abzufahren bringt kaum etwas. Die Endbahnhof-Prüfung ist genauso gestaffelt (pro Linie). Damit das Kind es nicht erst am Ziel merkt, zeigt die App vorher an, wenn es heute keine Sterne mehr gibt: auf dem Netzplan („💤 Heute ohne ★“), auf der Station (Hinweis mit dem Weg zum nächsten Halt, Knopf „Nochmal · ohne ★“), oben während der Fahrt und am Ziel auf dem Knopf „Nochmal fahren · ohne ★“. Das Fehler-Training und die Wiederholung bringen immer Bewertung × 2: Sie enthalten nur Aufgaben, die noch nicht sitzen oder gerade fällig sind.
 
 Sterne gibt es erst, wenn **mindestens die Hälfte** der Antworten richtig war (bei einer 3er-Fahrt also 2, halbe Punkte zählen mit). Eine Fahrt darunter bringt keine Sterne und auch keinen Tagesbonus, zählt aber als Übung und nicht als Fahrt für die Staffel oben. Wer einmal danebenliegt, verliert also nichts für später.
 

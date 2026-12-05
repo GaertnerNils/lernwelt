@@ -435,7 +435,8 @@ async function subjectView(id, subjectId) {
                 h('span.st-text',
                   h('span.st-name', `${W.icons.terminus} ${W.terminus.s}`),
                   h('span.st-sub', exam.passed ? `Bestanden (bestes Ergebnis ${exam.best} %) – ${W.say.again.toLowerCase()}?` : `Alle ${W.station.p} ${W.line.der('gen')} gemischt.`),
-                  exam.passed ? null : h('span.st-flag', 'Jetzt offen')),
+                  exam.passed ? null : h('span.st-flag', 'Jetzt offen'),
+                  exam.nextStars === 'none' ? h('span.st-flag.nostars', { title: 'Morgen gibt es hier wieder Sterne' }, '💤 Heute ohne ★') : null),
                 h('span.term-icon', { 'aria-hidden': 'true' }, exam.passed ? '🏆' : '🎯'))
             : h('span.term-locked',
                 h('span.stop', { 'aria-hidden': 'true' }, stopArt('chest-locked')),
@@ -467,6 +468,8 @@ async function subjectView(id, subjectId) {
             u === next ? h('span.st-flag', W.say.next) : null,
             p?.parked ? h('span.st-flag.parked', `${W.icons.parked} ${W.say.parkedFlag}`) : null,
             p?.retired && !p.parked ? h('span.st-flag.back', `🔄 Noch ${p.extraRides}× mit Sternen`) : null,
+            // Ab der 3. Fahrt mit Sternen heute bringt die Station nichts mehr – schon auf der Karte sichtbar, nicht erst am Ziel
+            p?.nextStars === 'none' && !p.parked ? h('span.st-flag.nostars', { title: 'Morgen gibt es hier wieder Sterne' }, '💤 Heute ohne ★') : null,
             !ov.child.adult && retireAfter > 0 && p?.perfect > 0 && !p.retired
               ? h('span.loot-tag', { title: `An ${p.perfect} von ${retireAfter} Tagen 3 Sterne – dann gibt es eine Lootbox` }, `🎁 ${p.perfect}/${retireAfter}`)
               : null,
@@ -695,8 +698,10 @@ async function stationView(id, subjectId, unitId) {
 
   const nextHref = next ? `#/kid/${id}/station/${next.subject}/${next.unit}` : null;
   const otherSubject = next && next.subject !== subjectId ? ` (${next.subjectName})` : '';
-  // Heute schon geschafft oder auf dem Abstellgleis: lieber weiter zum nächsten Halt
-  const moveOn = nextHref && (p?.parked || (p?.today > 0 && p.best >= 2));
+  // Ab der 3. Fahrt mit Sternen heute gibt es hier keine Sterne mehr (morgen wieder) – das soll vor dem Losfahren klar sein.
+  const noStars = !p?.parked && p?.nextStars === 'none';
+  // Heute schon geschafft, heute keine Sterne mehr oder auf dem Abstellgleis: lieber weiter zum nächsten Halt
+  const moveOn = nextHref && (p?.parked || noStars || (p?.today > 0 && p.best >= 2));
   const status = p?.parked
     ? h('p.parked-note', `${W.icons.parked} ${W.say.parkedFlag}: ${cap(W.station.dies('acc'))} hast du oft genug mit 3 Sternen geschafft. Hier gibt es keine Sterne mehr – üben darfst du trotzdem.`)
     : p?.retired
@@ -717,11 +722,15 @@ async function stationView(id, subjectId, unitId) {
       starRow(p?.best ?? 0),
       h('span', p?.runs ? `${p.runs}× ${W.say.done} · im Schnitt ${p.avg} % richtig` : 'Hier warst du noch nie – los geht’s!')),
     status,
-    moveOn
-      ? h('p.next-note',
-          p.parked ? `Neue Sterne gibt es ${W.say.nextDat}: ` : `Hier warst du heute schon. ${cap(W.say.nextDat)} gibt es wieder volle Sterne: `,
-          h('a', { href: nextHref }, `${next.icon} ${next.title}${otherSubject} →`))
-      : null,
+    noStars
+      ? h('p.nostars-note',
+          `💤 ${cap(W.station.onThis)} gab es heute schon zwei ${W.ride.p} mit Sternen. Heute bringt ${W.station.dies()} keine Sterne mehr – morgen wieder. Üben darfst du trotzdem.`,
+          nextHref ? h('span', ` Volle Sterne gibt es ${W.say.nextDat}: `, h('a', { href: nextHref }, `${next.icon} ${next.title}${otherSubject} →`)) : null)
+      : moveOn
+        ? h('p.next-note',
+            p.parked ? `Neue Sterne gibt es ${W.say.nextDat}: ` : `Hier warst du heute schon. ${cap(W.say.nextDat)} gibt es wieder volle Sterne: `,
+            h('a', { href: nextHref }, `${next.icon} ${next.title}${otherSubject} →`))
+        : null,
     unit.explain.length
       ? h('section.panel.merke', h('h2', '📌 Merke'), renderExplain(unit.explain, subject.speechLang))
       : null,
@@ -742,7 +751,7 @@ async function stationView(id, subjectId, unitId) {
   // Kleine Stationen ohne Wörter haben eine kürzere ganze Fahrt (rideCap, z. B. die Kontinente: 7) – der Knopf für die
   // ganze Fahrt zeigt dann diese Zahl.
   const most = unit.rideCap ? Math.min(n, unit.rideCap) : n;
-  const rideLabel = () => (moveOn ? '🔁 Nochmal' : `${W.icons.ride} ${W.say.start} · ${Math.min(prefs.rideLength ?? n, most)} Aufgaben`);
+  const rideLabel = () => (noStars ? '🔁 Nochmal · ohne ★' : moveOn ? '🔁 Nochmal' : `${W.icons.ride} ${W.say.start} · ${Math.min(prefs.rideLength ?? n, most)} Aufgaben`);
   const lengths = [...new Set([3, 5, n])].filter((x) => x === n || x < most);
   const lenNote = h('span.len-note');
   const lenPick = h('.ride-length', { role: 'radiogroup', 'aria-label': `Wie lang soll ${W.ride.der()} sein?` },
@@ -755,7 +764,7 @@ async function stationView(id, subjectId, unitId) {
   const syncLength = () => {
     const cur = prefs.rideLength ?? n;
     lenPick.querySelectorAll('button').forEach((b) => b.setAttribute('aria-checked', String(Number(b.dataset.len) === cur)));
-    lenNote.textContent = Math.min(cur, most) < most ? 'weniger ★' : 'volle ★';
+    lenNote.textContent = noStars ? 'heute keine ★' : Math.min(cur, most) < most ? 'weniger ★' : 'volle ★';
     ride.textContent = rideLabel();
   };
   const ride = h('button.btn.big', {

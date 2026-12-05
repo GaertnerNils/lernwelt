@@ -64,6 +64,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       h('button.icon-btn', { type: 'button', title: `${W.ride.s} abbrechen`, 'aria-label': `${W.ride.s} abbrechen`, onclick: exit }, '✕'),
       h('.track', { role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': total }, h('.rail'), railDone, trackDots, train),
       count),
+    // Bringt diese Fahrt keine Sterne (heute schon zwei Fahrten mit Sternen hier, oder Abstellgleis), steht das von Anfang an da.
+    session.noStars ? h('p.nostars-note.ride-nostars', `💤 ${cap(W.ride.dies())} bringt heute keine Sterne – üben darfst du trotzdem.`) : null,
     comboBadge,
     catSlot,
     stage);
@@ -1163,12 +1165,14 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
               ? h('p.muted', weekHint(result.week))
               : null,
             result.tooFewRight
-              ? h('p.muted', 'Diesmal war weniger als die Hälfte richtig – Sterne gibt es ab der Hälfte. Magst du es nochmal in Ruhe probieren?')
+              ? h('p.muted', result.nextStars === 'none'
+                  ? `Diesmal war weniger als die Hälfte richtig – Sterne gibt es ab der Hälfte. ${cap(W.station.onThis)} gibt es heute aber ohnehin keine Sterne mehr – morgen wieder.`
+                  : 'Diesmal war weniger als die Hälfte richtig – Sterne gibt es ab der Hälfte. Magst du es nochmal in Ruhe probieren?')
               : null,
             result.capped > 0 ? h('p.muted', 'Dein Sterne-Limit für heute ist erreicht. Morgen gibt es wieder neue – üben lohnt sich trotzdem!') : null,
             !result.capped && !result.tooFewRight && result.runToday >= 2 && ['unit', 'exam'].includes(result.mode)
               ? h('p.muted', result.runToday === 2
-                  ? `${cap(W.ride.art('dein', 'nom'))} 2. ${W.ride.s} ${result.mode === 'exam' ? `zu ${W.terminus.dies('dat')}` : W.station.onThis} heute – dafür gibt es halbe Sterne. Neue ${W.station.p} bringen mehr!`
+                  ? `${cap(W.ride.art('dein', 'nom'))} 2. ${W.ride.s} ${result.mode === 'exam' ? `zu ${W.terminus.dies('dat')}` : W.station.onThis} heute – dafür gibt es halbe Sterne. ${cap(W.ride.der('nom', 'nächst'))} hier bringt heute keine Sterne mehr. Neue ${W.station.p} bringen mehr!`
                   : result.mode === 'exam'
                     ? `Für ${W.terminus.dies('acc')} gibt es heute keine Sterne mehr – morgen wieder.`
                     : `${cap(W.station.onThis)} gibt es heute keine Sterne mehr – morgen wieder. ${cap(W.station.onOthers)} gibt es die vollen Sterne.`)
@@ -1204,12 +1208,15 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       })));
   }
 
+  /** „Nochmal fahren“ – mit dem Hinweis, wenn die nächste Fahrt hier heute keine Sterne mehr bringt. */
+  const againLabel = (result) => `🔁 ${W.say.again}${result.nextStars === 'none' || result.station?.parked ? ' · ohne ★' : ''}`;
+
   /** Der Hauptknopf am Ziel: nach einer geschafften Fahrt zum nächsten Halt, sonst nochmal fahren. */
   function arrivalMain(result) {
     const done = result.exam ? result.exam.passed : result.rating >= 2 || result.station?.parked || result.station?.justRetired;
     return done && result.next && onNext
       ? h('button.btn.line.big', { type: 'button', onclick: () => onNext(result.next) }, `${W.icons.next} ${W.say.next}: ${result.next.icon} ${result.next.title}`)
-      : h('button.btn.line.big', { type: 'button', onclick: onAgain }, `🔁 ${W.say.again}`);
+      : h('button.btn.line.big', { type: 'button', onclick: onAgain }, againLabel(result));
   }
 
   /** Nach einer geschafften Fahrt geht es zum nächsten Halt, nicht nochmal auf dieselbe Station. */
@@ -1219,7 +1226,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       ? h('button.btn.big', { type: 'button', class: done ? 'line' : 'ghost', onclick: () => onNext(result.next) },
           `${W.icons.next} ${W.say.next}: ${result.next.icon} ${result.next.title}${result.next.subject !== subject && result.next.subjectName ? ` (${result.next.subjectName})` : ''}`)
       : null;
-    const again = h('button.btn.big', { type: 'button', class: done && next ? 'ghost' : 'line', onclick: onAgain }, `🔁 ${W.say.again}`);
+    const again = h('button.btn.big', { type: 'button', class: done && next ? 'ghost' : 'line', onclick: onAgain }, againLabel(result));
     const map = h('button.btn.ghost.big', { type: 'button', onclick: onMap }, `${W.icons.map} ${W.map.zu}`);
     return h('.actions', done ? [next, again, map] : [again, next, map]);
   }
