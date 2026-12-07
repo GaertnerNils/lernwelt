@@ -20,7 +20,9 @@ export const XP = { answer: 10, stamp: 50, exam: 100 };
 export function xpOf(childId) {
   const answers = db.prepare('SELECT COALESCE(SUM(correct), 0) AS n FROM sessions WHERE child_id = ?').get(childId).n;
   const stamps = db.prepare('SELECT COUNT(*) AS n FROM daily_plans WHERE child_id = ? AND completed_at IS NOT NULL').get(childId).n;
-  return answers * XP.answer + stamps * XP.stamp + examsPassed(childId) * XP.exam;
+  // Abenteuer: XP für richtige Antworten und den besiegten Drachen (siehe adventure.js)
+  const adventure = db.prepare('SELECT COALESCE(SUM(xp), 0) AS n FROM adventures WHERE child_id = ?').get(childId).n;
+  return answers * XP.answer + stamps * XP.stamp + examsPassed(childId) * XP.exam + adventure;
 }
 
 export function rankInfo(xp, theme) {

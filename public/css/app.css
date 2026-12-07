@@ -1652,3 +1652,97 @@ button.blitz-tile[disabled] { opacity: 0.6; cursor: progress; }
 [data-thema='ruhig'] .blitz-tile { background: linear-gradient(120deg, #6b5b95, #8a6a8f); }
 [data-thema='ruhig'] .blitz-tile.due { background: linear-gradient(120deg, #477a66, #4f7f8f); }
 [data-thema='ruhig'] .blitz-tile.review { background: linear-gradient(120deg, #a0586a, #a8745a); }
+
+/* ---------------------------------------------------------------- Höhlen-Abenteuer (adventure.js)
+   Eigener Höhlen-Look in jedem Thema; die Fragen-Karte darin bleibt im Thema. */
+a.adv-card { border-color: #5b4a7a; }
+.adv-sign { border-color: #5b4a7a; }
+.adv-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.adv-chip {
+  display: flex; align-items: center; gap: 10px; min-height: 60px; padding: 10px 14px; border-radius: 14px; text-align: left;
+  font: inherit; color: var(--ink); background: var(--paper-2); border: 3px solid var(--rule); touch-action: manipulation;
+}
+.adv-chip strong, .adv-chip small { display: block; }
+.adv-chip small { color: var(--muted); }
+.adv-chip-icon { font-size: 1.6rem; }
+.adv-chip[aria-pressed='true'] { border-color: #7c5cc4; background: color-mix(in srgb, #7c5cc4 18%, var(--paper)); }
+.adv-chip[aria-pressed='false'] .adv-chip-icon { filter: grayscale(1); opacity: 0.5; }
+.adv-rules ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.adv-msg { margin: 0; color: var(--signal); font-weight: 600; }
+.adv-msg:empty { display: none; }
+.btn.adv-go { background: #7c5cc4; color: #fff; }
+.adv-bestiary { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.adv-beast { display: grid; justify-items: center; text-align: center; gap: 2px; padding: 12px 8px; border-radius: 14px; background: var(--paper-2); border: 2px dashed var(--rule); }
+.adv-beast.seen { border-style: solid; }
+.adv-beast-icon { font-size: 2.2rem; }
+.adv-beast small { color: var(--muted); }
+.adv-stats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; color: var(--ink-2); font-weight: 600; }
+
+.adv {
+  --cave: #1d1828; --cave-2: #2a2338; --cave-ink: #efe8fb; --cave-muted: #b3a8c9; --cave-edge: #463b5c;
+  max-width: 760px; margin: 0 auto;
+}
+.adv-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.adv-room { flex: 1; font-weight: 700; color: var(--ink-2); }
+.adv-hearts { order: 5; flex-basis: 100%; font-size: 1.2rem; letter-spacing: -1px; line-height: 1.2; }
+.adv-hearts .adv-empty { opacity: 0.45; }
+.adv-hearts.hurt { animation: adv-shake 0.4s ease; }
+.adv-pill { font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--paper); box-shadow: var(--shadow); white-space: nowrap; }
+.adv-stage {
+  background: radial-gradient(ellipse at 50% 0%, var(--cave-2), var(--cave) 70%); color: var(--cave-ink);
+  border-radius: 22px; padding: 18px 16px 14px; box-shadow: var(--shadow); border: 3px solid var(--cave-edge);
+}
+.adv-scene h2 { text-align: center; font-size: 1.25rem; margin: 4px 0 14px; }
+.adv-center { text-align: center; }
+.adv-big { font-size: 4.2rem; line-height: 1.1; }
+.adv-doors { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.adv-door {
+  display: grid; justify-items: center; gap: 4px; padding: 22px 10px 16px; min-height: 170px; font: inherit; color: var(--cave-ink);
+  background: linear-gradient(#4a3b2a, #33281c); border: 4px solid #6b5639; border-radius: 80px 80px 14px 14px;
+  touch-action: manipulation; transition: transform 0.1s ease;
+}
+.adv-door:active { transform: scale(0.97); }
+.adv-door.boss { grid-column: 1 / -1; border-color: #a0446a; background: linear-gradient(#4a2338, #2d1622); }
+.adv-door-icon { font-size: 2.8rem; }
+.adv-door small { color: var(--cave-muted); }
+.adv-scene .btn.ghost { color: var(--cave-ink); border-color: var(--cave-edge); }
+.adv-scene p.adv-center { margin: 14px 0 0; }
+.adv-enemy { display: grid; justify-items: center; gap: 4px; margin-bottom: 14px; }
+.adv-enemy-icon { font-size: 4.5rem; line-height: 1.1; animation: adv-bob 2.4s ease-in-out infinite; }
+.adv-enemy.boss .adv-enemy-icon { font-size: 6rem; }
+.adv-enemy.hit .adv-enemy-icon { animation: adv-hit 0.45s ease; }
+.adv-enemy.windup .adv-enemy-icon { animation: adv-windup 0.9s ease-in-out infinite alternate; }
+.adv-hpbar { width: min(260px, 70%); height: 12px; border-radius: 6px; background: #000a; overflow: hidden; border: 2px solid var(--cave-edge); }
+.adv-hpbar span { display: block; height: 100%; background: linear-gradient(90deg, #d7263d, #ff6b5a); transition: width 0.4s ease; }
+.adv-enemy small { color: var(--cave-muted); }
+.adv-actions { display: grid; gap: 10px; }
+.adv-ask { text-align: center; font-weight: 700; font-size: 1.1rem; margin: 0 0 2px; }
+.adv-act {
+  display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 16px; border-radius: 16px; text-align: left;
+  font: inherit; color: var(--cave-ink); background: var(--cave-2); border: 3px solid var(--cave-edge); touch-action: manipulation;
+}
+.adv-act:active { transform: scale(0.98); }
+.adv-act strong, .adv-act small { display: block; }
+.adv-act small { color: var(--cave-muted); }
+.adv-act-icon { font-size: 1.8rem; }
+.adv-q { color: var(--ink); border-top-color: #7c5cc4; }
+.adv-weapon { font-size: 0.85rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, #7c5cc4 20%, var(--paper)); color: var(--ink); }
+.adv-log { list-style: none; margin: 14px 0 0; padding: 10px 12px; border-radius: 12px; background: #0006; min-height: 2.6em; }
+.adv-log li { font-weight: 600; }
+.adv-log li.old { color: var(--cave-muted); font-weight: 400; font-size: 0.92rem; }
+.adv-foot { text-align: center; margin: 12px 0 0; }
+.adv-over h2 { font-size: 1.5rem; }
+.adv-loot { list-style: none; padding: 0; margin: 14px auto; display: grid; gap: 6px; font-weight: 600; font-size: 1.1rem; }
+.adv-lootbox { font-weight: 700; color: #ffd76a; }
+.adv-over .btn.ghost { color: var(--cave-ink); border-color: var(--cave-edge); }
+@keyframes adv-bob { 50% { transform: translateY(-6px); } }
+@keyframes adv-hit { 20% { transform: translateX(-10px) rotate(-8deg); filter: brightness(2); } 60% { transform: translateX(8px) rotate(5deg); } }
+@keyframes adv-windup { to { transform: scale(1.12) translateY(4px); } }
+@keyframes adv-shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@media (prefers-reduced-motion: reduce) {
+  .adv-enemy-icon, .adv-hearts.hurt { animation: none !important; }
+}
+@media (max-width: 420px) {
+  .adv-door { min-height: 150px; padding: 18px 6px 12px; }
+  .adv-door-icon { font-size: 2.3rem; }
+}

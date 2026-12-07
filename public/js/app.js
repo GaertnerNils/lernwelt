@@ -2,6 +2,7 @@ import { h, starRow, toast, prefs, speak, canSpeak, rankMeter, sfx, renderExplai
 import { api } from './api.js';
 import { runRide, collectCard } from './player.js';
 import { runBlitz, runChart, familyBoard } from './blitz.js';
+import { adventurePage, adventureCard } from './adventure.js';
 import { parentView } from './parent.js';
 import { lootbox, openedBox, rarityLegend } from './lootbox.js';
 import { faceOf } from './avatar.js';
@@ -54,6 +55,7 @@ const routes = [
   [/^kid\/(\d+)\/tickets$/, ticketsView],
   [/^kid\/(\d+)\/boxen$/, boxesView],
   [/^kid\/(\d+)\/werkstatt$/, werkstattView],
+  [/^kid\/(\d+)\/abenteuer$/, adventureView],
   [/^parent(?:\/(.*))?$/, (rest) => parentView(app, rest ?? '', { reloadMeta: () => loadMeta(true) })],
 ];
 
@@ -234,6 +236,7 @@ async function dashboardView(id) {
     helloCard(id, ov),
     cont,
     planCard(id, ov.plan, meta),
+    adventureCard(id, ov.adventure),
     werkstattCard(id, ov),
     h('h2.section-title', '📚 Deine Fächer'),
     h('section.subject-grid', stats.map((st) => subjectCard(id, st, ov))),
@@ -570,6 +573,14 @@ function boostBanner(id, meta, boost, currentSubject) {
   const href = boost.unit ? `#/kid/${id}/station/${boost.subject}/${boost.unit}`
     : boost.subject && boost.subject !== currentSubject ? `#/kid/${id}/s/${boost.subject}` : null;
   return h('p.boost-note', text, href ? [' ', h('a', { href }, `${W.say.goThere} →`)] : null);
+}
+
+// ================================================================ Höhlen-Abenteuer
+
+async function adventureView(id) {
+  const ov = await kidOverview(id);
+  await adventurePage(app, { childId: Number(id), header: kidBar(ov), homeHash: `#/kid/${id}`, onAgain: () => adventureView(id).catch(showError) });
+  window.scrollTo(0, 0);
 }
 
 // ================================================================ Aufgaben-Werkstatt

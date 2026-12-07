@@ -18,6 +18,7 @@ import {
 import { lootboxes, openLootbox, giftLootbox } from './lootbox.js';
 import { avatarState, equip, grantSkin, cleanAvatar } from './avatars.js';
 import { werkstatt, werkstattCounts, addPuzzle, deletePuzzle, tryPuzzle } from './werkstatt.js';
+import { adventureInfo, adventureSummary, startAdventure, act as adventureAct } from './adventure.js';
 import { THEMES, DEFAULT_THEME } from '../public/js/themes.js';
 
 const PORT = Number(process.env.PORT) || 8080;
@@ -104,6 +105,7 @@ app.get('/api/children/:id/overview', (req, res) => {
     lootboxes: child.adult ? { closed: [], opened: [] } : lootboxes(child.id),
     avatarState: avatarState(child.id),
     werkstatt: werkstattCounts(child.id),
+    adventure: adventureSummary(child.id),
     settings,
   });
 });
@@ -120,6 +122,17 @@ app.delete('/api/children/:id/werkstatt/:pid', (req, res) => {
 });
 app.post('/api/children/:id/werkstatt/:pid/try', (req, res) => {
   res.json(tryPuzzle(childOr404(req.params.id).id, Number(req.params.pid), req.body?.given));
+});
+
+// Höhlen-Abenteuer (adventure.js): Stand und Sammlung, neues Abenteuer, ein Zug
+app.get('/api/children/:id/adventure', (req, res) => {
+  res.json(adventureInfo(childOr404(req.params.id).id));
+});
+app.post('/api/children/:id/adventure', (req, res) => {
+  res.json(startAdventure(childOr404(req.params.id), req.body ?? {}));
+});
+app.post('/api/children/:id/adventure/act', (req, res) => {
+  res.json(adventureAct(childOr404(req.params.id), req.body ?? {}));
 });
 
 /** Nächster Halt nach einer Station (für den Hinweis „Weiter zur nächsten Station“). */

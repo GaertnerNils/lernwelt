@@ -86,7 +86,7 @@ function chooseForBlitz(candidates, stats, n) {
   return out.slice(0, n);
 }
 
-function unitCandidates(subjectId, unit, count) {
+export function unitCandidates(subjectId, unit, count) {
   if (unit.generator) {
     const gen = getGenerator(unit.generator);
     return gen.generate(count, unit).map((ex) => ({
@@ -128,7 +128,7 @@ function vocabDistractors(subject, unit, v, field) {
   return values.slice(0, 3);
 }
 
-function vocabQuestion(subject, cand, stat, canSpeak, onlyChoice = false) {
+export function vocabQuestion(subject, cand, stat, canSpeak, onlyChoice = false) {
   const v = cand.data;
   const unit = cand.unit;
   const box = stat?.box ?? 0;
@@ -198,7 +198,7 @@ function recallTyped(ex, stat, mode) {
   return box >= 2 || (box === 1 && Math.random() < 1 / 3);
 }
 
-function exerciseQuestion(subjectId, cand, canSpeak, stat = null, mode = 'unit') {
+export function exerciseQuestion(subjectId, cand, canSpeak, stat = null, mode = 'unit') {
   const ex = cand.data;
   const map = ex.map ? { src: mediaUrl(subjectId, ex.map), mark: ex.mark ?? null } : null;
   const filled = (ex.q ? ex.q.replace(/_{3,}/, ex.answer) : ex.answer)
@@ -399,7 +399,7 @@ export function startSession({ childId, subjectId, unitId, line: lineId, topic: 
   };
 }
 
-function checkAnswer(q, given) {
+export function checkAnswer(q, given) {
   // Auswahl: die Option kommt wörtlich zurück. Ohne normalize, sonst würde z. B. ":" zu "".
   if (q.pub.type === 'choice') return { correct: q.expected.includes(String(given)) };
   // Zahlen dürfen mit Tausenderpunkten oder Leerzeichen getippt werden: 45.000 und 45 000 zählen wie 45000.
@@ -444,7 +444,7 @@ function checkAnswer(q, given) {
  * Es bringt keinen Punkt und ändert nichts an der Wiederholung (sonst landen Aufgaben wieder ganz vorn, die das
  * Kind vielleicht kann). Zahlen und kurze Lösungen wie „a“ oder „an“ sind ausgenommen – dort ist ein Zeichen eine echte Antwort.
  */
-function isSkip(q, given) {
+export function isSkip(q, given) {
   if (q.pub.type !== 'input' || q.pub.numeric || q.expected.some((e) => /\d/.test(e))) return false;
   const len = (t) => normalize(t).replace(/\s/g, '').length;
   return len(given) <= 1 && q.expected.every((e) => len(e) >= 3);

@@ -154,6 +154,26 @@ CREATE TABLE IF NOT EXISTS avatar_skins (
   created_at TEXT NOT NULL,
   PRIMARY KEY (child_id, skin_id)
 );
+
+-- Abenteuer (Höhlen-Abenteuer, siehe adventure.js): state = der ganze Spielstand als JSON, solange es läuft.
+-- outcome: 'boss' (Drache besiegt), 'ko' (erschöpft), 'left' (selbst beendet). Beute bleibt in jedem Fall.
+-- xp zählt zum Rang (progress.js), defeated = JSON-Liste der besiegten Monster (fürs Monsterbuch).
+CREATE TABLE IF NOT EXISTS adventures (
+  id TEXT PRIMARY KEY,
+  child_id INTEGER NOT NULL REFERENCES children(id) ON DELETE CASCADE,
+  subjects TEXT NOT NULL,
+  rooms INTEGER NOT NULL,
+  state TEXT NOT NULL,
+  started_at TEXT NOT NULL,
+  finished_at TEXT,
+  outcome TEXT,
+  answered INTEGER NOT NULL DEFAULT 0,
+  correct REAL NOT NULL DEFAULT 0,
+  crystals INTEGER NOT NULL DEFAULT 0,
+  xp INTEGER NOT NULL DEFAULT 0,
+  defeated TEXT NOT NULL DEFAULT '[]'
+);
+CREATE INDEX IF NOT EXISTS idx_adventures_child ON adventures(child_id, finished_at);
 `);
 
 // Spalten, die nach der ersten Version dazugekommen sind
