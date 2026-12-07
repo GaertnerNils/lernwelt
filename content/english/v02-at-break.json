@@ -1,0 +1,51 @@
+{
+  "id": "vokabel-at-break",
+  "line": "schultag",
+  "order": 2,
+  "title": "At break",
+  "subtitle": "Pause, Mensa und Turnhalle",
+  "icon": "🥪",
+  "typePhrases": true,
+  "explain": [
+    { "p": "Wo ist was in einer englischen Schule? Und was passiert in der Pause?" },
+    { "ex": [
+      ["I meet my friends at break.", "Ich treffe meine Freunde in der Pause."],
+      ["The science block is near the canteen.", "Das Naturwissenschafts-Gebäude ist in der Nähe der Mensa."],
+      ["On Saturdays, I always do sport.", "Samstags treibe ich immer Sport."],
+      ["I like all subjects except drama.", "Ich mag alle Fächer außer Schauspiel."]
+    ] },
+    { "tip": "In der Pause heißt **at** break, nicht in break." },
+    { "tip": "Sport treiben = **do** sport, nicht make sport. Die Turnhalle heißt **gym** [dʒɪm]: Das g klingt wie „dsch“." },
+    { "tip": "**library** ist die Bücherei, nicht die Buchhandlung (die heißt bookshop). Mehrzahl: one library, two librar**ies**. Das y wird zu **ies**." },
+    { "tip": "**except** = außer. Nicht verwechseln mit **expect** (erwarten)!" },
+    { "tip": "**theatre** schreibt man in England mit **-tre** am Ende. In den USA schreibt man theater." }
+  ],
+  "vocab": [
+    { "en": "break", "de": "die Pause" },
+    { "en": "lunch", "de": "das Mittagessen" },
+    { "en": "except", "de": "außer, bis auf" },
+    { "en": "gym", "de": "die Turnhalle" },
+    { "en": "theatre", "de": "das Theater", "alt": ["theater"] },
+    { "en": "sport", "de": "der Sport; die Sportart" },
+    { "en": "to do sport", "de": "Sport treiben" },
+    { "en": "assembly hall", "de": "die Aula" },
+    { "en": "canteen", "de": "die Kantine, die Mensa" },
+    { "en": "block", "de": "der Block (Gebäude)" },
+    { "en": "library", "de": "die Bibliothek, die Bücherei" },
+    { "en": "routine", "de": "die Routine, der feste Ablauf" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "I meet my friends ___ break.", "de": "Ich treffe meine Freunde in der Pause.", "options": ["at", "in", "on", "to"], "answer": "at", "explain": "in der Pause = **at** break." },
+    { "type": "choice", "q": "On Saturdays, I always ___ sport.", "de": "Samstags treibe ich immer Sport.", "options": ["do", "make", "play", "go"], "answer": "do", "explain": "Sport treiben = **do** sport." },
+    { "type": "input", "q": "We eat ___ in the canteen at 12:30.", "de": "Wir essen um 12:30 Uhr in der Mensa zu Mittag.", "answer": "lunch" },
+    { "type": "choice", "q": "We play basketball in the ___.", "de": "Wir spielen Basketball in der Turnhalle.", "options": ["gym", "library", "canteen", "assembly hall"], "answer": "gym", "recall": true },
+    { "type": "choice", "task": "Was heißt das auf Deutsch?", "q": "library", "options": ["die Bibliothek", "die Buchhandlung", "das Labor", "die Mensa"], "answer": "die Bibliothek", "explain": "**library** = Bibliothek, Bücherei. Eine Buchhandlung heißt **bookshop**." },
+    { "type": "choice", "q": "one library – two ___", "de": "eine Bücherei – zwei Büchereien", "options": ["libraries", "librarys", "libraryes", "library"], "answer": "libraries", "explain": "Vor dem y steht ein Mitlaut (r), darum wird **y** zu **ies**: librar**ies**." },
+    { "type": "choice", "q": "I like all subjects ___ drama.", "de": "Ich mag alle Fächer außer Schauspiel.", "options": ["except", "expect", "and", "with"], "answer": "except", "explain": "außer = **except**. **expect** heißt erwarten." },
+    { "type": "input", "q": "The whole school meets in the ___ hall.", "de": "Die ganze Schule trifft sich in der Aula.", "answer": "assembly", "explain": "Aula = **assembly hall**." },
+    { "type": "choice", "q": "The science ___ is near the canteen.", "de": "Das Naturwissenschafts-Gebäude ist in der Nähe der Mensa.", "options": ["block", "brick", "class", "table"], "answer": "block", "explain": "Ein Gebäude in der Schule = ein **block**: the science block." },
+    { "type": "choice", "q": "My morning ___: get up, have breakfast, go to school.", "de": "Mein fester Ablauf am Morgen: aufstehen, frühstücken, zur Schule gehen.", "options": ["routine", "rutine", "rootine", "routeen"], "answer": "routine", "explain": "**routine** schreibt man wie im Deutschen: Rou-ti-ne." },
+    { "type": "input", "q": "We watch a play at the ___.", "de": "Wir schauen uns ein Theaterstück im Theater an.", "answer": "theatre", "accept": ["theater"], "explain": "In England: **theatre** mit -tre am Ende." },
+    { "type": "order", "de": "Ich treffe meine Freunde in der Pause.", "answer": "I meet my friends at break.", "explain": "in der Pause = **at** break." }
+  ]
+}

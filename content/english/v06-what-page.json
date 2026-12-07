@@ -1,0 +1,47 @@
+{
+  "id": "vokabel-what-page",
+  "line": "unterricht",
+  "order": 3,
+  "title": "What page are we on?",
+  "subtitle": "Seite, Klang, Reime, men und women",
+  "icon": "📖",
+  "typePhrases": true,
+  "explain": [
+    { "ex": [
+      ["What page are we on?", "Auf welcher Seite sind wir?"],
+      ["That sounds good!", "Das hört sich gut an!"],
+      ["‘Cat’ rhymes with ‘hat’.", "„Cat“ reimt sich auf „hat“."],
+      ["one man – two men", "ein Mann – zwei Männer"],
+      ["one woman – two women", "eine Frau – zwei Frauen"]
+    ] },
+    { "tip": "Auf welcher Seite? = What page … **on**? Das on rutscht ans Ende: What page are we **on**?" },
+    { "tip": "**man** → **men** und **woman** → **women**: kein -s, das a wird zu e! Aussprache: woman ['wʊmən], aber women ['wɪmɪn], also „wimmin“." },
+    { "tip": "**sound** ist Nomen und Verb: a strange **sound** (ein seltsames Geräusch) und That **sounds** cool! (Das klingt cool!)" },
+    { "tip": "**context** = der Zusammenhang. Kennst du ein Wort nicht, schau auf den Satz drumherum. Oft verrät er dir, was das Wort heißt." }
+  ],
+  "vocab": [
+    { "en": "page", "de": "die Seite" },
+    { "en": "What page are we on?", "de": "Auf welcher Seite sind wir?" },
+    { "en": "context", "de": "der Zusammenhang, der Kontext" },
+    { "en": "a sound", "de": "das Geräusch; der Klang", "alt": ["sound"] },
+    { "en": "to sound", "de": "klingen, sich (gut) anhören" },
+    { "en": "to rhyme with", "de": "sich mit etwas reimen", "alt": ["to rhyme with something", "to rhyme with sth"] },
+    { "en": "a man", "de": "ein Mann", "alt": ["man"] },
+    { "en": "men", "de": "Männer" },
+    { "en": "a woman", "de": "eine Frau", "alt": ["woman"] },
+    { "en": "women", "de": "Frauen" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "What page are we ___?", "de": "Auf welcher Seite sind wir?", "options": ["on", "in", "at", "by"], "answer": "on", "explain": "Auf welcher Seite? = What page … **on**?" },
+    { "type": "choice", "q": "one man – two ___", "de": "ein Mann – zwei Männer", "options": ["men", "mans", "mens", "manns"], "answer": "men", "explain": "man → **men**: keine -s-Mehrzahl, das a wird zu e." },
+    { "type": "choice", "q": "one woman – three ___", "de": "eine Frau – drei Frauen", "options": ["women", "womans", "womens", "woman"], "answer": "women", "explain": "woman → **women**, genau wie man → men." },
+    { "type": "choice", "q": "That ___ good!", "de": "Das hört sich gut an!", "options": ["sounds", "sound", "hears", "listens"], "answer": "sounds", "explain": "sich anhören, klingen = **sound**. That = it, darum: That **sounds** good." },
+    { "type": "choice", "q": "‘Ball’ rhymes ___ ‘wall’.", "de": "„Ball“ reimt sich auf „wall“.", "options": ["with", "on", "to", "of"], "answer": "with", "explain": "sich reimen auf = rhyme **with**." },
+    { "type": "input", "q": "Open your books at ___ 42.", "de": "Schlagt eure Bücher auf Seite 42 auf.", "answer": "page" },
+    { "type": "choice", "task": "Welches Wort reimt sich auf „cat“?", "q": "cat", "options": ["hat", "cut", "car", "cap"], "answer": "hat", "explain": "c**at** und h**at** enden gleich: Das reimt sich." },
+    { "type": "choice", "q": "I hear a strange ___ in the cave.", "de": "Ich höre ein seltsames Geräusch in der Höhle.", "options": ["sound", "song", "sun", "sand"], "answer": "sound", "recall": true },
+    { "type": "input", "q": "The two ___ play basketball.", "de": "Die zwei Männer spielen Basketball.", "answer": "men", "explain": "ein Mann = a man, zwei Männer = two **men**." },
+    { "type": "choice", "task": "Was heißt das auf Deutsch?", "q": "context", "options": ["der Zusammenhang", "der Inhalt", "das Gegenteil", "der Kontakt"], "answer": "der Zusammenhang", "explain": "**context** = Zusammenhang, Kontext. Kontakt heißt contact." },
+    { "type": "order", "de": "Das klingt cool!", "answer": "That sounds cool!", "explain": "klingen = **sound**, mit -s bei that." }
+  ]
+}

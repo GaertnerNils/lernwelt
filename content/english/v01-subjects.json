@@ -1,0 +1,51 @@
+{
+  "id": "vokabel-subjects",
+  "line": "schultag",
+  "order": 1,
+  "title": "School subjects",
+  "subtitle": "Schulfächer in England",
+  "icon": "🎨",
+  "typePhrases": true,
+  "explain": [
+    { "p": "In England heißen viele Schulfächer fast so wie bei uns. Ein paar sind aber knifflig, und zwei sind nur Abkürzungen." },
+    { "table": { "head": ["Englisch", "Deutsch", "Achtung"], "rows": [
+      ["maths", "Mathe", "mit **s** am Ende"],
+      ["PE", "Sport", "**P**hysical **E**ducation"],
+      ["ICT", "Informatik", "**I**nformation and **C**ommunication **T**echnology"],
+      ["history", "Geschichte", "nicht story!"],
+      ["science", "Naturwissenschaft", "Biologie, Chemie und Physik zusammen"],
+      ["French", "Französisch", "immer mit großem F"]
+    ] } },
+    { "tip": "Sprachen schreibt man auf Englisch immer groß: **French**, **English**, **German**. Die anderen Fächer klein: art, maths, history." },
+    { "tip": "Eine Geschichte, die man erzählt, ist eine **story**. Das Schulfach Geschichte heißt **history**." },
+    { "tip": "Aussprache: **science** ['saɪəns] klingt wie „sai-ens“, das c hört man nicht. **geography** [dʒi'ɒgrəfi] fängt an wie „dschi“." }
+  ],
+  "vocab": [
+    { "en": "art", "de": "Kunst" },
+    { "en": "design and technology", "de": "Design und Technik" },
+    { "en": "drama", "de": "Schauspiel, darstellende Kunst" },
+    { "en": "French", "de": "Französisch" },
+    { "en": "geography", "de": "Geografie, Erdkunde" },
+    { "en": "history", "de": "Geschichte (Schulfach)" },
+    { "en": "ICT", "de": "Informatik" },
+    { "en": "maths", "de": "Mathematik, Mathe", "alt": ["math"] },
+    { "en": "music", "de": "Musik" },
+    { "en": "PE", "de": "Sportunterricht, Turnen", "alt": ["P.E."] },
+    { "en": "religion", "de": "Religion" },
+    { "en": "science", "de": "Naturwissenschaft" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "We play basketball in ___.", "de": "Wir spielen Basketball im Sportunterricht.", "options": ["PE", "ICT", "art", "drama"], "answer": "PE", "recall": true, "explain": "Sportunterricht = **PE** (Physical Education)." },
+    { "type": "choice", "q": "In ___, we learn about the Romans and the Middle Ages.", "de": "In Geschichte lernen wir etwas über die Römer und das Mittelalter.", "options": ["history", "story", "geography", "science"], "answer": "history", "recall": true, "explain": "Das Fach Geschichte = **history**. Eine **story** ist eine Geschichte, die man erzählt." },
+    { "type": "choice", "q": "In ___, we work with computers.", "de": "In Informatik arbeiten wir mit Computern.", "options": ["ICT", "PE", "art", "music"], "answer": "ICT", "explain": "Informatik = **ICT** (Information and Communication Technology)." },
+    { "type": "choice", "q": "In ___, we look at maps of Europe.", "de": "In Erdkunde schauen wir uns Karten von Europa an.", "options": ["geography", "history", "French", "drama"], "answer": "geography", "recall": true },
+    { "type": "choice", "task": "Welches ist richtig geschrieben?", "q": "Französisch", "options": ["French", "french", "Frensh", "Franch"], "answer": "French", "explain": "Sprachen schreibt man auf Englisch immer **groß**: **F**rench." },
+    { "type": "input", "q": "In ___, we paint and draw.", "de": "In Kunst malen und zeichnen wir.", "answer": "art" },
+    { "type": "input", "q": "2 + 2 = 4. That's ___!", "de": "2 + 2 = 4. Das ist Mathe!", "answer": "maths", "accept": ["math"], "explain": "Mathe = **maths**, in England mit s am Ende." },
+    { "type": "choice", "q": "In ___, we act in a play.", "de": "In Schauspiel spielen wir ein Theaterstück.", "options": ["drama", "music", "religion", "science"], "answer": "drama", "recall": true },
+    { "type": "choice", "q": "In ___, we learn about plants, animals and electricity.", "de": "In Naturwissenschaft lernen wir etwas über Pflanzen, Tiere und Strom.", "options": ["science", "art", "ICT", "French"], "answer": "science", "recall": true, "explain": "**science** = Naturwissenschaft: Biologie, Chemie und Physik zusammen." },
+    { "type": "choice", "q": "In ___, we build a little wooden box.", "de": "In Design und Technik bauen wir eine kleine Holzkiste.", "options": ["design and technology", "drama", "religion", "music"], "answer": "design and technology" },
+    { "type": "choice", "task": "Wofür steht PE?", "q": "PE", "options": ["Physical Education", "Play and Exercise", "Physical English", "Pupils' Exercise"], "answer": "Physical Education", "speak": false, "explain": "**PE** = **P**hysical **E**ducation, wörtlich „körperliche Erziehung“: der Sportunterricht." },
+    { "type": "order", "de": "Mein Lieblingsfach ist Sport.", "answer": "My favourite subject is PE.", "explain": "Lieblingsfach = **favourite subject**, Sport als Fach = **PE**." }
+  ]
+}

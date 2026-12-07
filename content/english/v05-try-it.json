@@ -1,0 +1,48 @@
+{
+  "id": "vokabel-try-it",
+  "line": "unterricht",
+  "order": 2,
+  "title": "Try it!",
+  "subtitle": "ausprobieren, vorlesen, herausfinden",
+  "icon": "🧪",
+  "typePhrases": true,
+  "explain": [
+    { "ex": [
+      ["Try a sandwich. They're really good.", "Probier ein Sandwich. Die sind echt gut."],
+      ["He always tries to help his sister.", "Er versucht immer, seiner Schwester zu helfen."],
+      ["Please read out your answer to the class.", "Bitte lies der Klasse deine Antwort vor."],
+      ["The cat runs into the room.", "Die Katze rennt ins Zimmer."]
+    ] },
+    { "tip": "try mit he/she/it: Das y wird zu **ies**, wie bei fly → flies. I/you/we/they **try**, aber he/she/it **tries**." },
+    { "tip": "**without** und **with** sind Gegenteile: a sandwich **with** cheese (mit Käse), a sandwich **without** cheese (ohne Käse)." },
+    { "tip": "**into** = in … hinein: The cat runs **into** the room. Das Gegenteil ist **out of**: The cat runs **out of** the room." },
+    { "tip": "vorlesen = read **out**, herausfinden = find **out**, sich hinsetzen = sit **down**. Das kleine Wort gehört dazu!" }
+  ],
+  "vocab": [
+    { "en": "to try", "de": "(aus)probieren; versuchen" },
+    { "en": "to read out", "de": "etwas vorlesen", "alt": ["to read something out", "to read sth out"] },
+    { "en": "to find out", "de": "etwas herausfinden", "alt": ["to find something out", "to find sth out"] },
+    { "en": "to sit down", "de": "sich hinsetzen" },
+    { "en": "into the room", "de": "ins Zimmer (hinein)" },
+    { "en": "out of the room", "de": "aus dem Zimmer (hinaus)" },
+    { "en": "between", "de": "zwischen" },
+    { "en": "without", "de": "ohne" },
+    { "en": "with", "de": "mit" },
+    { "en": "group", "de": "die Gruppe" },
+    { "en": "third", "de": "dritte(r, s)" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "He always ___ to help his sister.", "de": "Er versucht immer, seiner Schwester zu helfen.", "options": ["tries", "trys", "try", "tryes"], "answer": "tries", "explain": "he/she/it: Das y wird zu **ies**: he **tries**." },
+    { "type": "choice", "q": "Please read ___ your answer to the class.", "de": "Bitte lies der Klasse deine Antwort vor.", "options": ["out", "off", "up", "in"], "answer": "out", "explain": "vorlesen = read **out**." },
+    { "type": "choice", "q": "The cat runs ___ the room.", "de": "Die Katze rennt ins Zimmer.", "options": ["into", "out", "onto", "at"], "answer": "into", "explain": "in … hinein = **into**." },
+    { "type": "choice", "q": "The dog runs out ___ the garden.", "de": "Der Hund rennt aus dem Garten.", "options": ["of", "from", "off", "to"], "answer": "of", "explain": "aus … hinaus = **out of**: out **of** the garden." },
+    { "type": "input", "q": "a sandwich with cheese – a sandwich ___ cheese", "de": "ein Sandwich mit Käse – ein Sandwich ohne Käse", "answer": "without", "explain": "ohne = **without**, das Gegenteil von **with**." },
+    { "type": "choice", "q": "The ball is ___ the two chairs.", "de": "Der Ball liegt zwischen den zwei Stühlen.", "options": ["between", "behind", "under", "next to"], "answer": "between", "recall": true },
+    { "type": "input", "q": "Can you find ___ the answer?", "de": "Kannst du die Antwort herausfinden?", "answer": "out", "explain": "herausfinden = find **out**." },
+    { "type": "choice", "q": "Do you want to ___ my new basketball?", "de": "Willst du meinen neuen Basketball ausprobieren?", "options": ["try", "tries", "find", "wear"], "answer": "try", "explain": "ausprobieren = **try**. Nach „want to“ steht das Verb ohne -s." },
+    { "type": "input", "q": "We work in a ___ of four.", "de": "Wir arbeiten in einer Vierergruppe.", "answer": "group" },
+    { "type": "choice", "q": "January is the first month, February is the second, and March is the ___.", "de": "Januar ist der erste Monat, Februar der zweite und März der dritte.", "options": ["third", "three", "thirth", "threeth"], "answer": "third", "explain": "der dritte = **third**, ganz unregelmäßig: first, second, **third**." },
+    { "type": "order", "de": "Ich setze mich neben meinen Freund.", "answer": "I sit down next to my friend.", "explain": "sich hinsetzen = **sit down**, neben = **next to**." },
+    { "type": "order", "de": "Er versucht immer, seiner Schwester zu helfen.", "answer": "He always tries to help his sister.", "explain": "**always** steht vor dem Verb, und try wird bei he zu **tries**." }
+  ]
+}

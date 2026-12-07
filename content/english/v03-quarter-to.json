@@ -1,0 +1,53 @@
+{
+  "id": "vokabel-quarter-to",
+  "line": "schultag",
+  "order": 3,
+  "title": "Quarter to eleven",
+  "subtitle": "Uhrzeiten, Tageszeiten und Schulschluss",
+  "icon": "🕙",
+  "typePhrases": true,
+  "explain": [
+    { "p": "Wann ist was? Tageszeiten, Uhrzeiten und wann etwas vorbei ist." },
+    { "table": { "head": ["Englisch", "Deutsch"], "rows": [
+      ["**in** the morning", "morgens, am Morgen"],
+      ["**in** the afternoon", "nachmittags"],
+      ["**in** the evening", "abends"],
+      ["**on** Monday", "am Montag"],
+      ["**on** Monday morning", "am Montagmorgen"],
+      ["**at** midnight", "um Mitternacht"]
+    ] } },
+    { "tip": "Sobald ein Wochentag dabei ist, heißt es **on**: **in** the morning, aber **on** Monday morning." },
+    { "tip": "**quarter past ten** = Viertel nach zehn (10:15 oder 22:15). **quarter to eleven** = Viertel vor elf (10:45 oder 22:45). **to** heißt hier „vor“." },
+    { "tip": "**homework** hat keine Mehrzahl: Where **is** your homework? Auf Deutsch: Wo **sind** deine Hausaufgaben?" },
+    { "ex": [
+      ["Dad leaves the house at 8 am every day.", "Papa verlässt jeden Tag um 8 Uhr morgens das Haus."],
+      ["They're happy. The test is over.", "Sie sind froh. Der Test ist vorbei."],
+      ["At Varndean, a lesson is 50 minutes long.", "An der Varndean-Schule dauert eine Stunde 50 Minuten."]
+    ] }
+  ],
+  "vocab": [
+    { "en": "midnight", "de": "Mitternacht" },
+    { "en": "midday", "de": "der Mittag, mittags" },
+    { "en": "quarter past ten", "de": "Viertel nach zehn" },
+    { "en": "quarter to eleven", "de": "Viertel vor elf" },
+    { "en": "in the afternoon", "de": "nachmittags, am Nachmittag" },
+    { "en": "in the evening", "de": "abends, am Abend" },
+    { "en": "on Monday morning", "de": "am Montagmorgen" },
+    { "en": "to end", "de": "enden; beenden" },
+    { "en": "to be over", "de": "vorbei sein, zu Ende sein" },
+    { "en": "to leave", "de": "verlassen; zurücklassen" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "I play basketball ___ the afternoon.", "de": "Ich spiele nachmittags Basketball.", "options": ["in", "on", "at", "to"], "answer": "in", "explain": "Tageszeiten mit **in**: **in** the afternoon." },
+    { "type": "choice", "q": "We have PE ___ Monday morning.", "de": "Am Montagmorgen haben wir Sport.", "options": ["on", "in", "at", "to"], "answer": "on", "explain": "Mit Wochentag heißt es **on**: **on** Monday morning." },
+    { "type": "choice", "task": "Wie sagt man die Uhrzeit?", "q": "10:45", "options": ["quarter to eleven", "quarter past eleven", "quarter to ten", "quarter past ten"], "answer": "quarter to eleven", "speak": false, "explain": "10:45 ist eine Viertelstunde **vor** elf: quarter **to** eleven." },
+    { "type": "choice", "task": "Wie sagt man die Uhrzeit?", "q": "22:15", "options": ["quarter past ten", "quarter to ten", "quarter past eleven", "quarter to eleven"], "answer": "quarter past ten", "speak": false, "explain": "22:15 ist zehn Uhr abends plus eine Viertelstunde: quarter **past** ten." },
+    { "type": "choice", "q": "12 o'clock at night is ___.", "de": "12 Uhr nachts ist Mitternacht.", "options": ["midnight", "midday", "middle", "evening"], "answer": "midnight", "recall": true, "explain": "Mitternacht = **midnight** (night = Nacht). Mittag = **midday** (day = Tag)." },
+    { "type": "choice", "q": "Hooray! The test is ___.", "de": "Hurra! Der Test ist vorbei.", "options": ["over", "end", "out", "off"], "answer": "over", "explain": "vorbei sein = **be over**: The test **is over**." },
+    { "type": "input", "q": "Dad ___ the house at 8 am every day.", "de": "Papa verlässt jeden Tag um 8 Uhr morgens das Haus.", "answer": "leaves", "explain": "Dad = he, darum mit -s: he **leaves**." },
+    { "type": "choice", "q": "Where ___ your homework?", "de": "Wo sind deine Hausaufgaben?", "options": ["is", "are", "am", "be"], "answer": "is", "explain": "**homework** hat keine Mehrzahl, darum: Where **is** your homework?" },
+    { "type": "choice", "q": "The lesson ___ at 10:15.", "de": "Die Stunde endet um 10:15 Uhr.", "options": ["ends", "end", "over", "leaves"], "answer": "ends", "explain": "the lesson = it, darum mit -s: it **ends**." },
+    { "type": "input", "q": "At our school, a lesson is 45 minutes ___.", "de": "An unserer Schule dauert eine Stunde 45 Minuten.", "answer": "long", "explain": "Wie lange etwas dauert, sagst du mit **long**: 45 minutes long." },
+    { "type": "order", "de": "Am Montagabend spiele ich Minecraft.", "answer": "On Monday evening I play Minecraft.", "accept": ["I play Minecraft on Monday evening."], "explain": "Mit Wochentag heißt es **on**: **on** Monday evening." }
+  ]
+}

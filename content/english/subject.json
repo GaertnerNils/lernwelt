@@ -11,6 +11,8 @@
     { "id": "glueck", "name": "Glücks-Linie", "short": "Glück", "color": "#2E7D32" },
     { "id": "besuch", "name": "Besuchs-Linie", "short": "Besuch", "color": "#0277BD" },
     { "id": "rundgang", "name": "Rundgang-Linie", "short": "Rundgang", "color": "#D81B60" },
+    { "id": "schultag", "name": "Schultag-Linie", "short": "Schultag", "color": "#E64A19" },
+    { "id": "unterricht", "name": "Unterrichts-Linie", "short": "Unterricht", "color": "#1E88E5" },
     { "id": "buch", "name": "Grammatikbuch-Linie", "short": "Grammatikbuch", "color": "#5C6BC0" },
     { "id": "heft", "name": "Heft-Linie", "short": "Heft", "color": "#7B3FA0" },
     { "id": "test", "name": "Test-Linie", "short": "Test No 2", "color": "#B71C1C" },
@@ -37,7 +39,7 @@
   "blitz": [
     {
       "id": "woerter", "title": "Wörter-Blitz", "icon": "⚡", "subtitle": "Englische Wörter so schnell du kannst", "types": ["choice"],
-      "units": ["karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
+      "units": ["karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "vokabel-subjects", "vokabel-at-break", "vokabel-quarter-to", "vokabel-typical", "vokabel-try-it", "vokabel-what-page", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
     },
     {
       "id": "grammatik", "title": "Grammatik-Blitz", "icon": "🌩️", "subtitle": "Welche Form passt?", "types": ["choice"],

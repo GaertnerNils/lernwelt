@@ -1,0 +1,51 @@
+{
+  "id": "vokabel-typical",
+  "line": "unterricht",
+  "order": 1,
+  "title": "That's so typical!",
+  "subtitle": "typisch, besonders, oft und auch",
+  "icon": "😎",
+  "typePhrases": true,
+  "explain": [
+    { "ex": [
+      ["That's so typical of Philip – he's always nice.", "Das ist so typisch für Philip – er ist immer nett."],
+      ["Can you help me, Miss?", "Können Sie mir helfen? (zur Lehrerin)"],
+      ["We often do sport on Saturdays.", "Wir treiben samstags oft Sport."],
+      ["My dog eats at 6 pm.", "Mein Hund frisst um 18 Uhr."]
+    ] },
+    { "tip": "typisch **für** = typical **of**, nicht for." },
+    { "tip": "„Die meisten Kinder“ heißt **Most children**, ohne the! Most children like hamsters." },
+    { "tip": "**also** steht mitten im Satz, **too** am Ende: I **also** play basketball. = I play basketball **too**." },
+    { "tip": "Eine Lehrerin spricht man in England mit **Miss** an, ganz ohne Namen: Can you help me, Miss?" },
+    { "tip": "Betonung: **spe**cial ['speʃl]. Vorne betont, und das c klingt wie „sch“." },
+    { "tip": "Kleidung tragen = **wear**. Etwas schleppen heißt carry." }
+  ],
+  "vocab": [
+    { "en": "typical of", "de": "typisch für" },
+    { "en": "special", "de": "besondere(r, s)" },
+    { "en": "most subjects", "de": "die meisten Fächer" },
+    { "en": "often", "de": "oft" },
+    { "en": "also", "de": "auch" },
+    { "en": "to eat", "de": "essen; fressen" },
+    { "en": "food", "de": "das Essen; Lebensmittel; das Futter" },
+    { "en": "to wear", "de": "tragen (Kleidung)" },
+    { "en": "Miss", "de": "Anrede für eine Lehrerin" },
+    { "en": "clever", "de": "klug, schlau" },
+    { "en": "exact", "de": "genau" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "That's so typical ___ Philip.", "de": "Das ist so typisch für Philip.", "options": ["of", "for", "from", "to"], "answer": "of", "explain": "typisch für = typical **of**." },
+    { "type": "choice", "q": "___ children like hamsters.", "de": "Die meisten Kinder mögen Hamster.", "options": ["Most", "The most", "Mostly", "Much"], "answer": "Most", "explain": "die meisten = **most**, ohne the: **Most** children like hamsters." },
+    { "type": "choice", "q": "I play football, and I ___ play basketball.", "de": "Ich spiele Fußball, und ich spiele auch Basketball.", "options": ["also", "too", "often", "more"], "answer": "also", "explain": "Mitten im Satz steht **also**. **too** käme ans Ende." },
+    { "type": "choice", "q": "I play football, and I play basketball ___.", "de": "Ich spiele Fußball, und ich spiele auch Basketball.", "options": ["too", "also", "often", "well"], "answer": "too", "explain": "Am Satzende steht **too**: I play basketball **too**." },
+    { "type": "choice", "q": "My Minecraft player ___ diamond armour.", "de": "Mein Minecraft-Spieler trägt eine Diamantrüstung.", "options": ["wears", "carries", "eats", "tries"], "answer": "wears", "explain": "Kleidung oder Rüstung tragen = **wear**: he **wears**." },
+    { "type": "input", "q": "Can you help me, ___?", "de": "Können Sie mir helfen? (zur Lehrerin)", "answer": "Miss", "explain": "Lehrerinnen spricht man in England mit **Miss** an." },
+    { "type": "choice", "q": "My dog ___ at 6 pm.", "de": "Mein Hund frisst um 18 Uhr.", "options": ["eats", "eat", "food", "eating"], "answer": "eats", "explain": "my dog = it, darum mit -s: it **eats**. Bei Tieren heißt eat „fressen“." },
+    { "type": "input", "q": "We ___ do sport on Saturdays.", "de": "Wir treiben samstags oft Sport.", "answer": "often", "explain": "oft = **often**. Das t darf man mitsprechen oder weglassen." },
+    { "type": "choice", "task": "Was heißt das auf Deutsch?", "q": "clever", "options": ["klug, schlau", "sauber", "lustig", "fleißig"], "answer": "klug, schlau" },
+    { "type": "choice", "q": "What's the ___ time?", "de": "Wie spät ist es genau?", "options": ["exact", "extra", "special", "typical"], "answer": "exact", "recall": true },
+    { "type": "choice", "q": "My birthday is a very ___ day.", "de": "Mein Geburtstag ist ein ganz besonderer Tag.", "options": ["special", "typical", "exact", "often"], "answer": "special", "recall": true },
+    { "type": "input", "q": "My cat's ___ is in the kitchen.", "de": "Das Futter meiner Katze ist in der Küche.", "answer": "food", "explain": "**food** = Essen, Lebensmittel und auch Tierfutter." },
+    { "type": "order", "de": "Die meisten Kinder mögen Basketball.", "answer": "Most children like basketball.", "explain": "die meisten = **most**, ohne the." }
+  ]
+}
