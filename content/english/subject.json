@@ -5,6 +5,7 @@
   "order": 1,
   "speechLang": "en-GB",
   "lines": [
+    { "id": "uebersetzer", "name": "Übersetzer-Linie", "short": "Übersetzer", "color": "#2F5D50" },
     { "id": "signal", "name": "Signalwort-Linie", "short": "Signalwörter", "color": "#E65100" },
     { "id": "karten", "name": "Karteikarten-Linie", "short": "Karteikarten", "color": "#00695C" },
     { "id": "zimmer", "name": "Zimmer-Linie", "short": "Zimmer", "color": "#0D3B66" },
@@ -39,11 +40,11 @@
   "blitz": [
     {
       "id": "woerter", "title": "Wörter-Blitz", "icon": "⚡", "subtitle": "Englische Wörter so schnell du kannst", "types": ["choice"],
-      "units": ["karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "vokabel-subjects", "vokabel-at-break", "vokabel-quarter-to", "vokabel-typical", "vokabel-try-it", "vokabel-what-page", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
+      "units": ["uebersetzen-because", "karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "vokabel-subjects", "vokabel-at-break", "vokabel-quarter-to", "vokabel-typical", "vokabel-try-it", "vokabel-what-page", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
     },
     {
       "id": "grammatik", "title": "Grammatik-Blitz", "icon": "🌩️", "subtitle": "Welche Form passt?", "types": ["choice"],
-      "units": ["buch-laute", "buch-apostroph", "buch-he-flies", "short-answers", "where-is-the-ball", "trainer-be-have", "trainer-s", "trainer-do", "test-be-have", "test-pronouns", "test-possessives", "pronouns", "to-be", "to-be-not", "a-an", "plural", "have-got", "possessives", "genitive", "this-that", "there-is", "prepositions", "can", "question-words", "simple-present", "dont-doesnt", "do-does", "frequency", "present-progressive", "present-vs-progressive", "object-pronouns", "ing-bauen", "signalwoerter", "an-vor-vokal"]
+      "units": ["uebersetzen-want", "uebersetzen-wait-for", "buch-laute", "buch-apostroph", "buch-he-flies", "short-answers", "where-is-the-ball", "trainer-be-have", "trainer-s", "trainer-do", "test-be-have", "test-pronouns", "test-possessives", "pronouns", "to-be", "to-be-not", "a-an", "plural", "have-got", "possessives", "genitive", "this-that", "there-is", "prepositions", "can", "question-words", "simple-present", "dont-doesnt", "do-does", "frequency", "present-progressive", "present-vs-progressive", "object-pronouns", "ing-bauen", "signalwoerter", "an-vor-vokal"]
     }
   ]
 }

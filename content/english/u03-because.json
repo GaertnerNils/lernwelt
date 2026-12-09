@@ -1,0 +1,46 @@
+{
+  "id": "uebersetzen-because",
+  "line": "uebersetzer",
+  "order": 3,
+  "title": "because, friend, idea",
+  "subtitle": "Wörter, die man anders schreibt, als man sie hört",
+  "icon": "✏️",
+  "card": "Merke: Englisch schreibt man oft anders, als man es hört: be**cau**se, fr**ie**nd, id**ea**, **s**ure.",
+  "explain": [
+    { "p": "Diese Wörter klingen einfach, aber man schreibt sie anders, als man sie hört. Ein paar sehen auch fast aus wie deutsche Wörter." },
+    { "table": { "head": ["Englisch", "Deutsch", "Darauf achten"], "rows": [
+      ["be**cau**se", "weil", "**cau** in der Mitte, **se** am Ende"],
+      ["fr**ie**nd", "Freund(in)", "**r** nach dem f, dann **ie**"],
+      ["id**ea**", "Idee", "endet auf **-ea**, nicht wie im Deutschen auf -ee"],
+      ["an**sw**er", "Antwort", "das **w** hört man nicht"],
+      ["**s**ure", "sicher", "klingt wie „schuar“, schreibt sich mit **s**"],
+      ["al**w**ays", "immer", "nur **ein** l, endet auf **-ays**"],
+      ["play**ground**", "Schulhof, Spielplatz", "play + ground"],
+      ["**sch**ool", "Schule", "**sch** wie im Deutschen, dann **oo**"],
+      ["n**oi**se", "Geräusch, Lärm", "**oi** in der Mitte, **se** am Ende"]
+    ] } },
+    { "tip": "Fällt einem das englische Wort nicht ein, kann man es umschreiben: statt „Geräusch“ zum Beispiel **a sound** oder **a noise**." }
+  ],
+  "vocab": [
+    { "en": "because", "de": "weil" },
+    { "en": "a friend", "de": "ein Freund / eine Freundin" },
+    { "en": "an idea", "de": "eine Idee" },
+    { "en": "an answer", "de": "eine Antwort" },
+    { "en": "sure", "de": "sicher" },
+    { "en": "always", "de": "immer" },
+    { "en": "a playground", "de": "ein Schulhof / ein Spielplatz" },
+    { "en": "a noise", "de": "ein Geräusch", "alt": ["a sound"] }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Wie schreibt man „weil“?", "q": "I'm happy ___ it's Friday.", "de": "Ich bin froh, weil Freitag ist.", "options": ["because", "becaurse", "becouse", "bicause"], "answer": "because", "recall": true, "say": true, "explain": "be + **cau** + **se**: because." },
+    { "type": "choice", "task": "Wie schreibt man „Freund“?", "q": "He waits for his ___.", "de": "Er wartet auf seinen Freund.", "options": ["friend", "fiend", "frend", "freind"], "answer": "friend", "recall": true, "say": true, "explain": "f**r**, dann **ie**: fr-ie-nd." },
+    { "type": "choice", "task": "Wie schreibt man „Idee“?", "q": "That's a helpful ___.", "de": "Das ist eine hilfreiche Idee.", "options": ["idea", "idee", "idear", "ideer"], "answer": "idea", "recall": true, "say": true, "explain": "Englisch endet auf **-ea**: id**ea**." },
+    { "type": "choice", "task": "Wie schreibt man „Antwort“?", "q": "What's the ___?", "de": "Was ist die Antwort?", "options": ["answer", "andser", "anser", "ansa"], "answer": "answer", "recall": true, "say": true, "explain": "an-**s**-**w**-er – das w hört man nicht." },
+    { "type": "choice", "task": "Wie schreibt man „sicher“?", "q": "Are you ___?", "de": "Bist du sicher?", "options": ["sure", "saure", "shure", "schur"], "answer": "sure", "recall": true, "say": true, "explain": "Klingt wie „schuar“, schreibt sich aber mit **s**: sure." },
+    { "type": "choice", "task": "Wie schreibt man „immer“?", "q": "My cat ___ sleeps on my bed.", "de": "Meine Katze schläft immer auf meinem Bett.", "options": ["always", "alwaus", "allways", "alweys"], "answer": "always", "recall": true, "say": true, "explain": "Nur **ein** l und am Ende **-ays**: always." },
+    { "type": "choice", "task": "Wie schreibt man „Schulhof“?", "q": "a school with a big ___", "de": "eine Schule mit einem großen Schulhof", "options": ["playground", "playagound", "plaground", "playgraund"], "answer": "playground", "recall": true, "say": true, "explain": "play + **ground**: playground." },
+    { "type": "choice", "task": "Wie schreibt man „Schule“?", "q": "We go to ___ by bus.", "de": "Wir fahren mit dem Bus zur Schule.", "options": ["school", "shool", "scool", "skool"], "answer": "school", "recall": true, "say": true, "explain": "**sch** wie im Deutschen, dann **oo**: school." },
+    { "type": "choice", "task": "Was heißt „Geräusch“?", "q": "What's that ___?", "de": "Was ist das für ein Geräusch?", "options": ["noise", "nose", "nois", "noice"], "answer": "noise", "recall": true, "explain": "Geräusch, Lärm = **noise**. nose ist die Nase!" },
+    { "type": "choice", "task": "Was heißt das auf Deutsch?", "q": "a helpful idea", "options": ["eine hilfreiche Idee", "eine hungrige Idee", "ein hilfreicher Freund", "eine helle Idee"], "answer": "eine hilfreiche Idee", "explain": "**helpful** = hilfreich, **idea** = Idee." }
+  ]
+}

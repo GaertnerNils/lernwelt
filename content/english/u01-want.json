@@ -1,0 +1,37 @@
+{
+  "id": "uebersetzen-want",
+  "line": "uebersetzer",
+  "order": 1,
+  "title": "She wants to learn English.",
+  "subtitle": "ich will = I want, und das Verb rückt nach vorne",
+  "icon": "🔁",
+  "card": "Merke: ich **will** = I **want**. Englisch **will** heißt „werden“. Und das Verb kommt früh: She wants to **learn English**.",
+  "explain": [
+    { "p": "Manche englischen Wörter sehen aus wie deutsche, bedeuten aber etwas anderes. Man nennt sie **falsche Freunde**. Der wichtigste ist **will**." },
+    { "table": { "head": ["Deutsch", "Englisch"], "rows": [
+      ["ich **will** ein Eis", "I **want** an ice cream"],
+      ["ich **möchte** Englisch lernen", "I **want to** learn English / I**'d like to** learn English"],
+      ["es **wird** morgen regnen", "it **will** rain tomorrow"]
+    ] } },
+    { "tip": "Englisch **will** heißt **werden** (Zukunft). Wer „ich will“ sagen möchte, braucht **want**." },
+    { "p": "Und noch etwas ist anders: Im Deutschen steht das Verb oft **ganz hinten**, im Englischen kommt es **gleich nach want to**." },
+    { "table": { "head": ["Deutsch", "Englisch"], "rows": [
+      ["Sie möchte Englisch **lernen**.", "She wants to **learn** English."],
+      ["Wir wollen Basketball **spielen**.", "We want to **play** basketball."]
+    ] } },
+    { "tip": "Bei **he, she, it** bekommt want ein **-s**: she want**s**, he want**s**, my cat want**s**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "I ___ an ice cream.", "de": "Ich will ein Eis.", "options": ["want", "will", "wants", "would"], "answer": "want", "recall": true, "explain": "ich will = I **want**. Englisch will heißt „werden“." },
+    { "type": "choice", "q": "She ___ to learn English.", "de": "Sie möchte Englisch lernen.", "options": ["wants", "will", "want", "wills"], "answer": "wants", "recall": true, "explain": "she → want**s** mit -s. Englisch will heißt „werden“." },
+    { "type": "choice", "task": "Welcher Satz stimmt?", "q": "Sie möchte Englisch lernen.", "options": ["She wants to learn English.", "She will English learn.", "She wants English learn.", "She want to learn English."], "answer": "She wants to learn English.", "explain": "want**s** (she → -s), dann **to learn** und erst danach **English**." },
+    { "type": "choice", "task": "Was heißt das auf Deutsch?", "q": "It will rain tomorrow.", "options": ["Es wird morgen regnen.", "Es will morgen regnen.", "Es regnet heute.", "Es hat gestern geregnet."], "answer": "Es wird morgen regnen.", "explain": "**will** = werden. It will rain = Es wird regnen." },
+    { "type": "choice", "q": "My brother ___ a new bike.", "de": "Mein Bruder will ein neues Fahrrad.", "options": ["wants", "will", "want", "is want"], "answer": "wants", "recall": true, "explain": "my brother = he → want**s**." },
+    { "type": "input", "q": "We want ___ play basketball.", "de": "Wir wollen Basketball spielen.", "answer": "to", "explain": "want **to** + Verb: want **to** play." },
+    { "type": "choice", "q": "Do you want to ___?", "de": "Willst du Minecraft spielen?", "options": ["play Minecraft", "Minecraft play", "Minecraft playing", "playing Minecraft"], "answer": "play Minecraft", "explain": "Erst das Verb, dann das Spiel: to **play** Minecraft." },
+    { "type": "order", "de": "Sie möchte Englisch lernen.", "answer": "She wants to learn English.", "explain": "want**s** to **learn** – das Verb kommt gleich nach want to, English steht danach." },
+    { "type": "order", "de": "Wir wollen Basketball spielen.", "answer": "We want to play basketball.", "explain": "want to **play** basketball – das Verb rückt nach vorne." },
+    { "type": "order", "de": "Meine Katze will spielen.", "answer": "My cat wants to play.", "explain": "my cat = it → want**s**." },
+    { "type": "input", "q": "Tom ___ to read a comic.", "de": "Tom möchte einen Comic lesen.", "answer": "wants", "accept": ["would like", "'d like"], "explain": "Tom = he → want**s** (oder would like)." }
+  ]
+}
