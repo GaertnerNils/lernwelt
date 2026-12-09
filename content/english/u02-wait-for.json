@@ -1,0 +1,37 @@
+{
+  "id": "uebersetzen-wait-for",
+  "line": "uebersetzer",
+  "order": 2,
+  "title": "He waits for his friend.",
+  "subtitle": "warten auf, zu spät kommen, zur Schule",
+  "icon": "⏳",
+  "card": "Merke: warten auf = wait **for**. zu spät kommen = **be late**. zu spät = **too** late.",
+  "explain": [
+    { "p": "Manche Wendungen kann man nicht Wort für Wort übersetzen. Diese hier kommen oft vor:" },
+    { "table": { "head": ["Deutsch", "Englisch"], "rows": [
+      ["auf einen Freund **warten**", "to **wait for** a friend"],
+      ["**zu spät kommen**", "to **be late**"],
+      ["Du kommst jeden Tag zu spät.", "You **are late** every day."],
+      ["Es ist **zu** spät.", "It's **too** late."],
+      ["**zur** Schule", "**to** school"]
+    ] } },
+    { "tip": "warten **auf** = wait **for**. Nicht off, from oder on: I wait **for** my friend." },
+    { "tip": "zu spät kommen heißt **be late**: I **am** late, you **are** late, he **is** late. Ein „kommen“ braucht man dabei nicht." },
+    { "tip": "**too** (zwei o) heißt „zu viel“: too late, too big. **to** (ein o) zeigt die Richtung: go **to** school." },
+    { "tip": "**every day** steht meistens ganz hinten: You are late **every day**." },
+    { "tip": "Bei **he, she, it** bekommt das Verb ein **-s**: he wait**s**, she bring**s**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "He waits ___ your friend.", "de": "Er wartet auf deinen Freund.", "options": ["for", "off", "from", "on"], "answer": "for", "recall": true, "explain": "warten auf = wait **for**." },
+    { "type": "choice", "q": "He ___ for your friend.", "de": "Er wartet auf deinen Freund.", "options": ["waits", "wait", "waiting", "is wait"], "answer": "waits", "recall": true, "explain": "he → wait**s** mit -s." },
+    { "type": "choice", "task": "Wie heißt „zu spät kommen“?", "q": "zu spät kommen", "options": ["be late", "come to late", "be to late", "late come"], "answer": "be late", "explain": "zu spät kommen = **be late**: I am late, you are late." },
+    { "type": "choice", "q": "You ___ late every day.", "de": "Du kommst jeden Tag zu spät.", "options": ["are", "is", "am", "be"], "answer": "are", "recall": true, "explain": "zu spät kommen = be late, und you → **are**." },
+    { "type": "choice", "q": "Oh no! It's ___ late.", "de": "Oh nein! Es ist zu spät.", "options": ["too", "to", "two", "tu"], "answer": "too", "recall": true, "explain": "zu viel, zu spät = **too** (zwei o). to (ein o) zeigt eine Richtung." },
+    { "type": "choice", "q": "Who brings my dog ___ school?", "de": "Wer bringt meinen Hund zur Schule?", "options": ["to", "too", "at", "in"], "answer": "to", "recall": true, "explain": "zur Schule = **to** school, ohne the." },
+    { "type": "choice", "q": "Who ___ my dog to school?", "de": "Wer bringt meinen Hund zur Schule?", "options": ["brings", "bring", "bringing", "is bring"], "answer": "brings", "explain": "who fragt nach einer Person → wie he: bring**s**." },
+    { "type": "order", "de": "Du kommst jeden Tag zu spät.", "answer": "You are late every day.", "explain": "zu spät kommen = **be late**, every day steht hinten." },
+    { "type": "order", "de": "Er wartet auf deinen Freund.", "answer": "He waits for your friend.", "explain": "he wait**s** **for** your friend." },
+    { "type": "order", "de": "Wir warten auf den Bus.", "answer": "We wait for the bus.", "explain": "warten auf = wait **for**." },
+    { "type": "input", "q": "My sister is ___ for school.", "de": "Meine Schwester kommt zu spät zur Schule.", "answer": "late", "explain": "zu spät kommen = be **late**. Zu spät zur Schule = late **for** school." }
+  ]
+}
