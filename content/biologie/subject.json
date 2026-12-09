@@ -4,6 +4,7 @@
   "icon": "🐾",
   "order": 4,
   "lines": [
+    { "id": "vogelflug", "name": "Vogelflug-Linie", "short": "Vogelflug", "color": "#A68A00" },
     { "id": "rind", "name": "Rind-Linie", "short": "Rind", "color": "#C0392B" },
     { "id": "heimtier", "name": "Heimtier-Linie", "short": "Heimtier", "color": "#B7791F" },
     { "id": "reiz", "name": "Reiz-Linie", "short": "Reiz & Reaktion", "color": "#1565C0" },
@@ -15,6 +16,10 @@
     { "id": "wolf", "name": "Wolf-Linie", "short": "Wolf", "color": "#546E7A" }
   ],
   "blitz": [
+    {
+      "id": "vogel", "title": "Vogel-Blitz", "icon": "⚡", "subtitle": "Federn, Leichtbau und Flugformen", "types": ["choice"],
+      "units": ["vogel-federn", "vogel-leichtbau", "vogelflug-formen"]
+    },
     {
       "id": "leben-katze", "title": "Leben-und-Katzen-Blitz", "icon": "⚡", "subtitle": "Merkmale des Lebens, Versuche und Katzen", "types": ["choice"],
       "units": ["schleichjaeger", "katze-koerper", "katze-fortpflanzung", "merkmale-leben", "lebewesen-oder-nicht", "reiz-reaktion", "arbeitsweisen", "versuch-planen", "diagramme", "was-loest-aus", "sinnesorgane", "beobachten-deuten"]

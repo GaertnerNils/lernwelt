@@ -1,0 +1,44 @@
+{
+  "id": "vogelflug-formen",
+  "line": "vogelflug",
+  "order": 3,
+  "title": "Wie fliegen Vögel?",
+  "subtitle": "Ruderflug, Gleitflug, Segelflug, Rüttelflug und Schwirrflug",
+  "icon": "🦅",
+  "card": "Wusstest du? Ein Kolibri schlägt **über 50-mal in der Sekunde** mit den Flügeln – und kann sogar **rückwärts** fliegen.",
+  "explain": [
+    { "p": "Der Flügel ist oben **gewölbt**. Strömt Luft an ihm vorbei, entsteht eine Kraft nach oben: der **Auftrieb**. Er hält den Vogel in der Luft. Flugzeugflügel sind genauso geformt." },
+    { "p": "Vögel fliegen nicht alle gleich. Es gibt verschiedene **Flugformen**:" },
+    { "table": { "head": ["Flugform", "Wie?", "Beispiel"], "rows": [
+      ["**Ruderflug**", "Der Vogel schlägt mit den Flügeln auf und ab – wie Ruder im Wasser.", "Kohlmeise, Taube, Spatz"],
+      ["**Gleitflug**", "Flügel ausgebreitet, **kein** Flügelschlag. Der Vogel verliert langsam an Höhe.", "Taube vor der Landung"],
+      ["**Segelflug**", "Ohne Flügelschlag lässt sich der Vogel von **warmer, aufsteigender Luft** (Aufwind) nach oben tragen. Dabei kreist er oft.", "Mäusebussard, Storch, Adler"],
+      ["**Rüttelflug**", "Schnelle Flügelschläge, der Schwanz ist gespreizt. Der Vogel **steht an einer Stelle** in der Luft und späht nach Beute.", "Turmfalke"],
+      ["**Schwirrflug**", "Superschnelle Flügelschläge. Der Vogel steht vor einer Blüte und kann sogar rückwärts fliegen.", "Kolibri"]
+    ] } },
+    { "p": "Beim **Ruderflug** passiert zweimal etwas anderes: Beim **Abschlag** sind die Flügel ausgebreitet und die Schwungfedern liegen dicht aneinander. Der Flügel drückt die Luft nach unten und hinten – der Vogel wird nach **oben und vorn** gedrückt." },
+    { "p": "Beim **Aufschlag** winkelt der Vogel die Flügel etwas an. Die Schwungfedern drehen sich auseinander wie die Lamellen einer **Jalousie**. Die Luft strömt hindurch, und der Flügel kommt leicht wieder nach oben." },
+    { "tip": "Gleiten wie mit den Elytren in Minecraft: Ohne Flügelschlag geht es immer **langsam abwärts**. Nach oben geht es nur mit Flügelschlag – oder beim Segelflug mit **Aufwind**." },
+    { "p": "Zum **Landen** spreizt der Vogel Flügel und Schwanz weit auf. So **bremst** er und kann genau steuern – das siehst du bei der Kohlmeise im Buch." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Wie heißt die Kraft nach oben, die den Vogel in der Luft hält?", "options": ["Auftrieb", "Schwerkraft", "Gegenwind", "Rückstoß"], "answer": "Auftrieb", "recall": true, "accept": ["der Auftrieb"] },
+    { "type": "choice", "q": "Wie ist ein Vogelflügel geformt, damit Auftrieb entsteht?", "options": ["oben gewölbt", "ganz flach wie ein Brett", "rund wie eine Kugel", "spitz wie eine Nadel"], "answer": "oben gewölbt", "explain": "Flugzeugflügel sind genauso geformt." },
+    { "type": "choice", "q": "Ein Vogel schlägt mit den Flügeln auf und ab. Welche Flugform ist das?", "options": ["Ruderflug", "Gleitflug", "Segelflug", "Schwirrflug"], "answer": "Ruderflug", "recall": true },
+    { "type": "choice", "q": "Ein Vogel fliegt mit ausgebreiteten Flügeln ohne Flügelschlag und verliert langsam an Höhe. Welche Flugform ist das?", "options": ["Gleitflug", "Ruderflug", "Rüttelflug", "Segelflug"], "answer": "Gleitflug", "recall": true },
+    { "type": "choice", "q": "Ein Bussard kreist ohne Flügelschlag und steigt dabei immer höher. Welche Flugform ist das?", "options": ["Segelflug", "Gleitflug", "Ruderflug", "Rüttelflug"], "answer": "Segelflug", "recall": true, "explain": "Er nutzt **warme, aufsteigende Luft** – den Aufwind." },
+    { "type": "choice", "q": "Ein Turmfalke steht an einer Stelle in der Luft und späht nach Mäusen. Welche Flugform ist das?", "options": ["Rüttelflug", "Segelflug", "Gleitflug", "Ruderflug"], "answer": "Rüttelflug", "recall": true, "accept": ["Ruettelflug"] },
+    { "type": "choice", "q": "Ein Kolibri steht vor einer Blüte und schlägt superschnell mit den Flügeln. Welche Flugform ist das?", "options": ["Schwirrflug", "Gleitflug", "Segelflug", "Ruderflug"], "answer": "Schwirrflug", "recall": true },
+    { "type": "choice", "q": "Was braucht ein Vogel für den Segelflug?", "options": ["warme, aufsteigende Luft (Aufwind)", "Regen", "ganz windstilles Wetter", "eine Feder im Schnabel"], "answer": "warme, aufsteigende Luft (Aufwind)" },
+    { "type": "choice", "q": "Kann ein Vogel im Gleitflug an Höhe gewinnen?", "options": ["Nein, er verliert dabei langsam an Höhe.", "Ja, er steigt immer höher.", "Ja, aber nur nachts.", "Nein, er fällt wie ein Stein."], "answer": "Nein, er verliert dabei langsam an Höhe." },
+    { "type": "choice", "q": "Welche Flugform nutzt die Kohlmeise meistens?", "options": ["Ruderflug", "Segelflug", "Schwirrflug", "Rüttelflug"], "answer": "Ruderflug", "explain": "Kleine Vögel wie die Kohlmeise schlagen fleißig mit den Flügeln." },
+    { "type": "choice", "q": "Ruderflug: Wie liegen die Schwungfedern beim Abschlag?", "options": ["dicht aneinander, wie eine geschlossene Fläche", "weit auseinander wie eine offene Jalousie", "zusammengefaltet am Körper", "Sie fallen aus."], "answer": "dicht aneinander, wie eine geschlossene Fläche", "explain": "So drückt der Flügel die Luft nach unten und hinten." },
+    { "type": "choice", "q": "Ruderflug: Was passiert beim Aufschlag mit den Schwungfedern?", "options": ["Sie drehen sich auseinander wie eine Jalousie, die Luft strömt hindurch.", "Sie liegen ganz dicht und drücken die Luft nach oben.", "Sie fallen kurz aus.", "Sie werden steif und gerade."], "answer": "Sie drehen sich auseinander wie eine Jalousie, die Luft strömt hindurch." },
+    { "type": "choice", "q": "Beim Abschlag drückt der Flügel die Luft nach unten und hinten. Wohin wird der Vogel gedrückt?", "options": ["nach oben und vorn", "nach unten und hinten", "zur Seite", "gar nicht"], "answer": "nach oben und vorn" },
+    { "type": "choice", "q": "Was macht ein Vogel mit Flügeln und Schwanz kurz vor dem Landen?", "options": ["Er spreizt sie weit auf, um zu bremsen.", "Er legt sie ganz eng an.", "Er schlägt immer schneller, um Tempo zu machen.", "Er lässt sie hängen."], "answer": "Er spreizt sie weit auf, um zu bremsen." },
+    { "type": "choice", "q": "Welcher Vogel kann sogar rückwärts fliegen?", "options": ["der Kolibri", "der Storch", "der Mäusebussard", "die Taube"], "answer": "der Kolibri" },
+    { "type": "order", "task": "Welche Reihenfolge stimmt? Was kommt zuerst?", "de": "Ein Turmfalke jagt eine Maus", "answer": "rütteln entdecken herabstürzen packen", "explain": "Erst steht er im **Rüttelflug** still in der Luft und späht. Hat er eine Maus entdeckt, stürzt er herab und packt sie." },
+    { "type": "input", "q": "Flugform ohne Flügelschlag, bei der warme Luft den Vogel nach oben trägt: ___", "answer": "Segelflug", "accept": ["der Segelflug"] },
+    { "type": "input", "q": "Flugform, bei der der Vogel mit den Flügeln auf und ab schlägt: ___", "answer": "Ruderflug", "accept": ["der Ruderflug"] }
+  ]
+}

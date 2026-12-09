@@ -565,6 +565,9 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
 .geo-map .slot { fill: transparent; stroke: none; }
 .geo-map .area.mark .slot { fill: var(--focus); fill-opacity: 0.22; stroke: var(--focus); stroke-width: 5; }
 .geo-map.colored .area.show .slot { fill: var(--c); fill-opacity: 0.3; }
+/* Vogelknochen: Luftraum im Röhrenknochen */
+.geo-map .air { fill: var(--map-water); }
+.geo-map .area.mark.air { fill: var(--focus); }
 @keyframes map-pulse { from { opacity: 1; } to { opacity: 0.6; } }
 @media (prefers-reduced-motion: reduce) { .geo-map .area.mark { animation: none; } }
 .legend { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; line-height: 1.4; }

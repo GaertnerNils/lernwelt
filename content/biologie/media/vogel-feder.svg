@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Schwungfeder eines Vogels, rechts ein Stück der Fahne stark vergrößert">
+<!-- vogel-feder: Schwungfeder (Konturfeder). Gebiete: kiel, schaft, fahne, aeste, hakenstrahlen, bogenstrahlen -->
+<rect class="bg" x="0" y="0" width="900" height="520"/>
+<g id="fahne" class="area" style="--c:#2E86DE"><path class="bone" d="M225 392C200 360 182 260 190 160C196 100 216 52 230 34L229 392Z"/><path class="bone" d="M235 392C300 370 330 260 322 170C314 100 270 52 230 34L231 392Z"/></g>
+<g style="fill:none;stroke:var(--ink-2);stroke-width:1.2;opacity:0.35"><path d="M228 70L211.4 48M232 70L265.6 40"/><path d="M228 86L206 64M232 86L277.2 56"/><path d="M228 102L201.2 80M232 102L287.9 72"/><path d="M228 118L196.9 96M232 118L297.4 88"/><path d="M228 134L193.3 112M232 134L305.4 104"/><path d="M228 150L190.6 128M232 150L311.9 120"/><path d="M228 166L188.7 144M232 166L316.5 136"/><path d="M228 182L187.8 160M232 182L319.3 152"/><path d="M228 198L187.8 176M232 198L320.2 168"/><path d="M228 214L188.8 192M232 214L319 184"/><path d="M228 230L190.7 208M232 230L315.9 200"/><path d="M228 246L193.5 224M232 246L311 216"/><path d="M228 262L197.1 240M232 262L304.3 232"/><path d="M228 278L201.4 256M232 278L296 248"/><path d="M228 294L206.3 272M232 294L286.3 264"/><path d="M228 310L211.6 288M232 310L275.4 280"/><path d="M228 326L217.4 304M232 326L263.6 296"/><path d="M228 342L223.3 320M232 342L251.2 312"/><path d="M228 358L224.5 336M232 358L238.5 328"/><path d="M228 374L224.5 352M232 374L237.4 344"/></g>
+<g id="schaft" class="area" style="--c:#F0A30A"><path class="bone" d="M225 400L235 400L231.6 34L228.4 34Z"/></g>
+<g id="kiel" class="area" style="--c:#2EAD6B"><path class="bone" d="M224 400L236 400L235 478Q230 492 225 478Z"/></g>
+<circle cx="282" cy="220" r="24" style="fill:none;stroke:var(--ink-2);stroke-width:3"/>
+<path class="leader" d="M300 204L500 98M300 236L500 412"/>
+<rect x="500" y="90" width="380" height="330" rx="18" style="fill:var(--paper);stroke:var(--ink-2);stroke-width:3"/>
+<g id="hakenstrahlen" class="area line-part" style="--c:#D6336C"><path d="M536 183.1L562 261.1q7 5 1 13"/><path d="M570 181.1L596 259.1q7 5 1 13"/><path d="M604 179.1L630 257.1q7 5 1 13"/><path d="M638 177.1L664 255.1q7 5 1 13"/><path d="M672 175.1L698 253.1q7 5 1 13"/><path d="M706 173.1L732 251.1q7 5 1 13"/><path d="M740 171.1L766 249.1q7 5 1 13"/><path d="M774 169.1L800 247.1q7 5 1 13"/><path d="M808 167.2L834 245.2q7 5 1 13"/></g>
+<g id="bogenstrahlen" class="area line-part" style="--c:#8E5BD0"><path d="M548 338.4Q586 298.4 574 252.4"/><path d="M582 336.4Q620 296.4 608 250.4"/><path d="M616 334.4Q654 294.4 642 248.4"/><path d="M650 332.4Q688 292.4 676 246.4"/><path d="M684 330.4Q722 290.4 710 244.4"/><path d="M718 328.4Q756 288.4 744 242.4"/><path d="M752 326.4Q790 286.4 778 240.4"/><path d="M786 324.4Q824 284.4 812 238.4"/><path d="M820 322.5Q858 282.5 846 236.5"/></g>
+<g id="aeste" class="area" style="--c:#0E9AA7"><path class="bone" d="M520 170L862 150L862 164L520 184Z"/><path class="bone" d="M520 340L862 320L862 334L520 354Z"/></g>
+<text class="tick" x="230" y="512">Feder</text>
+<text class="tick" x="690" y="454">stark vergrößert</text>
+</svg>

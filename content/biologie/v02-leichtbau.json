@@ -1,0 +1,46 @@
+{
+  "id": "vogel-leichtbau",
+  "line": "vogelflug",
+  "order": 2,
+  "title": "Leicht wie ein Vogel",
+  "subtitle": "Was ein Vogel außer Federn noch zum Fliegen braucht",
+  "icon": "🦴",
+  "card": "Wusstest du? Beim Fregattvogel wiegen die **Federn mehr als das ganze Skelett**.",
+  "explain": [
+    { "p": "Federn allein reichen nicht. Ein Vogel muss auch **leicht** sein und **starke Flugmuskeln** haben. Sein ganzer Körper ist ans Fliegen angepasst." },
+    { "p": "Vögel sind **Wirbeltiere** wie wir. Ihre **Vordergliedmaßen** sind zu **Flügeln** umgebildet. Im Flügel stecken Oberarm, Unterarm und eine Hand mit zusammengewachsenen Fingern." },
+    { "map": "vogel-knochen", "legend": [["wand", "dünne Knochenwand"], ["luft", "Hohlraum mit Luft"], ["streben", "Verstrebungen"]] },
+    { "p": "Viele Knochen sind **hohl** und mit **Luft** gefüllt. Man nennt sie **Röhrenknochen**. Innen halten feine **Verstrebungen** den Knochen stabil – wie die Streben in einem Kran oder einer Brücke. So ist er **leicht und trotzdem fest**." },
+    { "p": "Von der Lunge gehen dünne **Luftsäcke** aus, die bis in die Knochen reichen. Sie machen den Vogel leichter und helfen beim **Atmen**. So bekommen die Flugmuskeln viel Sauerstoff." },
+    { "p": "Am **Brustbein** sitzt ein großer **Brustbeinkamm**. Daran sind die kräftigen **Flugmuskeln** befestigt. Sie machen einen großen Teil des Körpergewichts aus." },
+    { "table": { "head": ["Angepasstheit", "Wozu?"], "rows": [
+      ["**Stromlinienform** (Spindelform)", "Die Luft strömt gut am Körper vorbei."],
+      ["**Hornschnabel** ohne Zähne", "leichter als ein Kiefer mit Zähnen. Die Nahrung wird im **Muskelmagen** zerkleinert."],
+      ["**Kurzer Darm**, schnelle Verdauung", "Der Vogel trägt nicht lange schweres Futter mit sich."],
+      ["**Keine Harnblase**", "Der Harn wird gleich zusammen mit dem Kot abgegeben."],
+      ["**Eier legen**", "Die Jungen wachsen im Ei außerhalb des Körpers. Die Mutter muss sie nicht im Bauch tragen."]
+    ] } },
+    { "tip": "Merke: Fliegen können Vögel wegen **Federn**, **Leichtbau** (Röhrenknochen, Luftsäcke, Hornschnabel), **starken Flugmuskeln** am Brustbeinkamm und ihrer **Stromlinienform**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was sind die Flügel eines Vogels eigentlich?", "options": ["umgebildete Vordergliedmaßen, also die Arme", "umgebildete Hinterbeine", "Hautlappen ohne Knochen", "ein extra Paar Gliedmaßen"], "answer": "umgebildete Vordergliedmaßen, also die Arme", "explain": "Im Flügel stecken Oberarm, Unterarm und Hand." },
+    { "type": "choice", "q": "Ist ein Vogel ein Wirbeltier?", "options": ["Ja, er hat eine Wirbelsäule.", "Nein, Vögel haben keine Knochen.", "Nein, nur Säugetiere sind Wirbeltiere.", "Nur große Vögel sind Wirbeltiere."], "answer": "Ja, er hat eine Wirbelsäule." },
+    { "type": "choice", "q": "Wie sind viele Vogelknochen gebaut?", "options": ["hohl und mit Luft gefüllt", "massiv und schwer", "aus weichem Knorpel", "mit Wasser gefüllt"], "answer": "hohl und mit Luft gefüllt", "recall": true, "accept": ["hohl", "hohl mit Luft", "mit Luft gefüllt"], "placeholder": "Sie sind …" },
+    { "type": "choice", "q": "Wie heißen die hohlen Knochen?", "options": ["Röhrenknochen", "Luftknochen", "Federknochen", "Brustbeinkamm"], "answer": "Röhrenknochen", "recall": true, "accept": ["Roehrenknochen", "Röhrenknochen"] },
+    { "id": "knochen-luft", "type": "choice", "task": "Was ist markiert? Das ist ein aufgeschnittener Vogelknochen.", "map": "vogel-knochen", "mark": "luft", "options": ["Hohlraum mit Luft", "Knochenmark", "Muskel"], "answer": "Hohlraum mit Luft", "explain": "Innen ist der Knochen **hohl** und voller **Luft**. Das macht ihn leicht." },
+    { "id": "knochen-streben", "type": "choice", "task": "Was ist markiert? Das ist ein aufgeschnittener Vogelknochen.", "map": "vogel-knochen", "mark": "streben", "options": ["Verstrebungen", "Federn", "Blutgefäße"], "answer": "Verstrebungen", "recall": true, "accept": ["Streben", "Verstrebung"], "explain": "Die **Verstrebungen** machen den hohlen Knochen stabil." },
+    { "id": "knochen-wand", "type": "choice", "task": "Was ist markiert? Das ist ein aufgeschnittener Vogelknochen.", "map": "vogel-knochen", "mark": "wand", "options": ["dünne Knochenwand", "Luftsack", "Haut"], "answer": "dünne Knochenwand", "explain": "Die **Knochenwand** ist ganz dünn." },
+    { "type": "choice", "q": "Wozu sind die Verstrebungen im Röhrenknochen da?", "options": ["Sie machen den hohlen Knochen stabil.", "Sie machen den Knochen schwerer.", "Darin wird Futter gespeichert.", "Sie bewegen die Federn."], "answer": "Sie machen den hohlen Knochen stabil.", "explain": "Wie bei einem Kran oder einer Brücke: **leicht und trotzdem fest**." },
+    { "type": "choice", "q": "Was sind Luftsäcke?", "options": ["dünne Säcke, die von der Lunge ausgehen und bis in die Knochen reichen", "Taschen im Schnabel für Futter", "Beutel unter den Flügeln für Wasser", "die hohlen Federkiele"], "answer": "dünne Säcke, die von der Lunge ausgehen und bis in die Knochen reichen" },
+    { "type": "choice", "q": "Wobei helfen die Luftsäcke?", "options": ["Sie machen den Vogel leichter und helfen beim Atmen.", "Sie halten das Futter warm.", "Sie machen den Vogel schwerer, damit er nicht wegweht.", "Damit singt der Vogel lauter."], "answer": "Sie machen den Vogel leichter und helfen beim Atmen." },
+    { "type": "choice", "q": "Woran sind die großen Flugmuskeln befestigt?", "options": ["am Brustbeinkamm", "am Schnabel", "an den Schwanzfedern", "am Federkiel"], "answer": "am Brustbeinkamm", "recall": true, "accept": ["Brustbeinkamm", "am Brustbein", "Brustbein"], "placeholder": "am …" },
+    { "type": "choice", "q": "Warum hat ein guter Flieger einen großen Brustbeinkamm?", "options": ["Daran haben die kräftigen Flugmuskeln viel Platz.", "Damit er beim Schwimmen nicht untergeht.", "Damit er Futter darin aufbewahren kann.", "Damit er schöner aussieht."], "answer": "Daran haben die kräftigen Flugmuskeln viel Platz." },
+    { "type": "choice", "q": "Warum hat ein Vogel einen Hornschnabel ohne Zähne?", "options": ["Er ist viel leichter als ein Kiefer mit Zähnen.", "Weil Vögel nur Flüssigkeit trinken.", "Damit er besser singen kann.", "Weil die Zähne beim Fliegen ausfallen."], "answer": "Er ist viel leichter als ein Kiefer mit Zähnen." },
+    { "type": "choice", "q": "Ohne Zähne: Wo zerkleinert der Vogel seine Nahrung?", "options": ["im Muskelmagen", "im Schnabel mit Backenzähnen", "in den Luftsäcken", "im Pansen"], "answer": "im Muskelmagen", "recall": true, "accept": ["Muskelmagen", "Magen", "im Magen"], "placeholder": "im …", "explain": "Der Pansen gehört zum Rind, nicht zum Vogel." },
+    { "type": "choice", "q": "Welche Körperform hat ein Vogel?", "options": ["Stromlinienform (Spindelform)", "Würfelform", "Kugelform", "Scheibenform"], "answer": "Stromlinienform (Spindelform)", "recall": true, "accept": ["Stromlinienform", "Spindelform", "stromlinienförmig"], "explain": "So strömt die Luft gut am Körper vorbei." },
+    { "type": "choice", "q": "Welcher Trick macht einen Vogel NICHT leichter?", "options": ["ein dickes Fell", "keine Harnblase", "Eier legen statt Junge im Bauch tragen", "kurzer Darm mit schneller Verdauung"], "answer": "ein dickes Fell", "explain": "Ein Fell hat der Vogel gar nicht – er hat Federn." },
+    { "type": "choice", "q": "Welche Eigenschaften braucht ein Vogel außer Federn zum Fliegen?", "options": ["leichte Knochen, Luftsäcke, starke Flugmuskeln, Stromlinienform", "schwere Knochen, damit er nicht wegweht", "ein dickes Fell und lange Zähne", "vier Beine und einen langen Schwanz"], "answer": "leichte Knochen, Luftsäcke, starke Flugmuskeln, Stromlinienform" },
+    { "type": "input", "q": "Viele Vogelknochen sind hohl. Sie heißen ___.", "answer": "Röhrenknochen", "accept": ["Roehrenknochen"] },
+    { "type": "input", "q": "Von der Lunge gehen ___ aus, die bis in die Knochen reichen.", "answer": "Luftsäcke", "accept": ["Luftsaecke"] }
+  ]
+}

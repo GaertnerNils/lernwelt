@@ -1,0 +1,48 @@
+{
+  "id": "vogel-federn",
+  "line": "vogelflug",
+  "order": 1,
+  "title": "Wozu hat ein Vogel Federn?",
+  "subtitle": "Federarten und wie eine Feder gebaut ist",
+  "icon": "🪶",
+  "card": "Wusstest du? Die Häkchen einer Feder halten zusammen wie ein **Klettverschluss**. Reißt die Feder auf, zieht der Vogel sie mit dem Schnabel wieder zu.",
+  "explain": [
+    { "p": "Die **Kohlmeise** fliegt oft richtig akrobatisch. Dabei spreizt sie die Federn an den **Flügeln** und am **Schwanz**. Ohne Federn könnte kein Vogel fliegen." },
+    { "p": "Federn sind aus **Horn** – wie deine Haare und Fingernägel. Ein Vogel hat verschiedene Federarten:" },
+    { "table": { "head": ["Federart", "Wo?", "Wozu?"], "rows": [
+      ["**Schwungfedern**", "an den Flügeln", "Damit fliegt der Vogel. Sie sind lang und fest."],
+      ["**Schwanzfedern** (Steuerfedern)", "am Schwanz", "zum **Lenken** und **Bremsen**"],
+      ["**Deckfedern**", "auf dem ganzen Körper", "bedecken den Körper glatt, damit die Luft gut vorbeiströmt"],
+      ["**Daunenfedern**", "unter den Deckfedern", "weich und flauschig, halten **warm** wie eine Daunenjacke"]
+    ] } },
+    { "tip": "Schwungfedern, Schwanzfedern und Deckfedern geben dem Vogel seine Form. Man nennt sie zusammen **Konturfedern**." },
+    { "map": "vogel-feder", "legend": [["kiel", "Federkiel: hohl, steckt in der Haut"], ["schaft", "Federschaft"], ["fahne", "Federfahne"], ["aeste", "Federäste"], ["hakenstrahlen", "Hakenstrahlen mit Häkchen"], ["bogenstrahlen", "Bogenstrahlen"]] },
+    { "p": "Eine Schwungfeder hat in der Mitte einen festen **Schaft**. Sein unteres, hohles Ende ist der **Federkiel**. Er steckt in der Haut. Rechts und links vom Schaft sitzt die **Federfahne**." },
+    { "p": "Die Fahne besteht aus vielen **Federästen**. An den Ästen sitzen winzige **Strahlen**. Die **Hakenstrahlen** haben kleine **Häkchen**, die sich in die **Bogenstrahlen** des Nachbarastes einhaken." },
+    { "tip": "So wird die Fahne eine **geschlossene Fläche**, durch die kaum Luft kommt. Nur so kann der Flügel beim Schlagen die Luft nach unten drücken." },
+    { "p": "Beim **Putzen** zieht der Vogel aufgerissene Federn mit dem Schnabel wieder zusammen. Dabei fettet er sie mit Fett aus der **Bürzeldrüse** am Schwanz ein. So werden sie **wasserabweisend**." },
+    { "p": "Federn nutzen sich ab. Darum wechselt der Vogel sie regelmäßig, meist einmal im Jahr: Alte Federn fallen aus, neue wachsen nach. Das heißt **Mauser**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Woraus sind Federn?", "options": ["aus Horn", "aus Knochen", "aus Haut", "aus Knorpel"], "answer": "aus Horn", "explain": "Wie deine Haare und Fingernägel sind Federn aus **Horn**." },
+    { "type": "choice", "q": "Mit welchen Federn fliegt der Vogel?", "options": ["mit den Schwungfedern", "mit den Daunenfedern", "mit den Deckfedern am Bauch", "mit den Federn am Kopf"], "answer": "mit den Schwungfedern", "recall": true, "accept": ["Schwungfedern", "Schwungfeder", "den Schwungfedern"], "placeholder": "mit den …" },
+    { "type": "choice", "q": "Wozu braucht der Vogel die Schwanzfedern?", "options": ["zum Lenken und Bremsen", "zum Warmhalten", "zum Schwimmen", "zum Nestbauen"], "answer": "zum Lenken und Bremsen", "explain": "Darum heißen sie auch **Steuerfedern**." },
+    { "type": "choice", "q": "Die Kohlmeise spreizt beim Landen die Federn am Schwanz. Was bringt ihr das?", "options": ["Sie bremst und kann genau lenken.", "Sie wird schneller.", "Sie bleibt warm.", "Sie kann besser sehen."], "answer": "Sie bremst und kann genau lenken." },
+    { "type": "choice", "q": "Welche Federn halten den Vogel warm?", "options": ["die Daunenfedern", "die Schwungfedern", "die Schwanzfedern", "die Federkiele"], "answer": "die Daunenfedern", "recall": true, "accept": ["Daunenfedern", "Daunen", "Daunenfeder"], "placeholder": "die …" },
+    { "type": "choice", "q": "Wozu sind die Deckfedern da?", "options": ["Sie bedecken den Körper glatt, damit die Luft gut vorbeiströmt.", "Damit schlägt der Vogel beim Fliegen.", "Sie sind nur zum Bremsen da.", "Darin bewahrt der Vogel Futter auf."], "answer": "Sie bedecken den Körper glatt, damit die Luft gut vorbeiströmt." },
+    { "type": "choice", "q": "Wie heißen Schwungfedern, Schwanzfedern und Deckfedern zusammen?", "options": ["Konturfedern", "Daunenfedern", "Flaumfedern", "Steuerfedern"], "answer": "Konturfedern", "explain": "Sie geben dem Vogel seine **Kontur**, also seine Form." },
+    { "id": "feder-kiel", "type": "choice", "task": "Was ist markiert?", "map": "vogel-feder", "mark": "kiel", "options": ["Federkiel", "Federschaft", "Federfahne"], "answer": "Federkiel", "recall": true, "accept": ["Kiel"], "explain": "Der **Federkiel** ist hohl und steckt in der Haut." },
+    { "id": "feder-schaft", "type": "choice", "task": "Was ist markiert?", "map": "vogel-feder", "mark": "schaft", "options": ["Federschaft", "Federkiel", "Federast"], "answer": "Federschaft", "recall": true, "accept": ["Schaft"], "explain": "Der **Federschaft** ist die feste Mitte. An ihm sitzt die Fahne." },
+    { "id": "feder-fahne", "type": "choice", "task": "Was ist markiert?", "map": "vogel-feder", "mark": "fahne", "options": ["Federfahne", "Federkiel", "Daunenfeder"], "answer": "Federfahne", "recall": true, "accept": ["Fahne"], "explain": "Die **Federfahne** sitzt rechts und links vom Schaft." },
+    { "id": "feder-aeste", "type": "choice", "task": "Was ist markiert? Rechts siehst du ein Stück der Fahne, stark vergrößert.", "map": "vogel-feder", "mark": "aeste", "options": ["Federäste", "Hakenstrahlen", "Federkiele"], "answer": "Federäste", "recall": true, "accept": ["Äste", "Federast", "Aeste", "Federaeste"], "explain": "Die Fahne besteht aus vielen **Federästen**." },
+    { "id": "feder-haken", "type": "choice", "task": "Was ist markiert? Rechts siehst du ein Stück der Fahne, stark vergrößert.", "map": "vogel-feder", "mark": "hakenstrahlen", "options": ["Hakenstrahlen mit Häkchen", "Bogenstrahlen", "Federäste"], "answer": "Hakenstrahlen mit Häkchen", "explain": "Ihre **Häkchen** haken sich in die Bogenstrahlen des Nachbarastes ein." },
+    { "id": "feder-bogen", "type": "choice", "task": "Was ist markiert? Rechts siehst du ein Stück der Fahne, stark vergrößert.", "map": "vogel-feder", "mark": "bogenstrahlen", "options": ["Bogenstrahlen", "Hakenstrahlen mit Häkchen", "Federäste"], "answer": "Bogenstrahlen", "explain": "In die **Bogenstrahlen** haken sich die Häkchen vom Nachbarast ein." },
+    { "type": "choice", "q": "Warum ist es wichtig, dass die Häkchen ineinander greifen?", "options": ["Die Fahne wird eine geschlossene Fläche, durch die kaum Luft kommt.", "Damit die Feder bunter aussieht.", "Damit die Feder schneller ausfällt.", "Damit Wasser durch die Feder läuft."], "answer": "Die Fahne wird eine geschlossene Fläche, durch die kaum Luft kommt.", "explain": "Nur eine geschlossene Fläche kann beim Flügelschlag die Luft nach unten drücken." },
+    { "type": "choice", "q": "Eine Feder ist aufgerissen. Was macht der Vogel?", "options": ["Er zieht sie beim Putzen mit dem Schnabel wieder zusammen.", "Er reißt sie sofort aus.", "Er kann nie mehr fliegen.", "Er klebt sie mit Spucke zu."], "answer": "Er zieht sie beim Putzen mit dem Schnabel wieder zusammen.", "explain": "Die Häkchen haken sich wieder ein – wie bei einem **Klettverschluss**." },
+    { "type": "choice", "q": "Warum fettet der Vogel seine Federn mit Fett aus der Bürzeldrüse ein?", "options": ["Damit sie wasserabweisend werden.", "Damit sie besser schmecken.", "Damit sie schneller wachsen.", "Damit sie schwerer werden."], "answer": "Damit sie wasserabweisend werden." },
+    { "type": "choice", "q": "Wie heißt es, wenn ein Vogel seine alten Federn verliert und neue wachsen?", "options": ["Mauser", "Häutung", "Brut", "Balz"], "answer": "Mauser", "recall": true, "accept": ["die Mauser"] },
+    { "type": "choice", "q": "Wie wichtig sind Federn für das Fliegen?", "options": ["Sehr wichtig: Ohne Schwungfedern kann ein Vogel nicht fliegen.", "Unwichtig: Vögel fliegen mit den Muskeln allein.", "Federn sind nur zum Warmhalten da.", "Nur die Daunen braucht er zum Fliegen."], "answer": "Sehr wichtig: Ohne Schwungfedern kann ein Vogel nicht fliegen." },
+    { "type": "input", "q": "Das untere, hohle Ende der Feder, das in der Haut steckt, heißt ___.", "answer": "Federkiel", "accept": ["Kiel", "der Federkiel"] },
+    { "type": "input", "q": "Die Hakenstrahlen haben kleine ___, die sich einhaken.", "answer": "Häkchen", "accept": ["Haken", "Haekchen"] }
+  ]
+}
