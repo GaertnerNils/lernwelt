@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" role="img" aria-label="Säulendiagramm: Lieblingsessen, die Achse beginnt bei 50">
+<!-- saeulen-achse: Pizza 56, Nudeln 52 Stimmen; die Hochachse beginnt bei 50 statt bei 0 -->
+<rect x="0" y="0" width="700" height="370" rx="14" fill="#faf6ee"/>
+<path d="M100 320H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="328" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">50</text>
+<path d="M100 280H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="288" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">51</text>
+<path d="M100 240H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="248" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">52</text>
+<path d="M100 200H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="208" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">53</text>
+<path d="M100 160H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="168" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">54</text>
+<path d="M100 120H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="128" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">55</text>
+<path d="M100 80H600" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="86" y="88" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">56</text>
+<rect x="190" y="80" width="110" height="240" fill="#E59866" stroke="#3a2e25" stroke-width="2"/>
+<text x="245" y="352" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">Pizza</text>
+<rect x="390" y="240" width="110" height="80" fill="#F7DC6F" stroke="#3a2e25" stroke-width="2"/>
+<text x="445" y="352" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">Nudeln</text>
+<path d="M100 320H610M100 320V56.0" stroke="#3a2e25" stroke-width="3"/>
+<text x="100" y="32" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#3a2e25">Stimmen</text>
+</svg>

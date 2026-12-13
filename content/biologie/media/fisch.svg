@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" role="img" aria-label="Fisch mit Flossen, Schwimmblase und Kiemendeckel">
+<!-- fisch: Karpfen von der Seite. Teile mit id: schwanzflosse, rueckenflosse, afterflosse, bauchflosse, brustflosse, schwimmblase, kiemendeckel. Namen stehen in "labels" und erscheinen nur im Merke -->
+<rect class="bg" x="0" y="0" width="700" height="360"/>
+<path id="schwanzflosse" class="area organ" d="M160 182L72 104C96 150 98 212 72 262Z"/>
+<path id="rueckenflosse" class="area organ" d="M298 104L328 42L450 56L462 92Z"/>
+<path id="afterflosse" class="area organ" d="M232 248L222 300L298 290L300 262Z"/>
+<path id="bauchflosse" class="area organ" d="M388 268L376 318L440 302L442 266Z"/>
+<path class="body" d="M150 168C220 100 420 70 560 118C612 138 642 168 642 186C642 206 612 230 560 246C420 290 230 262 150 200Z" stroke="#3a2e25" stroke-width="2.5"/>
+<ellipse id="schwimmblase" class="area air" cx="380" cy="150" rx="82" ry="27"/>
+<path id="brustflosse" class="area organ" d="M532 210L478 262L528 254L552 220Z"/>
+<path id="kiemendeckel" class="area line-part" d="M552 128C584 160 584 212 552 242"/>
+<circle class="eye" cx="604" cy="160" r="9"/>
+<path d="M642 186L626 190" stroke="#3a2e25" stroke-width="3" stroke-linecap="round"/>
+<g class="labels" style="font-size:22px">
+<text x="108" y="300">Schwanzflosse</text>
+<text x="390" y="30">Rückenflosse</text>
+<text x="262" y="334">Afterflosse</text>
+<text x="440" y="346">Bauchflosse</text>
+<text x="590" y="290">Brustflosse</text>
+<text x="380" y="157" style="font-size:18px">Schwimmblase</text>
+<text x="596" y="104">Kiemendeckel</text>
+</g>
+</svg>

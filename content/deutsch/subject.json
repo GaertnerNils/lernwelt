@@ -6,6 +6,7 @@
   "speechLang": "de-DE",
   "spelling": true,
   "lines": [
+    { "id": "knack", "name": "Knack-und-Zisch-Linie", "short": "tz, ck, s, ß", "color": "#3949AB" },
     { "id": "schelme", "name": "Schelmen-Linie", "short": "Schelme", "color": "#B7791F" },
     { "id": "gross", "name": "Groß-und-klein-Linie", "short": "Groß & klein", "color": "#C2410C" },
     { "id": "zisch", "name": "Zisch-Linie", "short": "s, ss, ß", "color": "#1F6F8B" },
@@ -15,7 +16,7 @@
   ],
   "blitz": [
     { "id": "rechtschreibung", "title": "Rechtschreib-Blitz", "icon": "⚡", "subtitle": "Groß und klein, s-Laute, Verwandte und Vokale", "types": ["choice"],
-      "units": ["abc", "grundform", "merkwoerter", "kurz-lang", "tz-ck", "langes-i", "satzanfang-nomen", "verben-nomen", "gross-gemischt", "s-oder-eszett", "ss-kurz", "s-gemischt", "s-silben", "e-oder-ae", "eu-oder-aeu", "verlaengern"] },
+      "units": ["abc", "grundform", "merkwoerter", "kurz-lang", "tz-ck", "langes-i", "satzanfang-nomen", "verben-nomen", "gross-gemischt", "s-oder-eszett", "ss-kurz", "s-gemischt", "s-silben", "tz-ck-familie", "s-wechsel", "knack-gemischt", "e-oder-ae", "eu-oder-aeu", "verlaengern"] },
     { "id": "schelme", "title": "Schelmen-Blitz", "icon": "⚡", "subtitle": "Schwank, Pointe, Eulenspiegel und Nasreddin", "line": "schelme", "types": ["choice"] }
   ]
 }

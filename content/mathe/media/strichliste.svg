@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" role="img" aria-label="Strichliste: Haustiere einer Klasse">
+<!-- strichliste: Haustiere Hund 9, Katze 7, Hamster 4, Fische 3, Pferd 2 (Fünferbündel) -->
+<rect x="0" y="0" width="700" height="360" rx="14" fill="#faf6ee"/>
+<text x="30" y="44" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#3a2e25">Haustier</text>
+<text x="220" y="44" font-family="sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#3a2e25">Strichliste</text>
+<path d="M20 60H680M200 24V350" stroke="#3a2e25" stroke-width="2"/>
+<text x="30" y="106" font-family="sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#3a2e25">Hund</text>
+<path d="M225 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M240 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M255 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M270 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M223 110L283 82" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M307 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M322 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M337 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M352 80V114" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<text x="30" y="162" font-family="sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#3a2e25">Katze</text>
+<path d="M225 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M240 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M255 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M270 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M223 166L283 138" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M307 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M322 136V170" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<text x="30" y="218" font-family="sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#3a2e25">Hamster</text>
+<path d="M225 192V226" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M240 192V226" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M255 192V226" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M270 192V226" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<text x="30" y="274" font-family="sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#3a2e25">Fische</text>
+<path d="M225 248V282" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M240 248V282" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M255 248V282" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<text x="30" y="330" font-family="sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#3a2e25">Pferd</text>
+<path d="M225 304V338" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M240 304V338" stroke="#3a2e25" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

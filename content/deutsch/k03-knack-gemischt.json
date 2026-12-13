@@ -1,0 +1,45 @@
+{
+  "id": "knack-gemischt",
+  "line": "knack",
+  "order": 3,
+  "title": "Alles gemischt",
+  "subtitle": "s, ss, ß, tz und ck",
+  "icon": "🔍",
+  "card": "Kurzer Vokal: tz, ck, ss. Langer Vokal oder au, ei, eu: s (summt) oder ß (zischt). Am Wortende hilft Verlängern: Spatz – Spatzen.",
+  "explain": [
+    { "table": { "head": ["Vor dem Laut", "Was hörst du?", "Schreibweise", "Beispiel"], "rows": [
+      ["kurzer Vokal", "z", "**tz**", "Katze, Spatz"],
+      ["kurzer Vokal", "k", "**ck**", "Jacke, Stück"],
+      ["kurzer Vokal", "s", "**ss**", "Tasse, Fluss"],
+      ["langer Vokal, au, ei, eu", "s summt", "**s**", "Wiese, Gras"],
+      ["langer Vokal, au, ei, eu", "s zischt", "**ß**", "Straße, draußen"],
+      ["l, n, r", "z oder k", "**z**, **k**", "Holz, Kerze, Wolke"]
+    ] }},
+    { "tip": "Am Wortende hilft ein längeres Wort: Spatz – Spatzen, Stock – Stöcke, Gras – Gräser, Gruß – Grüße, Kuss – Küsse." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Der ___ sitzt auf dem Dach.", "options": ["Spatz", "Spaz", "Spazz"], "answer": "Spatz", "explain": "Spatz – Spatzen: kurzes a, **tz**." },
+    { "type": "choice", "q": "Mia trinkt eine ___ Tee.", "options": ["Tasse", "Taße", "Tase"], "answer": "Tasse", "explain": "Kurzes a: **ss**." },
+    { "type": "choice", "q": "Tom isst ein ___ Kuchen.", "options": ["Stück", "Stük", "Stükk"], "answer": "Stück", "explain": "Kurzes ü: **ck**." },
+    { "type": "choice", "q": "Heute ist es ___ sehr kalt.", "options": ["draußen", "drausen", "draussen"], "answer": "draußen", "explain": "Nach au, und es zischt: **ß**." },
+    { "type": "choice", "q": "Die ___ liegt auf dem Bett.", "options": ["Decke", "Deke", "Dekke"], "answer": "Decke", "explain": "Kurzes e: **ck**." },
+    { "type": "choice", "q": "In den ___ passen viele Bücher.", "options": ["Rucksack", "Ruksak", "Rucksak"], "answer": "Rucksack", "explain": "Kurzes u und kurzes a: zweimal **ck**." },
+    { "type": "choice", "q": "Der Ball rollt auf die ___.", "options": ["Straße", "Strasse", "Strase"], "answer": "Straße", "explain": "Langes a, und es zischt: **ß**." },
+    { "type": "choice", "q": "Am ___ steht ein Haus.", "options": ["Fluss", "Fluß", "Flus"], "answer": "Fluss", "explain": "Fluss – Flüsse: kurzes u, **ss**." },
+    { "type": "choice", "q": "Die Katze ___ in der Sonne.", "options": ["sitzt", "sizt", "sitst"], "answer": "sitzt", "explain": "Von **sitzen**: kurzes i, **tz**." },
+    { "type": "choice", "q": "Mia hat einen ___ erzählt.", "options": ["Witz", "Wiz", "Wits"], "answer": "Witz", "explain": "Witz – Witze: kurzes i, **tz**." },
+    { "type": "choice", "q": "Auf der Wiese wächst hohes ___.", "options": ["Gras", "Grass", "Graß"], "answer": "Gras", "explain": "Gras – Gräser: Es summt, also **s**." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Kaze", "Jacke", "Tasse", "Straße"], "answer": "Kaze", "explain": "Kurzes a: **Katze** mit tz." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Zuker", "Mütze", "Wiese", "Fluss"], "answer": "Zuker", "explain": "Kurzes u: **Zucker** mit ck." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Strasse", "Pfütze", "Glück", "Hose"], "answer": "Strasse", "explain": "Langes a, und es zischt: **Straße** mit ß." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Schlüßel", "Netz", "Brücke", "Nase"], "answer": "Schlüßel", "explain": "Kurzes ü: **Schlüssel** mit ss." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Holtz", "Kerze", "Wolke", "Gras"], "answer": "Holtz", "explain": "Nach l kommt nie tz: **Holz**." },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Schmutz", "Schmuz", "Schmuts"], "answer": "Schmutz", "explain": "Kurzes u: **tz**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "der Schmutz", "accept": ["der Schmutz"] },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Gruß", "Gruss", "Grus"], "answer": "Gruß", "explain": "Gruß – Grüße: langes u, und es zischt: **ß**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "der Gruß", "accept": ["der Gruß"] },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Glück", "Glük", "Glükk"], "answer": "Glück", "explain": "Kurzes ü: **ck**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "das Glück", "accept": ["das Glück"] },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Am Abend ___ die ganze Familie am Tisch.", "answer": "sitzt", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Der ___ backt jeden Morgen Brot.", "answer": "Bäcker", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Die Kinder spielen ___ im Hof.", "answer": "draußen", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Die Katze ___ ihr Fell.", "answer": "leckt", "say": true }
+  ]
+}

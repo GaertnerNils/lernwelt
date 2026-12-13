@@ -4,6 +4,7 @@
   "icon": "🎵",
   "order": 6,
   "lines": [
+    { "id": "noten", "name": "Notenwert-Linie", "short": "Notenwerte", "color": "#6D4C41" },
     { "id": "ensemble", "name": "Ensemble-Linie", "short": "Ensembles", "color": "#1565C0" },
     { "id": "takt", "name": "Takt-Linie", "short": "Takt & Rhythmus", "color": "#5D4037" },
     { "id": "klang", "name": "Klang-Linie", "short": "Klang", "color": "#6A1B9A" },

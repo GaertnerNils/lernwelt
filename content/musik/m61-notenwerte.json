@@ -1,0 +1,36 @@
+{
+  "id": "notenwerte",
+  "line": "noten",
+  "order": 61,
+  "title": "Notenwerte",
+  "subtitle": "Ganze, Halbe, Viertel, Achtel",
+  "icon": "🎼",
+  "card": "Merke: Notenwerte geben in der Musik die **Tondauer** an: wie lange ein Ton klingt. Ganze und Halbe sind hohl, Viertel und Achtel ausgefüllt, die Achtel hat ein Fähnchen.",
+  "explain": [
+    { "p": "**Notenwerte** geben in der Musik die **Tondauer** an: Sie zeigen, **wie lange** ein Ton klingt." },
+    { "map": "noten-einzeln", "legend": [] },
+    { "table": { "head": ["Note", "So sieht sie aus"], "rows": [
+      ["**Ganze Note**", "hohler Notenkopf, **ohne** Hals"],
+      ["**Halbe Note**", "hohler Notenkopf **mit** Hals"],
+      ["**Viertelnote**", "ausgefüllter Notenkopf mit Hals"],
+      ["**Achtelnote**", "ausgefüllter Notenkopf mit Hals und **Fähnchen**"]
+    ] } },
+    { "p": "Stehen zwei oder mehr Achtel nebeneinander, werden die Fähnchen oft zu einem **Balken** verbunden: Dann sieht man zwei Hälse mit einem Strich oben drüber." },
+    { "tip": "Je mehr an der Note dran ist (Hals, Fähnchen), desto **kürzer** klingt sie. Die Ganze hat gar nichts dran und klingt am längsten." }
+  ],
+  "exercises": [
+    { "id": "bild-viertel", "type": "choice", "task": "Wie heißt die markierte Note?", "map": "noten-einzeln", "mark": "n-viertel", "options": ["Viertelnote", "Achtelnote", "Halbe Note", "Ganze Note"], "answer": "Viertelnote", "explain": "Ausgefüllt mit Hals, ohne Fähnchen: eine **Viertelnote**." },
+    { "id": "bild-ganze", "type": "choice", "task": "Wie heißt die markierte Note?", "map": "noten-einzeln", "mark": "n-ganze", "options": ["Ganze Note", "Halbe Note", "Viertelnote", "Achtelnote"], "answer": "Ganze Note", "explain": "Hohl und ohne Hals: eine **Ganze Note**." },
+    { "id": "bild-achtel", "type": "choice", "task": "Wie heißt die markierte Note?", "map": "noten-einzeln", "mark": "n-achtel", "options": ["Achtelnote", "Viertelnote", "Halbe Note", "Ganze Note"], "answer": "Achtelnote", "explain": "Ausgefüllt mit Hals und Fähnchen: eine **Achtelnote**." },
+    { "id": "bild-halbe", "type": "choice", "task": "Wie heißt die markierte Note?", "map": "noten-einzeln", "mark": "n-halbe", "options": ["Halbe Note", "Ganze Note", "Viertelnote", "Achtelnote"], "answer": "Halbe Note", "explain": "Hohl mit Hals: eine **Halbe Note**." },
+    { "type": "choice", "q": "Was geben Notenwerte an?", "options": ["die Tondauer", "die Lautstärke", "das Instrument", "die Tonhöhe"], "answer": "die Tondauer", "recall": "Notenwerte geben in der Musik die ___ an.", "accept": ["Tondauer", "Dauer eines Tons", "wie lange ein Ton klingt"] },
+    { "type": "choice", "q": "Welche Note hat einen hohlen Kopf und **keinen** Hals?", "options": ["Ganze Note", "Halbe Note", "Viertelnote", "Achtelnote"], "answer": "Ganze Note" },
+    { "type": "choice", "q": "Welche Note hat einen hohlen Kopf **mit** Hals?", "options": ["Halbe Note", "Ganze Note", "Viertelnote", "Achtelnote"], "answer": "Halbe Note" },
+    { "type": "choice", "q": "Woran erkennt man eine **Achtelnote**?", "options": ["am Fähnchen am Hals", "am hohlen Kopf", "daran, dass sie keinen Hals hat", "an ihrer Farbe"], "answer": "am Fähnchen am Hals" },
+    { "type": "choice", "q": "Was unterscheidet eine **Viertel** von einer **Halben**?", "options": ["Die Viertel ist ausgefüllt, die Halbe hohl.", "Die Viertel hat keinen Hals.", "Die Halbe hat ein Fähnchen.", "Es gibt keinen Unterschied."], "answer": "Die Viertel ist ausgefüllt, die Halbe hohl." },
+    { "type": "choice", "q": "Zwei Achtel nebeneinander: Was wird aus ihren Fähnchen?", "options": ["ein Balken", "ein Kreis", "ein Punkt", "eine Pause"], "answer": "ein Balken" },
+    { "type": "choice", "q": "Welche Note klingt am **längsten**?", "options": ["Ganze Note", "Halbe Note", "Viertelnote", "Achtelnote"], "answer": "Ganze Note" },
+    { "type": "choice", "q": "Welche Note klingt am **kürzesten**?", "options": ["Achtelnote", "Viertelnote", "Halbe Note", "Ganze Note"], "answer": "Achtelnote" },
+    { "type": "choice", "q": "Welche Reihe ist richtig sortiert, von **lang** nach **kurz**?", "options": ["Ganze – Halbe – Viertel – Achtel", "Achtel – Viertel – Halbe – Ganze", "Halbe – Ganze – Achtel – Viertel", "Viertel – Achtel – Ganze – Halbe"], "answer": "Ganze – Halbe – Viertel – Achtel" }
+  ]
+}

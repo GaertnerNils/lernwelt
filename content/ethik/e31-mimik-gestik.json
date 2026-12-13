@@ -1,0 +1,48 @@
+{
+  "id": "mimik-gestik",
+  "line": "konflikt",
+  "order": 31,
+  "title": "Was zeigt das Gesicht?",
+  "subtitle": "Gefühle an Mimik und Gestik erkennen",
+  "icon": "🎭",
+  "card": "Merke: **Mimik** ist der Gesichtsausdruck, **Gestik** die Körperhaltung und die Bewegungen der Hände. Beides verrät, was jemand fühlt, auch ohne Worte.",
+  "explain": [
+    { "p": "Man sieht Menschen oft an, wie es ihnen geht. Das verraten zwei Dinge:" },
+    { "table": { "head": ["Wort", "Was ist das?", "Beispiel"], "rows": [
+      ["**Mimik**", "der **Gesichtsausdruck**: Augen, Augenbrauen, Mund, Stirn", "Mundwinkel nach unten"],
+      ["**Gestik**", "die **Körperhaltung** und die Bewegungen von Armen und Händen", "Arme verschränkt"]
+    ] } },
+    { "table": { "head": ["Was sieht man?", "Welches Gefühl kann das sein?"], "rows": [
+      ["Augen und Mund weit auf, Hände vor dem Mund", "**erschrocken**"],
+      ["Augenbrauen hoch, Mund rund offen", "**überrascht**"],
+      ["Stirn in Falten, Zähne zusammen, Fäuste", "**wütend**, **zornig**, **sauer**"],
+      ["Arme verschränkt, Blick zur Seite, Schmollmund", "**beleidigt**"],
+      ["Kopf in die Hand gestützt, Gähnen", "**gelangweilt**"],
+      ["Blick nach oben, Finger am Kinn", "**nachdenklich**"],
+      ["Schultern hochgezogen, Hände offen nach oben", "**hilflos**"],
+      ["Hände am Kopf, alles ist zu viel", "**überfordert**"],
+      ["Zunge herausgestreckt", "**frech**"],
+      ["Wacher Blick, Finger gehoben", "**aufmerksam**"]
+    ] } },
+    { "p": "Wer ein Gefühl **pantomimisch** darstellt, zeigt es nur mit Mimik und Gestik, **ohne Worte**." },
+    { "tip": "Ganz sicher ist man nie: Ein Gesicht kann auch täuschen. Wer es wissen will, kann nachfragen: „Wie geht es dir?“" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was ist **Mimik**?", "options": ["der Gesichtsausdruck", "die Körperhaltung", "die Stimme", "die Kleidung"], "answer": "der Gesichtsausdruck", "recall": "Wie nennt man den Gesichtsausdruck mit einem Fachwort?", "accept": ["die Mimik"] },
+    { "type": "choice", "q": "Was ist **Gestik**?", "options": ["die Körperhaltung und die Bewegungen der Hände", "der Gesichtsausdruck", "das, was man sagt", "die Lautstärke"], "answer": "die Körperhaltung und die Bewegungen der Hände" },
+    { "type": "choice", "q": "Ein Gefühl **pantomimisch** darstellen heißt …", "options": ["es ohne Worte, nur mit Mimik und Gestik zeigen", "es laut erzählen", "es aufschreiben", "es malen"], "answer": "es ohne Worte, nur mit Mimik und Gestik zeigen" },
+    { "type": "choice", "q": "Augen und Mund sind weit aufgerissen, die Hände fahren vor den Mund. Wie fühlt sich der Junge vermutlich?", "options": ["erschrocken", "gelangweilt", "fröhlich", "nachdenklich"], "answer": "erschrocken" },
+    { "type": "choice", "q": "Die Augenbrauen gehen hoch, der Mund wird rund. Etwas Unerwartetes passiert. Wie fühlt sie sich vermutlich?", "options": ["überrascht", "beleidigt", "traurig", "gelangweilt"], "answer": "überrascht" },
+    { "type": "choice", "q": "Die Stirn ist in Falten, die Zähne sind zusammengebissen, die Hände zu Fäusten geballt. Welches Gefühl passt?", "options": ["wütend", "fröhlich", "aufmerksam", "hilflos"], "answer": "wütend" },
+    { "type": "choice", "q": "Die Arme sind verschränkt, der Blick geht zur Seite, der Mund schmollt. Welches Gefühl passt?", "options": ["beleidigt", "überrascht", "erschrocken", "aufmerksam"], "answer": "beleidigt" },
+    { "type": "choice", "q": "Der Kopf ist in die Hand gestützt, er gähnt. Welches Gefühl passt?", "options": ["gelangweilt", "zornig", "ängstlich", "frech"], "answer": "gelangweilt" },
+    { "type": "choice", "q": "Sie schaut nach oben und legt einen Finger ans Kinn. Welches Gefühl passt?", "options": ["nachdenklich", "wütend", "erschrocken", "gelangweilt"], "answer": "nachdenklich" },
+    { "type": "choice", "q": "Er zieht die Schultern hoch und hält die Hände offen nach oben: „Ich weiß nicht, was ich tun soll.“ Welches Gefühl passt?", "options": ["hilflos", "fröhlich", "frech", "aufmerksam"], "answer": "hilflos" },
+    { "type": "choice", "q": "Sie fasst sich mit beiden Händen an den Kopf. Alles ist gerade zu viel. Welches Gefühl passt?", "options": ["überfordert", "gelangweilt", "fröhlich", "überrascht"], "answer": "überfordert" },
+    { "type": "choice", "q": "Er streckt die Zunge heraus. Welches Gefühl passt am ehesten?", "options": ["frech", "traurig", "ängstlich", "nachdenklich"], "answer": "frech" },
+    { "type": "choice", "q": "Die Mundwinkel hängen nach unten, die Augen sind feucht. Welches Gefühl passt?", "options": ["traurig", "wütend", "frech", "aufmerksam"], "answer": "traurig" },
+    { "type": "choice", "q": "Welches Gefühl ist **kein** Ärger-Gefühl?", "options": ["fröhlich", "wütend", "zornig", "sauer"], "answer": "fröhlich", "explain": "Wütend, zornig und sauer beschreiben alle Ärger." },
+    { "type": "choice", "q": "Man freut sich auf etwas, und dann klappt es nicht. Wie nennt man das Gefühl?", "options": ["enttäuscht", "überrascht", "gelangweilt", "frech"], "answer": "enttäuscht", "recall": "Man freut sich auf etwas, und dann klappt es nicht. Man ist ___.", "accept": ["Enttäuscht"] },
+    { "type": "choice", "q": "Kann man an einem Gesicht **immer sicher** erkennen, was jemand fühlt?", "options": ["Nein, man kann sich irren. Nachfragen hilft.", "Ja, immer.", "Ja, wenn man lange genug schaut.", "Nur bei Erwachsenen."], "answer": "Nein, man kann sich irren. Nachfragen hilft." }
+  ]
+}

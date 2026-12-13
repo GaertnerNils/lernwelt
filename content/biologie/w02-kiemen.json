@@ -1,0 +1,39 @@
+{
+  "id": "fisch-kiemen",
+  "line": "fisch",
+  "order": 2,
+  "title": "Wie atmen Fische?",
+  "subtitle": "Kiemen, Kiemendeckel und warmes Wasser",
+  "icon": "🫧",
+  "card": "Merke: Fische atmen mit **Kiemen**. Viele dünne **Kiemenblättchen** mit vielen **Blutgefäßen** bilden eine große Oberfläche: Viel Sauerstoff gelangt aus dem Wasser ins Blut.",
+  "explain": [
+    { "p": "Fische atmen den **Sauerstoff**, der im Wasser gelöst ist. Dafür haben sie **Kiemen**. Sie liegen hinter dem Kopf, geschützt vom **Kiemendeckel**." },
+    { "table": { "head": ["", "Maul", "Kiemendeckel"], "rows": [
+      ["**Einatmung**", "**offen**: Wasser strömt hinein", "**geschlossen**"],
+      ["**Ausatmung**", "**geschlossen**", "**offen**: Wasser strömt hinaus"]
+    ] } },
+    { "p": "So entsteht ein **Wasserstrom**: durchs Maul hinein, an den Kiemen vorbei, unter dem Kiemendeckel hinaus." },
+    { "p": "**Bau der Kiemen:** An jedem **Kiemenbogen** sitzen ganz viele dünne **Kiemenblättchen**, dicht an dicht wie die Zinken eines **Kamms**. Sie haben sehr viele feine **Blutgefäße** und eine dünne Haut. Darum sind Kiemen rot." },
+    { "tip": "**Struktur und Funktion:** Viele dünne Blättchen ergeben eine **große Oberfläche**. Viele Blutgefäße nehmen viel **Sauerstoff** auf und geben **Kohlenstoffdioxid** ab." },
+    { "table": { "head": ["Wassertemperatur", "Sauerstoff im Wasser"], "rows": [
+      ["5 °C", "12,7 mg pro Liter"], ["15 °C", "10,1 mg pro Liter"], ["25 °C", "8,3 mg pro Liter"], ["30 °C", "7,6 mg pro Liter"]
+    ] } },
+    { "p": "**Je wärmer** das Wasser, **desto weniger** Sauerstoff ist darin. An heißen Sommertagen kann es für Fische im Gartenteich deshalb gefährlich werden: Sie bekommen zu wenig Luft." }
+  ],
+  "exercises": [
+    { "id": "fisch-kiemendeckel", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "kiemendeckel", "options": ["Kiemendeckel", "Brustflosse", "Schwimmblase", "Rückenflosse"], "answer": "Kiemendeckel", "recall": true, "placeholder": "Körperteil" },
+    { "type": "choice", "q": "Womit atmen Fische?", "options": ["mit Kiemen", "mit Lungen", "mit der Schwimmblase", "mit der Haut allein"], "answer": "mit Kiemen", "recall": "Womit atmen Fische im Wasser?", "accept": ["Kiemen", "die Kiemen"] },
+    { "type": "choice", "q": "**Einatmung:** Wie stehen Maul und Kiemendeckel?", "options": ["Maul offen, Kiemendeckel geschlossen", "Maul geschlossen, Kiemendeckel offen", "beide offen", "beide geschlossen"], "answer": "Maul offen, Kiemendeckel geschlossen" },
+    { "type": "choice", "q": "**Ausatmung:** Wie stehen Maul und Kiemendeckel?", "options": ["Maul geschlossen, Kiemendeckel offen", "Maul offen, Kiemendeckel geschlossen", "beide offen", "beide geschlossen"], "answer": "Maul geschlossen, Kiemendeckel offen" },
+    { "type": "choice", "q": "Welchen Weg nimmt das Wasser beim Atmen?", "options": ["Maul → Kiemen → unter dem Kiemendeckel hinaus", "Kiemendeckel → Kiemen → Maul", "Maul → Magen → Schwimmblase", "Nase → Lunge → Maul"], "answer": "Maul → Kiemen → unter dem Kiemendeckel hinaus" },
+    { "type": "choice", "q": "Wie sind die Kiemen gebaut?", "options": ["viele dünne Kiemenblättchen, dicht an dicht wie ein Kamm", "ein einziger dicker Sack", "eine harte Platte aus Knochen", "zwei kleine Löcher"], "answer": "viele dünne Kiemenblättchen, dicht an dicht wie ein Kamm" },
+    { "type": "choice", "q": "Warum haben die Kiemen **so viele** dünne Blättchen?", "options": ["Das ergibt eine große Oberfläche für viel Sauerstoff.", "Damit der Fisch schöner aussieht.", "Damit der Fisch besser schwimmt.", "Damit das Wasser warm bleibt."], "answer": "Das ergibt eine große Oberfläche für viel Sauerstoff." },
+    { "type": "choice", "q": "Warum haben Kiemenblättchen **viele Blutgefäße**?", "options": ["Das Blut nimmt den Sauerstoff aus dem Wasser auf.", "Das Blut wärmt das Wasser.", "Das Blut färbt das Wasser rot.", "Damit der Fisch schwerer wird."], "answer": "Das Blut nimmt den Sauerstoff aus dem Wasser auf." },
+    { "type": "choice", "q": "Warum sind Kiemen **rot**?", "options": ["Sie haben sehr viele Blutgefäße.", "Sie sind entzündet.", "Fische fressen rote Nahrung.", "Das Wasser ist rot."], "answer": "Sie haben sehr viele Blutgefäße." },
+    { "type": "choice", "q": "Welches Gas gibt der Fisch über die Kiemen ans Wasser ab?", "options": ["Kohlenstoffdioxid", "Sauerstoff", "Stickstoff", "Helium"], "answer": "Kohlenstoffdioxid" },
+    { "type": "choice", "q": "Was zeigt die Tabelle zu Wassertemperatur und Sauerstoff?", "options": ["Je wärmer das Wasser, desto weniger Sauerstoff ist darin.", "Je wärmer das Wasser, desto mehr Sauerstoff ist darin.", "Die Temperatur ist egal.", "Kaltes Wasser hat gar keinen Sauerstoff."], "answer": "Je wärmer das Wasser, desto weniger Sauerstoff ist darin." },
+    { "type": "choice", "q": "Warum können **heiße Sommertage** für Fische im Gartenteich gefährlich werden?", "options": ["Im warmen Wasser ist weniger Sauerstoff.", "Die Fische bekommen einen Sonnenbrand.", "Das Wasser wird zu sauber.", "Die Schwimmblase platzt."], "answer": "Im warmen Wasser ist weniger Sauerstoff." },
+    { "type": "input", "task": "Was zeigt die Tabelle?", "q": "Bei 5 °C sind 12,7 mg Sauerstoff im Liter, bei 25 °C nur 8,3 mg. Wie viel mg weniger sind es bei 25 °C? ___", "answer": "4,4", "accept": ["4.4"], "placeholder": "mg", "explain": "12,7 − 8,3 = **4,4** mg weniger." },
+    { "type": "choice", "q": "Was kann im Sommer im Gartenteich helfen?", "options": ["Schatten und eine Pumpe, die Luft ins Wasser bringt", "mehr Fische einsetzen", "das Wasser aufheizen", "die Fische öfter füttern"], "answer": "Schatten und eine Pumpe, die Luft ins Wasser bringt" }
+  ]
+}

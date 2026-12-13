@@ -1,0 +1,35 @@
+{
+  "id": "missverstaendnis",
+  "line": "konflikt",
+  "order": 32,
+  "title": "Sarah ist sauer auf Julia",
+  "subtitle": "Ein Streit aus einem Missverständnis",
+  "icon": "🎂",
+  "card": "Merke: Ein Gefühl kann echt sein, auch wenn der Grund nicht stimmt. Bevor man jemandem Vorwürfe macht, hilft eine Frage: „Stimmt das überhaupt?“",
+  "explain": [
+    { "p": "Die Geschichte aus dem Buch, kurz erzählt: **Julia hat Geburtstag**, und **Sarah** ist nicht eingeladen. Sarah denkt, Julia feiert eine Party mit den anderen Mädchen, und nur sie ist nicht dabei. Dabei hat sie Julia immer überallhin mitgenommen und ihr alles erzählt." },
+    { "p": "Am nächsten Tag schaut Sarah Julia nicht mehr an und redet nicht mit ihr. Auf dem Heimweg fragt Julia, was los ist. Sarah schimpft und nennt sie „blöde Kuh“." },
+    { "p": "Und dann kommt heraus: **Julia hat gar keine Party gefeiert.** Sie war nur mit ihren Eltern beim Italiener essen." },
+    { "table": { "head": ["", "Sarah"], "rows": [
+      ["**Gedanken**", "„Sie feiert ohne mich.“ – „Habe ich das verdient?“ – „Mit der rede ich nicht mehr.“"],
+      ["**Gefühle**", "enttäuscht, traurig, ausgeschlossen, wütend"],
+      ["**Was man sieht**", "Sie schaut Julia nicht an, ihr Gesicht zeigt Wut und Enttäuschung."]
+    ] } },
+    { "p": "Der Streit kommt aus einem **Missverständnis**: Sarah hat etwas **vermutet** und es für sicher gehalten. Sie hat nicht nachgefragt." },
+    { "tip": "Sarahs Gefühle sind verständlich. Hilfreicher als Schimpfen wäre gewesen, zu sagen, wie es ihr geht, und nachzufragen: „Ich war traurig, weil ich dachte, du feierst ohne mich. Stimmt das?“" }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Warum ist Sarah sauer auf Julia?", "options": ["Sie glaubt, Julia feiert ihren Geburtstag ohne sie.", "Julia hat ihr Fahrrad kaputt gemacht.", "Julia hat schlechte Noten.", "Julia hat ihr Geld geliehen."], "answer": "Sie glaubt, Julia feiert ihren Geburtstag ohne sie." },
+    { "type": "choice", "q": "Was hat Julia an ihrem Geburtstag **wirklich** gemacht?", "options": ["Sie war mit ihren Eltern beim Italiener essen.", "Sie hat eine große Party gefeiert.", "Sie war mit den anderen Mädchen im Kino.", "Sie war krank im Bett."], "answer": "Sie war mit ihren Eltern beim Italiener essen." },
+    { "type": "choice", "q": "Welches Gefühl hat Sarah, als sie denkt, sie ist nicht eingeladen?", "options": ["enttäuscht", "gelangweilt", "fröhlich", "überrascht"], "answer": "enttäuscht" },
+    { "type": "choice", "q": "Welcher Gedanke gehört zu Sarah?", "options": ["„Habe ich das verdient?“", "„Wie schön, dass Julia feiert!“", "„Ich frage Julia einfach mal.“", "„Mir ist das egal.“"], "answer": "„Habe ich das verdient?“" },
+    { "type": "choice", "q": "Wie zeigt Sarah am nächsten Tag in der Schule, dass sie sauer ist?", "options": ["Sie schaut Julia nicht an und redet nicht mit ihr.", "Sie lacht mit Julia.", "Sie schenkt Julia etwas.", "Sie fragt Julia, wie es ihr geht."], "answer": "Sie schaut Julia nicht an und redet nicht mit ihr." },
+    { "type": "choice", "q": "Wie nennt man es, wenn jemand etwas falsch versteht und deshalb Streit entsteht?", "options": ["ein Missverständnis", "eine Angeberei", "eine Pantomime", "ein Kompliment"], "answer": "ein Missverständnis", "recall": "Sarah hat etwas falsch verstanden. Wie nennt man das?", "accept": ["Missverständnis", "das Missverständnis"] },
+    { "type": "choice", "q": "Was hat Sarah gemacht, bevor sie wütend wurde?", "options": ["Sie hat etwas vermutet und es für sicher gehalten.", "Sie hat Julia gefragt.", "Sie hat mit Julias Eltern gesprochen.", "Sie hat die Einladung gelesen."], "answer": "Sie hat etwas vermutet und es für sicher gehalten." },
+    { "type": "choice", "q": "Wie könnte sich **Julia** fühlen, als Sarah sie „blöde Kuh“ nennt?", "options": ["verletzt und verwirrt", "gelangweilt", "stolz", "fröhlich"], "answer": "verletzt und verwirrt", "explain": "Julia weiß ja nicht, was Sarah denkt. Die Beleidigung trifft sie ohne Grund." },
+    { "type": "choice", "q": "Ist Sarah zu Recht sauer auf Julia?", "options": ["Ihr Gefühl ist verständlich, aber der Grund stimmt nicht.", "Ja, Julia hat ohne sie gefeiert.", "Nein, Sarah hat gar kein Gefühl.", "Ja, Julia hat sie beleidigt."], "answer": "Ihr Gefühl ist verständlich, aber der Grund stimmt nicht.", "explain": "Es gab gar keine Party. Sarahs Enttäuschung war trotzdem echt." },
+    { "type": "choice", "q": "Was hätte Sarah helfen können?", "options": ["Julia fragen und sagen, wie es ihr geht", "noch länger schweigen", "Julia vor allen auslachen", "eine eigene Party ohne Julia feiern"], "answer": "Julia fragen und sagen, wie es ihr geht" },
+    { "type": "choice", "q": "Welcher Satz sagt, wie es Sarah geht, **ohne** Julia zu beleidigen?", "options": ["„Ich war traurig, weil ich dachte, du feierst ohne mich.“", "„Du blöde Kuh!“", "„Mit dir rede ich nie wieder.“", "„Du bist schuld.“"], "answer": "„Ich war traurig, weil ich dachte, du feierst ohne mich.“", "explain": "Ein **Ich-Satz** sagt, was ich fühle, statt den anderen anzugreifen." },
+    { "type": "choice", "q": "Was ist an Sarahs Verhalten **nicht** in Ordnung?", "options": ["Sie beleidigt Julia.", "Sie ist enttäuscht.", "Sie ist traurig.", "Sie wäre gern eingeladen worden."], "answer": "Sie beleidigt Julia.", "explain": "Gefühle sind in Ordnung. Eine Beleidigung verletzt den anderen." }
+  ]
+}

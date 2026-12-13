@@ -1,0 +1,38 @@
+{
+  "id": "notenwerte-schlaege",
+  "line": "noten",
+  "order": 63,
+  "title": "Notenwerte und Grundschlag",
+  "subtitle": "Wie viele Schläge klingt der Ton?",
+  "icon": "🥁",
+  "card": "Merke: Eine **Viertel** dauert einen Grundschlag. Die Halbe dauert 2 Schläge, die Ganze 4, die Achtel einen halben Schlag. Ein 4/4-Takt hat 4 Schläge.",
+  "explain": [
+    { "p": "Der **Grundschlag** (Grundbeat, Puls) ist eine Folge von **regelmäßigen Schlägen**. Wenn wir Musik hören, klopfen wir ihn oft mit." },
+    { "p": "Meistens dauert **eine Viertelnote** genau **einen Grundschlag**. Daraus ergibt sich, wie lange die anderen Noten klingen:" },
+    { "table": { "head": ["Note", "Dauer", "Zählen"], "rows": [
+      ["**Ganze**", "4 Schläge", "1 – 2 – 3 – 4"],
+      ["**Halbe**", "2 Schläge", "1 – 2"],
+      ["**Viertel**", "1 Schlag", "1"],
+      ["**Achtel**", "½ Schlag", "zwei Achtel pro Schlag: 1 und"]
+    ] } },
+    { "p": "In einem **4/4-Takt** stehen **4 Viertel** in jedem Takt. Man kann ihn auch mit anderen Notenwerten füllen: zum Beispiel Halbe + Halbe oder Halbe + Viertel + Viertel." },
+    { "tip": "Zum Nachrechnen: Ganze = 4, Halbe = 2, Viertel = 1, Achtel = ½. Ein 4/4-Takt ist voll, wenn zusammen **4** herauskommt." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Wie viele Grundschläge dauert eine **Viertelnote**?", "options": ["1", "2", "4", "½"], "answer": "1" },
+    { "type": "choice", "q": "Wie viele Grundschläge dauert eine **Halbe Note**?", "options": ["2", "1", "4", "½"], "answer": "2" },
+    { "type": "choice", "q": "Wie viele Grundschläge dauert eine **Ganze Note**?", "options": ["4", "2", "1", "8"], "answer": "4" },
+    { "type": "choice", "q": "Wie lange dauert eine **Achtelnote**?", "options": ["einen halben Schlag", "einen Schlag", "zwei Schläge", "vier Schläge"], "answer": "einen halben Schlag" },
+    { "type": "choice", "q": "Was ist der **Grundschlag**?", "options": ["eine Folge von regelmäßigen Schlägen", "der lauteste Ton im Lied", "der erste Ton im Lied", "eine Pause"], "answer": "eine Folge von regelmäßigen Schlägen", "explain": "Er heißt auch **Grundbeat** oder **Puls**." },
+    { "type": "choice", "q": "Wie nennt man den Grundschlag noch?", "options": ["Puls oder Grundbeat", "Melodie", "Grundton", "Refrain"], "answer": "Puls oder Grundbeat" },
+    { "type": "choice", "q": "Wie viele Viertel passen in einen **4/4-Takt**?", "options": ["4", "3", "2", "8"], "answer": "4" },
+    { "type": "choice", "q": "Welche Noten füllen einen 4/4-Takt **genau**?", "options": ["Halbe + Viertel + Viertel", "Halbe + Viertel", "Ganze + Viertel", "Viertel + Viertel"], "answer": "Halbe + Viertel + Viertel", "explain": "2 + 1 + 1 = 4 Schläge." },
+    { "type": "choice", "q": "Welche Noten füllen einen 4/4-Takt **genau**?", "options": ["Halbe + Halbe", "Ganze + Halbe", "Halbe + Achtel", "drei Viertel"], "answer": "Halbe + Halbe", "explain": "2 + 2 = 4 Schläge." },
+    { "type": "choice", "q": "Welche Noten füllen einen 4/4-Takt **genau**?", "options": ["Viertel + Viertel + Achtel + Achtel + Halbe", "Halbe + Achtel + Achtel", "Ganze + Achtel", "Viertel + Achtel + Achtel"], "answer": "Viertel + Viertel + Achtel + Achtel + Halbe", "explain": "1 + 1 + ½ + ½ + 2 = 4 Schläge." },
+    { "type": "input", "task": "Wie viele Schläge sind das?", "q": "Halbe + Viertel = ___ Schläge", "answer": "3", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele Schläge sind das?", "q": "Viertel + Achtel + Achtel = ___ Schläge", "answer": "2", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele Schläge sind das?", "q": "Ganze + Halbe = ___ Schläge", "answer": "6", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Was fehlt noch im 4/4-Takt?", "q": "Halbe + Viertel + ___ = 4 Schläge. Wie viele Schläge fehlen?", "answer": "1", "numeric": true, "placeholder": "Zahl", "explain": "2 + 1 = 3. Es fehlt **1** Schlag, also eine Viertel." },
+    { "type": "choice", "q": "Im 4/4-Takt stehen schon eine Halbe und eine Viertel. Welche Note fehlt?", "options": ["eine Viertel", "eine Halbe", "eine Ganze", "eine Achtel"], "answer": "eine Viertel" }
+  ]
+}

@@ -75,6 +75,15 @@ Die Schriftlich-geteilt-Linie übt das schriftliche Dividieren wie im Heft: Oben
 
 Nach dem „Übungsteil für die Klassenarbeit“ aus der Schule, mit neuen Zahlen. Die Linie steht direkt unter den drei Themen-Linien. Die Stationen: große Zahlen schriftlich plus und minus (bis 7 Stellen, vier Zahlen untereinander oder zwei Zahlen abziehen, Generator mit `"mix"`), „Alles gemischt“ (Runden mit Z/H/T/ZT/HT/Mio., Ordnen, Lücken, Vorrangregel mit verschachtelten Klammern, vorteilhaft rechnen, Distributivgesetz, schriftlich teilen auf dem Zettel) und Textaufgaben (Eintritt, Einnahmen, Gewinn, Durchschnitt). Der Endbahnhof hat 12 Aufgaben.
 
+**Mathe: Terme und Diagramme (2 Linien, 6 Stationen)**
+
+| Linie | Stationen |
+|---|---|
+| Term-Linie | Variable und Term (Platzhalter für Zahlen oder Größen, Term, Gleichung oder ergibt keinen Sinn?), Vom Text zum Term (die Summe zweier Zahlen ist a + b ohne „=“, das Doppelte ist 2 · x und nicht x · x, Klammern bei „dieses Ergebnis“), Termwert und Zusammenfassen (einsetzen, gleiche Variablen bündeln, x und x² nicht, jedes „=“ muss stimmen) |
+| Diagramm-Linie | Strichliste und Häufigkeit (Fünferbündel, Augensummen mit zwei Würfeln), Säulen- und Balkendiagramm (an Zeichnungen ablesen, die Achse beginnt bei 0), Auswerten und vorhersagen (ein Zoo mit eigenen Zahlen: überschlagen, Prognose, wahr, falsch oder nicht bekannt?) |
+
+Die Diagramme sind Zeichnungen in `content/mathe/media/`. Die Runden-Station hat dazu Aufgaben zum Runden auf Hunderttausender in neunstelligen Zahlen.
+
 **Mathe: Stoff aus der 5. Klasse, Kapitel „Rechnen mit natürlichen Zahlen“ (6 Linien, 18 Stationen)**
 
 Nach den Heften und Arbeitsblättern aus der Schule. Bei einem Fehler zeigen viele Aufgaben den Rechenweg.
@@ -109,6 +118,7 @@ Passend zum Kapitel „Haustiere“ im Biologiebuch, zu den Arbeitsblättern und
 
 | Linie | Stationen |
 |---|---|
+| Fisch-Linie | Bewegung im Wasser (Flossen und Schwimmblase an einer Fisch-Zeichnung, Stromlinienform, Vorbild Natur), Wie atmen Fische? (Maul und Kiemendeckel beim Ein- und Ausatmen, Kiemenblättchen: Struktur und Funktion, warum heiße Sommertage im Gartenteich gefährlich werden), Der Stammbaum der Tiere (vom Einzeller zu den Wirbellosen und Wirbeltieren) |
 | Heimtier-Linie | Heimtier, Nutztier oder Haustier? (Haustier ist der Oberbegriff, ein Hund ist Haustier und Heimtier zugleich, der Wachhund hat einen Nutzen, Vögel und Insekten als Haustiere, die drei Tier-Rätsel), Wie leben Meerschweinchen gut? (die Richtig-oder-falsch-Aussagen vom Arbeitsblatt, Artgenossen, Käfig, Futter, warum Heu die nachwachsenden Zähne abnutzt), Ist mein Meerschweinchen gesund und sicher? (Gesundheit, Hochheben, Freilauf, und warum über das Freigehege ein Gitter gehört und keine Decke: Schutz vor Katzen, Mardern und Greifvögeln) |
 | Reiz-Linie | Was löst es aus? (Was passiert zuerst, von außen? Was tut das Lebewesen danach? Auch wenn der Reiz hinten im Satz steht), Welches Sinnesorgan? (Reiz → Sinnesorgan → Reaktion, die fünf Sinne, Tasthaare), Beobachten oder deuten? (der Mehlwurm-Versuch: hell oder dunkel, und die Bohne im Karton) |
 | Hund-und-Katze-Linie | Pfoten und Krallen (Zehen- und Sohlengänger, die Ferse beim Hund, wie die Katze ihre Krallen ausfährt: Struktur und Funktion, Spuren im Schnee), Katzensinne (Nachtjäger, Pupillen, leuchtende Augen und Katzenaugen am Fahrrad, Tasthaare), Hund oder Katze? (Vergleich, Katzengebiss mit 30 Zähnen, Tragstarre, Katzenhaltung, „wie Hund und Katze“) |
@@ -120,12 +130,13 @@ Passend zum Kapitel „Haustiere“ im Biologiebuch, zu den Arbeitsblättern und
 
 Beim Skelett und beim Gebiss ist ein Knochen bzw. eine Zahnart auf einer Zeichnung markiert, und dein Kind wählt oder schreibt den Namen. Im „Merke“ sind die Zeichnungen bunt und nummeriert wie im Buch. Dazu gibt es den „Hunde-Blitz“ und den „Leben-und-Katzen-Blitz“.
 
-**Geschichte: Steinzeit, Quellen, Eiszeit, Höhlenmalerei und Deutschland (8 Linien, 24 Stationen)**
+**Geschichte: Steinzeit, Bronzezeit, Quellen, Eiszeit, Höhlenmalerei und Deutschland (9 Linien, 27 Stationen)**
 
 Nach dem Geschichtsheft, dem Buch (Kapitel „Das Leben der Menschen in frühgeschichtlicher Zeit“), dem Arbeitsblatt zur Sesshaftwerdung und dem Test über Zeitstrahl und Quellen:
 
 | Linie | Stationen |
 |---|---|
+| Himmelsscheiben-Linie | Wie viele Menschen werden satt? (Jagd 1, Viehzucht 6, Ackerbau 27 Menschen pro km², mit Rechenaufgaben; Vor- und Nachteile der Sesshaftwerdung), Die Himmelsscheibe von Nebra (was darauf zu sehen ist, die Geschichte von der Bronzezeit bis ins Museum), Die Bronzezeit war nicht primitiv (Kupfer und Zinn, Metall gießen, Fernhandel, neue Berufe) |
 | Lagerplatz-Linie | Wie lebten die Menschen in der Altsteinzeit? (Bilzingsleben, Kalt- und Warmzeiten, Wildbeuter, Nomaden, Speerschleuder), Werkzeuge, Nahrung, Behausung, Kleidung (die Tabelle aus Aufgabe 4a; Geweih ist ein Material, kein Werkzeug), Einen Sachtext erschließen (die fünf Arbeitsschritte am Text von Dietrich Mania, sicher oder vermutet, Rekonstruktionszeichnung) |
 | Dorf-Linie | Warum wurden die Menschen sesshaft? (Neolithische Revolution, Zeiten, Vor- und Nachteile, Zelt oder Mahlstein), Neue Geräte in der Jungsteinzeit (Webstuhl bis Pflug: Wozu war das gut?), Ein Haus entsteht, der Wald verschwindet (die Reihenfolge beim Hausbau mit Zuerst … Zum Schluss: Pfosten zuerst, Lehm zuletzt; roden, unfruchtbare Böden, Naturverbrauch) |
 | Spurensucher-Linie | Quelle oder Darstellung? (die Leitfrage: Stammt es aus der Zeit, um die es geht?), Welche Quellenart?, Was gehört in welche Epoche? (Zeitstrahl wie im Test, Jahreszahlen an den Übergängen, Funde einordnen) |
@@ -141,12 +152,13 @@ Der Nationalsozialismus kommt nur als Name und Zeitraum vor, im „Merke“ steh
 
 **Aufgaben-Werkstatt:** Hier stellt das Kind selbst Aufgaben (Text und Lösung), und die anderen Profile, z. B. die Erwachsenen-Profile der Eltern, lösen sie. Jeder hat einen Versuch. Das Kind sieht, wer was geantwortet hat und ob es stimmt. Zahlen werden großzügig verglichen: 135, „135 Diamanten“ und 1.728 bzw. 1728 zählen gleich. Für die Werkstatt gibt es keine Sterne.
 
-**Musik: Ensembles, Takt, Klang, Stimme, Klasseninstrumente, Grundton und Puls (6 Linien, 18 Stationen)**
+**Musik: Notenwerte, Ensembles, Takt, Klang, Stimme, Klasseninstrumente, Grundton und Puls (7 Linien, 21 Stationen)**
 
 Nach dem MusiX-Arbeitsheft 1 A (Kapitel 2 „Rund um die Stimme“, Kapitel 3 „Meet the Beat“ und die Seite „Musizieren in Gruppen“):
 
 | Linie | Stationen |
 |---|---|
+| Notenwert-Linie | Notenwerte (Ganze, Halbe, Viertel, Achtel an einer Zeichnung erkennen, Notenwerte geben die Tondauer an), Der Notenbaum (wie im Heft: 1 Ganze = 2 Halbe = 4 Viertel = 8 Achtel), Notenwerte und Grundschlag (Schläge zählen, einen 4/4-Takt füllen) |
 | Ensemble-Linie | Musizieren in Gruppen (der Lückentext mit den Auswahlwörtern: Ensemble, Chor, Orchester, Sinfonie- und Kammerorchester, Big Band, Blaskapelle, mit Schreib-Hilfen für Ensemble und Blaskapelle), Wie viele spielen mit? (Trio, Quartett, Quintett, dazu Duo), Vokal, instrumental oder gemischt? (Art der Besetzung, die Forscher-Aufgabe zu Ensembles in der eigenen Stadt als Tipp) |
 | Takt-Linie | Betont und unbetont (das Bumerang-Gedicht nach Ringelnatz, betonte Silben, daraus entsteht der Takt), Grundbeat, Takt und Rhythmus (die vier Begriffe und die Grafiken aus Aufgabe 3, DU = schwerer Schlag), Ohren auf: Takt und Rhythmus (Hör-Aufgaben: 2er-, 3er- oder 4er-Takt? Grundbeat oder Rhythmus? du-dei) |
 | Klang-Linie | Merkmale der Musik, Hör genau hin! (Merkmale mit den Ohren erkennen), Singen (wie die Stimme entsteht) |
@@ -156,23 +168,24 @@ Nach dem MusiX-Arbeitsheft 1 A (Kapitel 2 „Rund um die Stimme“, Kapitel 3 �
 
 Dazu gibt es den „Musik-Blitz“.
 
-**Ethik: Bedürfnisse, Gefühle und große Fragen (3 Linien, 9 Stationen)**
+**Ethik: Konflikte, Bedürfnisse, Gefühle und große Fragen (4 Linien, 12 Stationen)**
 
 Nach dem Ethikheft, dem Arbeitsblatt zu „Alles steht Kopf“ und der täglichen Übung zur Bedürfnispyramide:
 
 | Linie | Stationen |
 |---|---|
+| Konflikt-Linie | Was zeigt das Gesicht? (Mimik und Gestik, die Gefühlswörter aus dem Buch: überrascht, beleidigt, hilflos, überfordert …), Sarah ist sauer auf Julia (ein Streit aus einem Missverständnis, Gedanken und Gefühle, Ich-Satz statt Beleidigung), Warum streiten Menschen? (Ursachen von Konflikten an den Fällen aus dem Buch, für die eigene Laune ist man selbst verantwortlich) |
 | Bedürfnis-Linie | Was ist ein Bedürfnis? (die Definition in drei Teilen), Die Bedürfnispyramide (Abraham Maslow mit Vor- und Nachnamen, die fünf Stufen von unten nach oben), Welche Stufe passt? (Beispiele einsortieren: Schlaf gehört nach unten zu Essen und Trinken, materielle Sicherheit zur Sicherheit) |
 | Gefühle-Linie | Gefühle (die „kribbelnden Mitbewohner“, ausgelöst durch etwas, positiv und negativ, alle Gefühle sind okay), Fünf Basisgefühle (Freude, Angst, Kummer, Wut, Ekel und die verwandten Gefühle, wer was zum Umzug sagt), Zwei Seiten einer Sache (die fünf Alltagssituationen: Was könnte daran gut sein?) |
 | Denker-Linie | Kant und die großen Fragen (die vier Fragen mit Fachgebiet, Persönlichkeit), Der Wortdetektiv (die vier Schritte der Wortuntersuchung am Beispiel Ekel), Wortdetektiv im Einsatz (verwandte Wörter und Gegenteile von Gefühlswörtern, Schadenfreude und Mitgefühl) |
 
 Die vierte Stufe der Pyramide heißt in der App „Individualbedürfnisse“. Beim Selbstschreiben zählen auch „Anerkennung“ und „Wertschätzung“. Dazu gibt es den „Ethik-Blitz“.
 
-**Deutsch: Schelmengeschichten und Rechtschreibung (6 Linien, 19 Stationen)**
+**Deutsch: Schelmengeschichten und Rechtschreibung (7 Linien, 22 Stationen)**
 
 Die Schelmen-Linie erklärt die Schelmengeschichte (Schwank) nach dem Merkwissen aus dem Lesebuch: Was ist ein Schwank? (kurz, lustig, ein Streich, Schelme und Narren, List und Lehre, Abgrenzung zum Märchen), Die Pointe (der lustige Höhepunkt, der Schwächere führt den Stärkeren an der Nase herum, an „Der Topf, der ein Kind bekam“ und „Iss, mein Pelz!“) und Bekannte Schelme (Till Eulenspiegel nimmt Aufträge wörtlich, Nasreddin Hoca hat immer eine treffende Antwort). Dazu gibt es den „Schelmen-Blitz“, der Rechtschreib-Blitz bleibt bei der Rechtschreibung.
 
-Die Groß-und-klein-Linie übt Satzanfänge, Nomen und Verben, die zu Nomen werden (das Spielen, beim Lesen). Die Zisch-Linie übt s, ss und ß, auch mit der Silben-Regel aus dem Heft (offene Silbe: s oder ß, geschlossene Silbe: ss), die Verwandten-Linie e/ä, eu/äu und das Verlängern (b/p, d/t, g/k), die Vokal-Linie kurze und lange Vokale, tz/ck und das lange i. Die Wörterbuch-Linie übt das ABC, die Grundform und Stolperwörter wie Medaille oder Eishockey. In Deutsch zählen Groß- und Kleinschreibung auch beim Tippen: Stimmen alle Buchstaben und nur groß/klein nicht, darf das Kind selbst verbessern (½ Punkt). Unter dem Eingabefeld gibt es ä, ö, ü und ß zum Antippen. Lückendiktate werden vorgelesen, und viele Auswahl-Aufgaben werden später zum Diktat.
+Die Knack-und-Zisch-Linie übt tz und ck in der Wortfamilie (sitzen – der Sitz – er sitzt, Trennung Kat-ze, aber Ja-cke, nie zz oder kk), s, ss und ß, wenn der Vokal wechselt (gießen – goss, wissen – ich weiß, wusste), und alles gemischt mit Fehlersuche und Diktat. Die Groß-und-klein-Linie übt Satzanfänge, Nomen und Verben, die zu Nomen werden (das Spielen, beim Lesen). Die Zisch-Linie übt s, ss und ß, auch mit der Silben-Regel aus dem Heft (offene Silbe: s oder ß, geschlossene Silbe: ss), die Verwandten-Linie e/ä, eu/äu und das Verlängern (b/p, d/t, g/k), die Vokal-Linie kurze und lange Vokale, tz/ck und das lange i. Die Wörterbuch-Linie übt das ABC, die Grundform und Stolperwörter wie Medaille oder Eishockey. In Deutsch zählen Groß- und Kleinschreibung auch beim Tippen: Stimmen alle Buchstaben und nur groß/klein nicht, darf das Kind selbst verbessern (½ Punkt). Unter dem Eingabefeld gibt es ä, ö, ü und ß zum Antippen. Lückendiktate werden vorgelesen, und viele Auswahl-Aufgaben werden später zum Diktat.
 
 **Aufgabentypen:** Auswahl, Eintippen, Sätze aus Wortkärtchen bauen, Paare finden und Hörverstehen (die englischen Wörter werden vorgelesen).
 

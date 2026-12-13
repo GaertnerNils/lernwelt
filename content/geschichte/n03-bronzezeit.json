@@ -1,0 +1,35 @@
+{
+  "id": "bronzezeit",
+  "line": "bronze",
+  "order": 3,
+  "title": "Die Bronzezeit war nicht primitiv",
+  "subtitle": "Kupfer, Zinn und weite Handelswege",
+  "icon": "⚒️",
+  "card": "Merke: **Bronze** entsteht aus **Kupfer** und **Zinn**. Weil beides selten am selben Ort vorkommt, handelten die Menschen über weite Strecken. Die Bronzezeit war **nicht primitiv**.",
+  "explain": [
+    { "p": "Nach der Jungsteinzeit kam in Mitteleuropa um **2200 v. Chr.** die **Bronzezeit**. Sie ist nach dem neuen Material benannt: **Bronze**. Danach kam die **Eisenzeit**." },
+    { "table": { "head": ["Epoche", "wichtiges Material"], "rows": [
+      ["Steinzeit", "Stein"],
+      ["**Bronzezeit**", "**Bronze**"],
+      ["Eisenzeit", "Eisen"]
+    ] } },
+    { "p": "**Bronze** ist eine Mischung aus viel **Kupfer** und etwas **Zinn**. Sie ist **härter** als reines Kupfer. Man kann sie schmelzen und in **Formen gießen**: für Beile, Schwerter, Schmuck und Gefäße." },
+    { "p": "Kupfer und Zinn kommen selten am selben Ort vor. Darum gab es **Handel über weite Strecken**. Es entstanden neue **Berufe**: Bergleute, Bronzegießer und Händler." },
+    { "tip": "**Primitiv** heißt: einfach und wenig entwickelt. Das passt **nicht** zur Bronzezeit: Die Menschen konnten Metall gießen, handelten durch ganz Europa und beobachteten den Himmel genau, wie die Himmelsscheibe von Nebra zeigt." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Woraus besteht **Bronze**?", "options": ["aus Kupfer und Zinn", "aus Eisen und Gold", "aus Stein und Ton", "aus Silber und Holz"], "answer": "aus Kupfer und Zinn" },
+    { "type": "choice", "q": "Wovon ist **mehr** in Bronze enthalten?", "options": ["Kupfer", "Zinn", "beides gleich viel", "Gold"], "answer": "Kupfer" },
+    { "type": "choice", "q": "Warum war Bronze besser als reines Kupfer?", "options": ["Sie ist härter.", "Sie ist weicher.", "Sie glänzt nicht.", "Sie ist leichter als Holz."], "answer": "Sie ist härter." },
+    { "type": "choice", "q": "Wann begann in Mitteleuropa die Bronzezeit?", "options": ["um 2200 v. Chr.", "um 10.000 v. Chr.", "um 500 n. Chr.", "1999"], "answer": "um 2200 v. Chr." },
+    { "type": "choice", "q": "Welche Epoche kam **nach** der Bronzezeit?", "options": ["die Eisenzeit", "die Jungsteinzeit", "die Altsteinzeit", "die Eiszeit"], "answer": "die Eisenzeit", "recall": "Welche Epoche kam nach der Bronzezeit? Die ___.", "accept": ["Eisenzeit", "die Eisenzeit"] },
+    { "type": "choice", "q": "Welche Reihenfolge stimmt?", "options": ["Steinzeit – Bronzezeit – Eisenzeit", "Bronzezeit – Steinzeit – Eisenzeit", "Eisenzeit – Bronzezeit – Steinzeit", "Steinzeit – Eisenzeit – Bronzezeit"], "answer": "Steinzeit – Bronzezeit – Eisenzeit" },
+    { "type": "choice", "q": "Wie stellte man Beile und Schwerter aus Bronze her?", "options": ["Man schmolz die Bronze und goss sie in Formen.", "Man schlug sie aus Stein.", "Man schnitzte sie aus Holz.", "Man formte sie aus Ton."], "answer": "Man schmolz die Bronze und goss sie in Formen." },
+    { "type": "choice", "q": "Warum gab es in der Bronzezeit **Handel über weite Strecken**?", "options": ["Kupfer und Zinn kommen selten am selben Ort vor.", "Die Menschen wollten Urlaub machen.", "Es gab überall genug Zinn.", "Man brauchte Steine aus dem Meer."], "answer": "Kupfer und Zinn kommen selten am selben Ort vor." },
+    { "type": "choice", "q": "Welcher Beruf entstand in der Bronzezeit?", "options": ["Bronzegießer", "Programmierer", "Lokführer", "Bäcker mit Elektroofen"], "answer": "Bronzegießer" },
+    { "type": "choice", "q": "Was bedeutet **primitiv**?", "options": ["einfach und wenig entwickelt", "sehr reich", "aus Metall", "sehr alt und wertvoll"], "answer": "einfach und wenig entwickelt", "recall": "Wie nennt man etwas, das einfach und wenig entwickelt ist? Es ist ___.", "accept": ["Primitiv"] },
+    { "type": "choice", "q": "Warum war die Bronzezeit **nicht primitiv**?", "options": ["Die Menschen konnten Metall gießen und handelten durch ganz Europa.", "Die Menschen lebten nur in Höhlen.", "Es gab noch kein Feuer.", "Die Menschen kannten keine Werkzeuge."], "answer": "Die Menschen konnten Metall gießen und handelten durch ganz Europa." },
+    { "type": "choice", "q": "Welcher Fund zeigt, dass die Menschen der Bronzezeit den Himmel genau beobachteten?", "options": ["die Himmelsscheibe von Nebra", "der Faustkeil", "die Höhlenmalerei von Lascaux", "der Mahlstein"], "answer": "die Himmelsscheibe von Nebra" },
+    { "type": "choice", "q": "Wonach ist die Bronzezeit benannt?", "options": ["nach dem wichtigsten neuen Material", "nach einem König", "nach einem Fluss", "nach dem Wetter"], "answer": "nach dem wichtigsten neuen Material" }
+  ]
+}

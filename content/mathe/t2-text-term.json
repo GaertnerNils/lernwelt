@@ -1,0 +1,44 @@
+{
+  "id": "text-term",
+  "line": "terme",
+  "order": 2,
+  "title": "Vom Text zum Term",
+  "subtitle": "das Doppelte, vermehrt um, verringert um",
+  "icon": "📝",
+  "card": "Merke: **Das Doppelte** einer Zahl ist **2 · x**, nicht x · x. **Vermehrt um** heißt plus, **verringert um** heißt minus. Wird ein **Ergebnis** weiterverrechnet, kommt es in Klammern.",
+  "explain": [
+    { "p": "Für „eine Zahl“ schreibt man eine Variable, zum Beispiel **x**. Dann übersetzt man Wort für Wort:" },
+    { "table": { "head": ["Text", "Term"], "rows": [
+      ["die **Summe** zweier Zahlen", "a + b"],
+      ["die **Differenz** zweier Zahlen", "a − b"],
+      ["das **Produkt** zweier Zahlen", "a · b"],
+      ["das **Doppelte** einer Zahl", "2 · x"],
+      ["das **Dreifache**, **Fünffache** einer Zahl", "3 · x, 5 · x"],
+      ["die **Hälfte** einer Zahl", "x : 2"],
+      ["das **Quadrat** einer Zahl", "x · x = x²"],
+      ["**vermehrt** um 8", "+ 8"],
+      ["**verringert** (vermindert) um 4", "− 4"]
+    ] } },
+    { "tip": "Aufgepasst: **das Doppelte** ist 2 · x. x · x ist das **Quadrat**." },
+    { "p": "Steht im Text „**dieses Ergebnis**“, wird ein Zwischenergebnis weiterverrechnet. Dann gehört es in **Klammern**: Eine Zahl wird um 4 verringert, dieses Ergebnis wird verfünffacht → **(x − 4) · 5**." },
+    { "p": "Ein Term hat **kein =**. „Die Summe zweier Zahlen“ ist einfach **a + b**, nicht 9 + x = 12." }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Welcher Term passt?", "q": "die Summe zweier Zahlen", "options": ["a + b", "9 + x = 12", "a · b", "a + a"], "answer": "a + b", "explain": "Zwei verschiedene Zahlen, zwei Variablen: **a + b**. Ohne Gleichheitszeichen." },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Doppelte einer Zahl, vermehrt um 8", "options": ["2 · x + 8", "x · x − 8", "x · x + 8", "2 · x − 8"], "answer": "2 · x + 8", "explain": "Doppelte → **2 · x**, vermehrt um 8 → **+ 8**." },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "Eine Zahl wird um 4 verringert. Dieses Ergebnis wird verfünffacht.", "options": ["(x − 4) · 5", "x − 4 · 5", "5 · x − 4", "x − 4 = 5"], "answer": "(x − 4) · 5", "explain": "„Dieses Ergebnis“ ist x − 4. Das kommt in Klammern und wird mal 5 genommen." },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Doppelte einer Zahl", "options": ["2 · x", "x · x", "x + 2", "x²"], "answer": "2 · x", "explain": "x · x ist das Quadrat, nicht das Doppelte." },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Quadrat einer Zahl", "options": ["x · x", "2 · x", "x + x", "x : 2"], "answer": "x · x" },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "die Differenz zweier Zahlen", "options": ["a − b", "a + b", "a · b", "a : b"], "answer": "a − b" },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Produkt zweier Zahlen", "options": ["a · b", "a + b", "a − b", "a : b"], "answer": "a · b" },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "die Hälfte einer Zahl", "options": ["x : 2", "2 · x", "x − 2", "x · x"], "answer": "x : 2" },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Dreifache einer Zahl, verringert um 5", "options": ["3 · x − 5", "3 · x + 5", "x · x · x − 5", "3 · (x + 5)"], "answer": "3 · x − 5" },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "Eine Zahl wird um 7 vermehrt. Dieses Ergebnis wird verdoppelt.", "options": ["(x + 7) · 2", "x + 7 · 2", "2 · x + 7", "x · x + 7"], "answer": "(x + 7) · 2", "explain": "Erst x + 7, das Ergebnis in Klammern, dann · 2." },
+    { "type": "choice", "task": "Welcher Term passt?", "q": "das Fünffache einer Zahl, verringert um 4", "options": ["5 · x − 4", "(x − 4) · 5", "5 + x − 4", "x − 5 · 4"], "answer": "5 · x − 4", "explain": "Hier wird **zuerst** verfünffacht. Punkt vor Strich, also keine Klammer nötig." },
+    { "type": "choice", "q": "Was bedeutet „**vermehrt** um 8“?", "options": ["+ 8", "− 8", "· 8", ": 8"], "answer": "+ 8" },
+    { "type": "choice", "q": "Was bedeutet „**verringert** um 4“?", "options": ["− 4", "+ 4", "· 4", ": 4"], "answer": "− 4" },
+    { "type": "choice", "q": "Wann braucht man beim Übersetzen eine **Klammer**?", "options": ["wenn ein Ergebnis weiterverrechnet wird", "immer am Anfang", "nie", "nur bei Plus"], "answer": "wenn ein Ergebnis weiterverrechnet wird" },
+    { "type": "choice", "q": "Welcher Text passt zu **(x − 4) · 5**?", "options": ["Eine Zahl wird um 4 verringert, das Ergebnis wird verfünffacht.", "Das Fünffache einer Zahl wird um 4 verringert.", "Eine Zahl wird um 5 verringert.", "Die Summe aus 4 und 5"], "answer": "Eine Zahl wird um 4 verringert, das Ergebnis wird verfünffacht." },
+    { "type": "choice", "q": "Welcher Text passt zu **2 · x + 8**?", "options": ["das Doppelte einer Zahl, vermehrt um 8", "das Quadrat einer Zahl, vermehrt um 8", "eine Zahl, vermehrt um 8, dann verdoppelt", "das Doppelte von 8"], "answer": "das Doppelte einer Zahl, vermehrt um 8" }
+  ]
+}

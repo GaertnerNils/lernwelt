@@ -1,0 +1,46 @@
+{
+  "id": "termwert-zusammenfassen",
+  "line": "terme",
+  "order": 3,
+  "title": "Termwert und Zusammenfassen",
+  "subtitle": "Einsetzen und gleiche Variablen bündeln",
+  "icon": "🧮",
+  "card": "Merke: Setzt man für jede Variable eine Zahl ein, kann man den **Termwert** berechnen. Zusammenfassen darf man nur **Zahlen** mit Zahlen und **gleiche Variablen** mit gleichem Exponenten.",
+  "explain": [
+    { "p": "Enthält ein Term eine oder mehrere Variablen und setzt man dafür eine Zahl ein, kann man den **Termwert** berechnen." },
+    { "table": { "head": ["Term", "eingesetzt", "Termwert"], "rows": [
+      ["4 · a + 7", "a = 29: 4 · 29 + 7 = 116 + 7", "**123**"],
+      ["2 · x + 8", "x = 6: 2 · 6 + 8 = 12 + 8", "**20**"]
+    ] } },
+    { "p": "Bei Termen kann man **Zahlen** und **gleiche Variablen** mit **gleichen Exponenten** zusammenfassen:" },
+    { "table": { "head": ["Term", "zusammengefasst"], "rows": [
+      ["b + b", "2b"],
+      ["m + m + m + m", "4m"],
+      ["3 + x + 7", "10 + x"],
+      ["3x + 2x", "5x"],
+      ["3y + 2x − y + 3x", "2y + 5x"],
+      ["3x + 11x² + 4x − 6x²", "7x + 5x²"],
+      ["z · z · z · z", "z⁴"]
+    ] } },
+    { "tip": "x und x² sind **verschieden**: Die darf man nicht zusammenfassen. Wie Äpfel und Birnen." },
+    { "p": "Mit Klammer: Erst ausmultiplizieren, dann zusammenfassen. 6 · (2 + 4m) − 5 + 3m = 12 + 24m − 5 + 3m = **7 + 27m**." }
+  ],
+  "exercises": [
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "4 · a + 7 mit a = 29: ___", "answer": "123", "numeric": true, "placeholder": "Zahl", "explain": "4 · 29 = 116, plus 7 = **123**." },
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "2 · x + 8 mit x = 6: ___", "answer": "20", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "(x − 4) · 5 mit x = 10: ___", "answer": "30", "numeric": true, "placeholder": "Zahl", "explain": "Erst die Klammer: 10 − 4 = 6, dann 6 · 5 = **30**." },
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "x − 4 · 5 mit x = 30: ___", "answer": "10", "numeric": true, "placeholder": "Zahl", "explain": "Punkt vor Strich: 4 · 5 = 20, dann 30 − 20 = **10**." },
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "a · a + 3 mit a = 5: ___", "answer": "28", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Welchen Wert hat der Term?", "q": "3 · x + 2 · y mit x = 4 und y = 5: ___", "answer": "22", "numeric": true, "placeholder": "Zahl", "explain": "3 · 4 + 2 · 5 = 12 + 10 = **22**." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "b + b", "options": ["2b", "b²", "bb", "2"], "answer": "2b" },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "m + m + m + m", "options": ["4m", "m⁴", "4 + m", "mmmm"], "answer": "4m", "explain": "Plus mal genommen: 4 · m. m⁴ wäre m · m · m · m." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "3 + x + 7", "options": ["10 + x", "10x", "11x", "3x + 7"], "answer": "10 + x", "explain": "Nur die Zahlen werden zusammengefasst: 3 + 7 = 10. Das x bleibt." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "3x + 2x", "options": ["5x", "6x", "5x²", "5"], "answer": "5x" },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "3y + 2x − y + 3x", "options": ["2y + 5x", "4y + 5x", "7xy", "2y + 6x"], "answer": "2y + 5x", "explain": "3y − y = 2y und 2x + 3x = 5x." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "3x + 11x² + 4x − 6x²", "options": ["7x + 5x²", "12x²", "7x² + 5x", "12x"], "answer": "7x + 5x²", "explain": "x mit x: 3x + 4x = 7x. x² mit x²: 11x² − 6x² = 5x²." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "z · z · z · z · z · z · z · z", "options": ["z⁸", "8z", "z + 8", "8"], "answer": "z⁸", "explain": "Gleiche Variable mal genommen: Potenz. 8z wäre z + z + … + z." },
+    { "type": "choice", "task": "Was kommt beim Zusammenfassen heraus?", "q": "6 · (2 + 4m) − 5 + 3m", "options": ["7 + 27m", "12 + 24m", "7 + 7m", "34m"], "answer": "7 + 27m", "explain": "Ausmultiplizieren: 12 + 24m − 5 + 3m. Dann 12 − 5 = 7 und 24m + 3m = 27m." },
+    { "type": "choice", "q": "Darf man **x** und **x²** zusammenfassen?", "options": ["Nein, das sind verschiedene Terme.", "Ja, immer.", "Nur bei Plus.", "Nur wenn x = 2 ist."], "answer": "Nein, das sind verschiedene Terme." },
+    { "type": "choice", "q": "Welche Rechnung ist **richtig** aufgeschrieben?", "options": ["39 · 2 − 14 = 78 − 14 = 64", "39 · 2 = 78 − 14 = 64", "39 · 2 = 78 = 64 − 14", "39 · 2 − 14 = 78 = 64"], "answer": "39 · 2 − 14 = 78 − 14 = 64", "explain": "Jedes = muss stimmen. 39 · 2 ist **nicht** gleich 78 − 14. Darum schreibt man den Rest immer mit: 39 · 2 − 14 = 78 − 14 = 64." }
+  ]
+}

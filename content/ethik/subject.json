@@ -4,6 +4,7 @@
   "icon": "🧭",
   "order": 7,
   "lines": [
+    { "id": "konflikt", "name": "Konflikt-Linie", "short": "Konflikte", "color": "#C62828" },
     { "id": "beduerfnis", "name": "Bedürfnis-Linie", "short": "Bedürfnisse", "color": "#2E7D32" },
     { "id": "gefuehle", "name": "Gefühle-Linie", "short": "Gefühle", "color": "#C2185B" },
     { "id": "denker", "name": "Denker-Linie", "short": "Denker", "color": "#3949AB" }

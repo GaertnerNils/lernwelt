@@ -1,0 +1,44 @@
+{
+  "id": "variable-term",
+  "line": "terme",
+  "order": 1,
+  "title": "Variable und Term",
+  "subtitle": "Platzhalter und sinnvolle Rechenausdrücke",
+  "icon": "🔤",
+  "card": "Merke: Eine **Variable** ist ein Platzhalter für Zahlen oder Größen, meist ein Kleinbuchstabe (x, y, a, b). Ein **Term** ist ein sinnvoller Rechenausdruck, **ohne** Gleichheitszeichen.",
+  "explain": [
+    { "p": "Eine **Variable** ist ein **Platzhalter**, für den man **Zahlen** oder **Größen** einsetzen kann. Man nimmt dafür meist **Kleinbuchstaben**: x, y, a, b …" },
+    { "table": { "head": ["bisher", "jetzt", "x = 5 eingesetzt"], "rows": [
+      ["3 + ☐ − 1", "3 + x − 1", "3 + 5 − 1 = 7"]
+    ] } },
+    { "p": "**Größen** sind Zahlen mit einer **Einheit**: 5 ℓ, 17 €, 8 km." },
+    { "p": "Ein **Term** ist ein **sinnvoller mathematischer Ausdruck**. Er kann Zahlen, Variablen, Rechenzeichen und Klammern enthalten." },
+    { "table": { "head": ["Ausdruck", "Term?", "Warum?"], "rows": [
+      ["17", "✔ Term", "Auch eine einzelne Zahl ist ein Term."],
+      ["5 · x + 27", "✔ Term", ""],
+      ["(a + b)²", "✔ Term", ""],
+      ["21 + (· 5)", "✘ kein Term", "Vor dem · fehlt eine Zahl."],
+      ["((7a) + 3b", "✘ kein Term", "Eine Klammer wird nicht geschlossen."],
+      ["2 + 5 = x", "✘ kein Term", "Mit **=** ist es eine **Gleichung**."]
+    ] } },
+    { "tip": "Prüffrage: Kann man den Ausdruck ausrechnen, wenn man für jede Variable eine Zahl einsetzt? Und steht **kein =** darin? Dann ist es ein Term." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was ist eine **Variable**?", "options": ["ein Platzhalter für Zahlen oder Größen", "irgendein Buchstabe ohne Bedeutung", "ein Rechenzeichen", "das Ergebnis einer Aufgabe"], "answer": "ein Platzhalter für Zahlen oder Größen", "explain": "Fachsprache: Eine Variable ist ein **Platzhalter**, für den man Zahlen oder Größen einsetzen kann." },
+    { "type": "choice", "q": "Welche Zeichen nimmt man meistens für Variablen?", "options": ["Kleinbuchstaben wie x, y, a, b", "Großbuchstaben wie X, Y", "Ziffern wie 1, 2, 3", "Rechenzeichen wie +, −"], "answer": "Kleinbuchstaben wie x, y, a, b" },
+    { "type": "choice", "q": "Was ist eine **Größe**?", "options": ["eine Zahl mit Einheit, zum Beispiel 8 km", "eine sehr große Zahl", "ein Buchstabe", "eine Klammer"], "answer": "eine Zahl mit Einheit, zum Beispiel 8 km" },
+    { "type": "choice", "q": "Was ist ein **Term**?", "options": ["ein sinnvoller mathematischer Ausdruck", "eine Rechnung mit Gleichheitszeichen", "nur eine Variable", "eine Einheit wie km"], "answer": "ein sinnvoller mathematischer Ausdruck" },
+    { "type": "choice", "task": "Was ist das?", "q": "17", "options": ["ein Term", "kein Term, ergibt keinen Sinn", "eine Gleichung"], "answer": "ein Term", "explain": "Auch eine einzelne Zahl ist ein Term." },
+    { "type": "choice", "task": "Was ist das?", "q": "5 · x + 27", "options": ["ein Term", "kein Term, ergibt keinen Sinn", "eine Gleichung"], "answer": "ein Term" },
+    { "type": "choice", "task": "Was ist das?", "q": "21 + (· 5)", "options": ["kein Term, ergibt keinen Sinn", "ein Term", "eine Gleichung"], "answer": "kein Term, ergibt keinen Sinn", "explain": "In der Klammer fehlt vor dem · eine Zahl. Das kann man nicht ausrechnen." },
+    { "type": "choice", "task": "Was ist das?", "q": "((7a) + 3b", "options": ["kein Term, ergibt keinen Sinn", "ein Term", "eine Gleichung"], "answer": "kein Term, ergibt keinen Sinn", "explain": "Zwei Klammern gehen auf, aber nur eine zu." },
+    { "type": "choice", "task": "Was ist das?", "q": "a³ + 5", "options": ["ein Term", "kein Term, ergibt keinen Sinn", "eine Gleichung"], "answer": "ein Term" },
+    { "type": "choice", "task": "Was ist das?", "q": "2 + 5 = x", "options": ["eine Gleichung", "ein Term", "kein Term, ergibt keinen Sinn"], "answer": "eine Gleichung", "explain": "Mit Gleichheitszeichen ist es eine **Gleichung**, kein Term." },
+    { "type": "choice", "task": "Was ist das?", "q": "3 + · 7", "options": ["kein Term, ergibt keinen Sinn", "ein Term", "eine Gleichung"], "answer": "kein Term, ergibt keinen Sinn", "explain": "Zwei Rechenzeichen hintereinander: Das ergibt keinen Sinn." },
+    { "type": "choice", "task": "Was ist das?", "q": "(3 + 5) · 6", "options": ["ein Term", "kein Term, ergibt keinen Sinn", "eine Gleichung"], "answer": "ein Term" },
+    { "type": "choice", "q": "Welcher Ausdruck ist **kein** Term?", "options": ["9 + x = 12", "9 + x", "4 · a − 1", "(x − 4) · 5"], "answer": "9 + x = 12", "explain": "Mit **=** wird daraus eine Gleichung." },
+    { "type": "choice", "q": "Welcher Ausdruck ist ein Term?", "options": ["(a + b)²", "7 · − 2", "(4 + 3", "x + = 5"], "answer": "(a + b)²" },
+    { "type": "input", "task": "Was kommt heraus?", "q": "3 + x − 1 mit x = 5: ___", "answer": "7", "numeric": true, "placeholder": "Zahl", "explain": "3 + 5 − 1 = **7**" },
+    { "type": "input", "task": "Was kommt heraus?", "q": "4 · a mit a = 3: ___", "answer": "12", "numeric": true, "placeholder": "Zahl" }
+  ]
+}

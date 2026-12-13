@@ -1,0 +1,38 @@
+{
+  "id": "saeulen-balken",
+  "line": "diagramme",
+  "order": 2,
+  "title": "Säulen- und Balkendiagramm",
+  "subtitle": "Ablesen und richtig zeichnen",
+  "icon": "📊",
+  "card": "Merke: Beim **Säulendiagramm** liest man die Häufigkeit an der **Höhe** einer Säule ab, beim **Balkendiagramm** an der **Länge** eines Balkens. Die Achse mit den Zahlen beginnt bei **0**.",
+  "explain": [
+    { "p": "Beim **Säulendiagramm** stehen die Säulen **senkrecht**. Man liest die Häufigkeit an der **Höhe** ab." },
+    { "map": "saeulen-alter", "legend": [] },
+    { "p": "Beim **Balkendiagramm** liegen die Balken **waagerecht**. Man liest an der **Länge** ab. Das passt gut, wenn die Namen lang sind." },
+    { "map": "balken-fluesse", "legend": [] },
+    { "table": { "head": ["Beim Zeichnen", "Warum?"], "rows": [
+      ["Beide **Achsen beschriften**: was und welche Einheit", "Sonst weiß niemand, was gezählt wurde."],
+      ["Die Zahlenachse beginnt bei **0**", "Sonst wirken Unterschiede viel größer, als sie sind."],
+      ["Gleichmäßige Einteilung, gleich breite Säulen", "Nur dann kann man die Säulen vergleichen."]
+    ] } },
+    { "tip": "Liegt ein Säulenende zwischen zwei Linien, liest man **ungefähr** ab: genau in der Mitte zwischen 1000 und 1500 heißt etwa 1250." }
+  ],
+  "exercises": [
+    { "type": "input", "task": "Was zeigt das Diagramm?", "map": "saeulen-alter", "q": "Wie viele Kinder sind **10** Jahre alt? ___", "answer": "8", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Was zeigt das Diagramm?", "map": "saeulen-alter", "q": "Wie viele Kinder sind **11** Jahre alt? ___", "answer": "4", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Was zeigt das Diagramm?", "map": "saeulen-alter", "q": "Wie viele Kinder sind es **insgesamt**? ___", "answer": "16", "numeric": true, "placeholder": "Zahl", "explain": "2 + 8 + 4 + 2 = **16**" },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "saeulen-alter", "q": "Welche Aussage stimmt?", "options": ["Doppelt so viele Kinder sind 10 wie 11 Jahre alt.", "Die meisten Kinder sind 12.", "Gleich viele Kinder sind 10 und 11 Jahre alt.", "Kein Kind ist 9."], "answer": "Doppelt so viele Kinder sind 10 wie 11 Jahre alt.", "explain": "8 Kinder sind 10, 4 Kinder sind 11: doppelt so viele." },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "balken-fluesse", "q": "Wie lang ist die **Donau** ungefähr?", "options": ["2850 km", "3500 km", "2250 km", "1250 km"], "answer": "2850 km", "explain": "Der Balken endet kurz vor 3000." },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "balken-fluesse", "q": "Wie lang ist der **Rhein** ungefähr?", "options": ["1230 km", "1730 km", "830 km", "2230 km"], "answer": "1230 km", "explain": "Der Balken endet ein Stück vor der Mitte zwischen 1000 und 1500." },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "balken-fluesse", "q": "Welcher Fluss ist der **längste**?", "options": ["Wolga", "Donau", "Rhein", "Oder"], "answer": "Wolga" },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "balken-fluesse", "q": "Welcher Fluss ist **kürzer als 1000 km**?", "options": ["Oder", "Elbe", "Rhein", "Donau"], "answer": "Oder", "explain": "Nur der Balken der Oder endet vor der 1000." },
+    { "type": "choice", "task": "Was zeigt das Diagramm?", "map": "balken-fluesse", "q": "Wie viel länger als der Rhein ist die Donau ungefähr?", "options": ["etwa 1600 km", "etwa 600 km", "etwa 2850 km", "etwa 4000 km"], "answer": "etwa 1600 km", "explain": "2850 − 1230 = 1620, also etwa **1600 km**." },
+    { "type": "choice", "q": "Woran liest man beim **Säulendiagramm** die Häufigkeit ab?", "options": ["an der Höhe der Säule", "an der Breite der Säule", "an der Farbe der Säule", "am Abstand zwischen den Säulen"], "answer": "an der Höhe der Säule" },
+    { "type": "choice", "q": "Was ist der Unterschied zwischen Säulen- und Balkendiagramm?", "options": ["Säulen stehen senkrecht, Balken liegen waagerecht.", "Balken sind immer bunt.", "Säulendiagramme haben keine Achsen.", "Es gibt keinen Unterschied."], "answer": "Säulen stehen senkrecht, Balken liegen waagerecht." },
+    { "type": "choice", "task": "Was stimmt hier nicht?", "map": "saeulen-achse", "q": "Pizza hat 56 Stimmen, Nudeln 52. Warum sieht der Unterschied so riesig aus?", "options": ["Die Achse beginnt bei 50 statt bei 0.", "Die Säulen sind verschieden breit.", "Die Farben sind verschieden.", "Die Achse hat keinen Pfeil."], "answer": "Die Achse beginnt bei 50 statt bei 0.", "explain": "Die Pizza-Säule sieht dreimal so hoch aus, dabei sind es nur 4 Stimmen mehr." },
+    { "type": "input", "task": "Was zeigt das Diagramm?", "map": "saeulen-achse", "q": "Wie viele Stimmen hat Pizza **mehr** als Nudeln? ___", "answer": "4", "numeric": true, "placeholder": "Zahl" },
+    { "type": "choice", "q": "Was gehört an die Achsen eines Diagramms?", "options": ["eine Beschriftung: was gezählt wird und in welcher Einheit", "nichts, die Säulen reichen", "nur die Farbe", "das Datum"], "answer": "eine Beschriftung: was gezählt wird und in welcher Einheit" },
+    { "type": "choice", "q": "Bei welcher Zahl beginnt die Achse mit den Zahlen?", "options": ["bei 0", "bei der kleinsten Zahl aus der Tabelle", "bei 1", "egal"], "answer": "bei 0" }
+  ]
+}

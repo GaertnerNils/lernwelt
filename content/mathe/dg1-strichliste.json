@@ -1,0 +1,33 @@
+{
+  "id": "strichliste",
+  "line": "diagramme",
+  "order": 1,
+  "title": "Strichliste und Häufigkeit",
+  "subtitle": "Zählen in Fünferbündeln",
+  "icon": "📋",
+  "card": "Merke: In einer **Strichliste** macht man für jedes Mal einen Strich, der fünfte geht quer durch die ersten vier. Die **Häufigkeit** sagt, **wie oft** etwas vorkommt.",
+  "explain": [
+    { "p": "Wer Daten sammelt, zum Beispiel „Welches Haustier hast du?“, schreibt sie zuerst in eine **Strichliste**: Für jede Antwort ein Strich. Der **fünfte** Strich geht **quer** durch die ersten vier. So entstehen **Fünferbündel**, die man schnell zählen kann." },
+    { "map": "strichliste", "legend": [] },
+    { "table": { "head": ["Haustier", "Häufigkeit"], "rows": [["Hund", "9"], ["Katze", "7"], ["Hamster", "4"], ["Fische", "3"], ["Pferd", "2"]] } },
+    { "p": "Die **Häufigkeit** ist die Zahl, die man aus der Strichliste abliest: **wie oft** etwas vorkommt. Aus der Häufigkeitstabelle kann man dann ein **Diagramm** zeichnen." },
+    { "tip": "Bei langen Zahlenlisten hilft es, jede Zahl beim Zählen abzuhaken. Am Ende prüfen: Ergeben alle Häufigkeiten zusammen die Anzahl der Daten?" }
+  ],
+  "exercises": [
+    { "type": "input", "task": "Was zeigt die Strichliste?", "map": "strichliste", "q": "Wie viele Kinder haben einen **Hund**? ___", "answer": "9", "numeric": true, "placeholder": "Zahl", "explain": "Ein Fünferbündel und vier Striche: 5 + 4 = **9**." },
+    { "type": "input", "task": "Was zeigt die Strichliste?", "map": "strichliste", "q": "Wie viele Kinder haben eine **Katze**? ___", "answer": "7", "numeric": true, "placeholder": "Zahl", "explain": "Ein Fünferbündel und zwei Striche: 5 + 2 = **7**." },
+    { "type": "input", "task": "Was zeigt die Strichliste?", "map": "strichliste", "q": "Wie viele Antworten sind es **insgesamt**? ___", "answer": "25", "numeric": true, "placeholder": "Zahl", "explain": "9 + 7 + 4 + 3 + 2 = **25**" },
+    { "type": "input", "task": "Was zeigt die Strichliste?", "map": "strichliste", "q": "Wie viele Kinder mehr haben einen Hund als einen Hamster? ___", "answer": "5", "numeric": true, "placeholder": "Zahl", "explain": "9 − 4 = **5**" },
+    { "type": "choice", "task": "Was zeigt die Strichliste?", "map": "strichliste", "q": "Welches Haustier wurde am **seltensten** genannt?", "options": ["Pferd", "Fische", "Hamster", "Hund"], "answer": "Pferd" },
+    { "type": "choice", "q": "Was bedeutet ein **Fünferbündel** in der Strichliste?", "options": ["5", "4", "1", "10"], "answer": "5", "explain": "Vier Striche und einer quer: zusammen 5." },
+    { "type": "input", "task": "Wie viele sind es?", "q": "Zwei Fünferbündel und drei einzelne Striche: ___", "answer": "13", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele sind es?", "q": "Vier Fünferbündel und ein einzelner Strich: ___", "answer": "21", "numeric": true, "placeholder": "Zahl" },
+    { "type": "choice", "q": "Was ist die **Häufigkeit**?", "options": ["wie oft etwas vorkommt", "die größte Zahl in der Liste", "die Anzahl der Fünferbündel", "der Name einer Achse"], "answer": "wie oft etwas vorkommt", "recall": "Wie nennt man die Zahl, die sagt, wie oft etwas vorkommt?", "accept": ["Häufigkeit", "die Häufigkeit"] },
+    { "type": "input", "task": "Wie oft kommt die Zahl vor?", "q": "Alter der Kinder: 10, 11, 10, 9, 10, 12, 11, 10, 10, 11, 9, 10, 11, 10, 12, 10. Wie oft kommt **10** vor? ___", "answer": "8", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie oft kommt die Zahl vor?", "q": "Alter der Kinder: 10, 11, 10, 9, 10, 12, 11, 10, 10, 11, 9, 10, 11, 10, 12, 10. Wie oft kommt **11** vor? ___", "answer": "4", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele sind es?", "q": "Alter der Kinder: 10, 11, 10, 9, 10, 12, 11, 10, 10, 11, 9, 10, 11, 10, 12, 10. Wie viele Kinder sind es **insgesamt**? ___", "answer": "16", "numeric": true, "placeholder": "Zahl" },
+    { "type": "choice", "q": "Man würfelt mit **zwei** Würfeln und zählt die Augen zusammen. Welche Augensummen sind möglich?", "options": ["2 bis 12", "1 bis 12", "1 bis 6", "0 bis 12"], "answer": "2 bis 12", "explain": "Die kleinste Summe ist 1 + 1 = 2, die größte 6 + 6 = 12." },
+    { "type": "choice", "q": "Mit zwei Würfeln: Welche Augensumme kann man auf die **meisten** Arten würfeln?", "options": ["7", "12", "2", "10"], "answer": "7", "explain": "1+6, 2+5, 3+4, 4+3, 5+2, 6+1: sechs Möglichkeiten. Die 2 und die 12 gibt es nur auf eine Art." },
+    { "type": "input", "task": "Wie viele sind es?", "q": "Wie viele **verschiedene** Augensummen gibt es mit zwei Würfeln? ___", "answer": "11", "numeric": true, "placeholder": "Zahl", "explain": "2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12: das sind **11**." }
+  ]
+}
