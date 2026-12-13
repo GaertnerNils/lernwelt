@@ -1,0 +1,41 @@
+{
+  "id": "ernaehrung-flaeche",
+  "line": "bronze",
+  "order": 1,
+  "title": "Wie viele Menschen werden satt?",
+  "subtitle": "Jagd, Viehzucht und Ackerbau im Vergleich",
+  "icon": "🌾",
+  "card": "Merke: Ein Quadratkilometer ernährt durch **Jagd** etwa 1 Menschen, durch **Viehzucht** etwa 6, durch **Ackerbau** etwa 27. Darum konnten nach der Sesshaftwerdung viel mehr Menschen leben.",
+  "explain": [
+    { "p": "Wie viele Menschen kann ein Stück Land ernähren? Das hängt davon ab, **wie** man sich ernährt. Gemessen wird pro **Quadratkilometer** (km²), das ist ein Quadrat mit 1 km Seitenlänge." },
+    { "table": { "head": ["So ernährt man sich", "Menschen pro km²"], "rows": [
+      ["**Jagd**", "etwa **1**"],
+      ["**Viehzucht**", "etwa **6**"],
+      ["**Ackerbau**", "etwa **27**"]
+    ] } },
+    { "p": "Durch die **Sesshaftwerdung** konnten also viel mehr Menschen auf derselben Fläche satt werden. Die meisten Menschen wurden vom **Ackerbau** ernährt." },
+    { "table": { "head": ["Vorteile", "Nachteile"], "rows": [
+      ["**Ackerbau** und **Viehzucht**", "Dörfer waren **angreifbar**: Es gab **Konflikte**."],
+      ["**Vorratshaltung**", "**Krankheiten** verbreiteten sich schneller."],
+      ["**Hausbau**", "Bei einer **Missernte** fehlte Essen."],
+      ["**Arbeitsteilung**", "**Schädlinge** konnten die Ernte verderben."]
+    ] } },
+    { "tip": "Rechnen hilft: Ackerbau ernährt 27-mal so viele Menschen wie die Jagd. Auf 10 km² Acker werden etwa 270 Menschen satt, durch Jagd nur etwa 10." }
+  ],
+  "exercises": [
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Durch **Jagd** ernährt ein Quadratkilometer etwa ___ Menschen.", "answer": "1", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Durch **Viehzucht** ernährt ein Quadratkilometer etwa ___ Menschen.", "answer": "6", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Durch **Ackerbau** ernährt ein Quadratkilometer etwa ___ Menschen.", "answer": "27", "numeric": true, "placeholder": "Zahl" },
+    { "type": "choice", "q": "Welche Lebensweise ernährt auf einem Quadratkilometer die **meisten** Menschen?", "options": ["Ackerbau", "Viehzucht", "Jagd", "Sammeln von Beeren"], "answer": "Ackerbau" },
+    { "type": "choice", "q": "Welche Reihe ist richtig, von **wenig** nach **viel**?", "options": ["Jagd – Viehzucht – Ackerbau", "Ackerbau – Viehzucht – Jagd", "Viehzucht – Jagd – Ackerbau", "Jagd – Ackerbau – Viehzucht"], "answer": "Jagd – Viehzucht – Ackerbau" },
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Ein Dorf hat **10 km²** Ackerland. Wie viele Menschen können davon etwa leben?", "answer": "270", "numeric": true, "placeholder": "Zahl", "explain": "10 · 27 = **270**" },
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Eine Gruppe von Jägern hat **10 km²** Land. Wie viele Menschen werden etwa satt?", "answer": "10", "numeric": true, "placeholder": "Zahl", "explain": "10 · 1 = **10**" },
+    { "type": "input", "task": "Wie viele Menschen sind es?", "q": "Auf **5 km²** wird Viehzucht betrieben. Wie viele Menschen werden etwa satt?", "answer": "30", "numeric": true, "placeholder": "Zahl", "explain": "5 · 6 = **30**" },
+    { "type": "choice", "q": "Was ist ein **Vorteil** der Sesshaftwerdung?", "options": ["Vorräte für schlechte Zeiten", "Krankheiten verbreiteten sich schneller.", "Schädlinge fraßen die Ernte.", "Dörfer wurden angegriffen."], "answer": "Vorräte für schlechte Zeiten" },
+    { "type": "choice", "q": "Was ist ein **Nachteil** der Sesshaftwerdung?", "options": ["Krankheiten verbreiteten sich schneller.", "Ackerbau und Viehzucht", "Arbeitsteilung", "feste Häuser"], "answer": "Krankheiten verbreiteten sich schneller." },
+    { "type": "choice", "q": "Warum gab es in sesshaften Dörfern mehr **Konflikte**?", "options": ["Dörfer mit Vorräten waren angreifbar.", "Es gab keine Tiere mehr.", "Die Menschen konnten nicht sprechen.", "Es war zu kalt."], "answer": "Dörfer mit Vorräten waren angreifbar." },
+    { "type": "choice", "q": "Was bedeutet **Arbeitsteilung**?", "options": ["Jeder macht eine bestimmte Arbeit, zum Beispiel Töpfern oder Weben.", "Alle machen immer dasselbe.", "Niemand muss arbeiten.", "Die Arbeit wird jeden Tag ausgelost."], "answer": "Jeder macht eine bestimmte Arbeit, zum Beispiel Töpfern oder Weben." },
+    { "type": "choice", "q": "Was ist eine **Missernte**?", "options": ["Die Ernte fällt schlecht aus, es gibt zu wenig.", "Eine besonders große Ernte", "Ein Fest nach der Ernte", "Ein Werkzeug für die Ernte"], "answer": "Die Ernte fällt schlecht aus, es gibt zu wenig." },
+    { "type": "choice", "q": "Wovon wurden nach der Sesshaftwerdung die **meisten** Menschen ernährt?", "options": ["vom Ackerbau", "von der Jagd", "vom Fischfang", "vom Sammeln"], "answer": "vom Ackerbau", "recall": "Wovon wurden nach der Sesshaftwerdung die meisten Menschen ernährt? Vom ___.", "accept": ["Ackerbau", "dem Ackerbau"] }
+  ]
+}

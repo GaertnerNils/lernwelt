@@ -1,0 +1,44 @@
+{
+  "id": "himmelsscheibe",
+  "line": "bronze",
+  "order": 2,
+  "title": "Die Himmelsscheibe von Nebra",
+  "subtitle": "Ein Fund aus der Bronzezeit",
+  "icon": "🌙",
+  "card": "Merke: Die Himmelsscheibe von Nebra entstand in der **Bronzezeit** und wurde um **1600 v. Chr.** vergraben. Sie ist die älteste bekannte Darstellung des Sternenhimmels.",
+  "explain": [
+    { "p": "Die **Himmelsscheibe von Nebra** ist eine runde Scheibe aus **Bronze** mit Bildern aus **Gold**. Sie ist etwa 32 cm groß. Sie gilt als die **älteste bekannte Darstellung des Sternenhimmels**." },
+    { "table": { "head": ["Auf der Scheibe", "Was ist das vermutlich?"], "rows": [
+      ["große runde Goldscheibe", "**Sonne** oder **Vollmond**"],
+      ["gebogene Goldform", "**Mondsichel**"],
+      ["viele kleine Goldpunkte", "**Sterne**, darunter eine Gruppe von sieben: das **Siebengestirn** (Plejaden)"],
+      ["zwei Bögen am Rand (später ergänzt)", "**Horizontbögen**: wo die Sonne im Jahr auf- und untergeht"],
+      ["gebogenes Band unten (später ergänzt)", "**Sonnenbarke**: ein Schiff, das die Sonne über den Himmel fährt"]
+    ] } },
+    { "table": { "head": ["Wann?", "Was geschah?"], "rows": [
+      ["**Bronzezeit**", "Die Scheibe entsteht. Später werden die Horizontbögen und die Sonnenbarke hinzugefügt."],
+      ["um **1600 v. Chr.**", "Die Scheibe wird auf dem Mittelberg bei Nebra **vergraben**."],
+      ["**1999**", "**Raubgräber** (illegale Schatzsucher) graben sie aus und **beschädigen** sie dabei."],
+      ["**2002**", "Die **Schweizer Polizei** stellt die Scheibe in Basel sicher."],
+      ["seit **2008**", "Die Scheibe ist im Landesmuseum in **Halle** ausgestellt."]
+    ] } },
+    { "tip": "Vermutlich half die Scheibe, den richtigen Zeitpunkt für **Aussaat** und **Ernte** zu bestimmen: eine Art Kalender. Ganz sicher weiß man das nicht." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Woraus besteht die Himmelsscheibe von Nebra?", "options": ["aus Bronze mit Gold", "aus Stein mit Farbe", "aus Holz", "aus Eisen mit Silber"], "answer": "aus Bronze mit Gold" },
+    { "type": "choice", "q": "Aus welcher Zeit stammt die Himmelsscheibe?", "options": ["aus der Bronzezeit", "aus der Altsteinzeit", "aus dem Mittelalter", "aus der Eiszeit"], "answer": "aus der Bronzezeit", "recall": "Aus welcher Zeit stammt die Himmelsscheibe von Nebra? Aus der ___.", "accept": ["Bronzezeit", "der Bronzezeit"] },
+    { "type": "choice", "q": "Wann wurde die Scheibe vergraben?", "options": ["um 1600 v. Chr.", "um 10.000 v. Chr.", "um 1600 n. Chr.", "1999"], "answer": "um 1600 v. Chr." },
+    { "type": "choice", "q": "Was ist das Besondere an der Himmelsscheibe?", "options": ["Sie ist die älteste bekannte Darstellung des Sternenhimmels.", "Sie ist das größte Schmuckstück der Welt.", "Sie ist aus der Eiszeit.", "Sie zeigt eine Landkarte von Europa."], "answer": "Sie ist die älteste bekannte Darstellung des Sternenhimmels." },
+    { "type": "choice", "q": "Was zeigt die große runde Goldscheibe vermutlich?", "options": ["die Sonne oder den Vollmond", "einen Teller", "die Erde", "einen Schild"], "answer": "die Sonne oder den Vollmond" },
+    { "type": "choice", "q": "Wie heißt die Gruppe von sieben Sternen auf der Scheibe?", "options": ["Siebengestirn (Plejaden)", "Großer Wagen", "Milchstraße", "Polarstern"], "answer": "Siebengestirn (Plejaden)" },
+    { "type": "choice", "q": "Was wurde **später** auf die Scheibe gesetzt?", "options": ["die Horizontbögen und die Sonnenbarke", "die Sonne und der Mond", "die Sterne", "der Name des Besitzers"], "answer": "die Horizontbögen und die Sonnenbarke" },
+    { "type": "choice", "q": "Was zeigen die **Horizontbögen**?", "options": ["wo die Sonne im Jahr auf- und untergeht", "wo das Meer ist", "wie hoch die Berge sind", "wo der Mond wohnt"], "answer": "wo die Sonne im Jahr auf- und untergeht" },
+    { "type": "choice", "q": "Was ist die **Sonnenbarke**?", "options": ["ein Schiff, das die Sonne über den Himmel fährt", "ein Kalender aus Holz", "ein Sternbild", "ein Werkzeug zum Graben"], "answer": "ein Schiff, das die Sonne über den Himmel fährt" },
+    { "type": "choice", "q": "Was geschah **1999**?", "options": ["Raubgräber gruben die Scheibe aus und beschädigten sie.", "Die Scheibe wurde gebaut.", "Die Scheibe kam ins Museum.", "Die Polizei fand die Scheibe in Basel."], "answer": "Raubgräber gruben die Scheibe aus und beschädigten sie." },
+    { "type": "choice", "q": "Was sind **Raubgräber**?", "options": ["Menschen, die verbotenerweise nach Schätzen graben", "Archäologen im Museum", "Bauern bei der Ernte", "Polizisten"], "answer": "Menschen, die verbotenerweise nach Schätzen graben" },
+    { "type": "choice", "q": "Was geschah **2002**?", "options": ["Die Schweizer Polizei stellte die Scheibe sicher.", "Raubgräber fanden die Scheibe.", "Die Scheibe wurde vergraben.", "Die Sonnenbarke wurde ergänzt."], "answer": "Die Schweizer Polizei stellte die Scheibe sicher." },
+    { "type": "choice", "q": "Wo kann man die Scheibe seit 2008 sehen?", "options": ["im Landesmuseum in Halle", "im Louvre in Paris", "in einer Höhle bei Nebra", "gar nicht, sie ist verschwunden"], "answer": "im Landesmuseum in Halle" },
+    { "type": "choice", "q": "Wozu diente die Scheibe **vermutlich**?", "options": ["als eine Art Kalender für Aussaat und Ernte", "als Teller beim Fest", "als Spielzeug", "als Waffe"], "answer": "als eine Art Kalender für Aussaat und Ernte", "explain": "Ganz sicher weiß man das nicht. Darum heißt es: **vermutlich**." },
+    { "type": "choice", "q": "Welche Reihenfolge stimmt?", "options": ["Bronzezeit: Scheibe entsteht – vergraben – 1999 ausgegraben – 2002 sichergestellt – seit 2008 im Museum", "1999 entsteht – 2002 vergraben – 2008 ausgegraben", "Scheibe im Museum – vergraben – entsteht", "2002 ausgegraben – 1999 sichergestellt – 2008 vergraben"], "answer": "Bronzezeit: Scheibe entsteht – vergraben – 1999 ausgegraben – 2002 sichergestellt – seit 2008 im Museum" }
+  ]
+}

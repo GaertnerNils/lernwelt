@@ -4,6 +4,7 @@
   "icon": "🏺",
   "order": 5,
   "lines": [
+    { "id": "bronze", "name": "Himmelsscheiben-Linie", "short": "Bronzezeit", "color": "#B8860B" },
     { "id": "lager", "name": "Lagerplatz-Linie", "short": "Lagerplatz", "color": "#8D6E3F" },
     { "id": "dorf", "name": "Dorf-Linie", "short": "Dorf", "color": "#5B8C3A" },
     { "id": "spuren", "name": "Spurensucher-Linie", "short": "Spurensucher", "color": "#1F6F8B" },
@@ -16,7 +17,7 @@
   "blitz": [
     {
       "id": "geschichte", "title": "Geschichts-Blitz", "icon": "⚡", "subtitle": "Zeitstrahl, Quellen, Eiszeit, Steinzeit und frühe Menschen", "types": ["choice"],
-      "units": ["altsteinzeit-leben", "werkzeug-nahrung", "sachtext-erschliessen", "sesshaft", "neue-geraete", "hausbau-umwelt", "quelle-oder-darstellung", "quellenarten", "epochen-eintragen", "eiszeit-klima", "nach-norden", "evolution", "hoehlenmalerei", "sicher-oder-vermutet", "blick-zurueck", "zeitstrahl", "epochen", "quellen", "menschenarten", "faehigkeiten", "ueberleben"]
+      "units": ["ernaehrung-flaeche", "himmelsscheibe", "bronzezeit", "altsteinzeit-leben", "werkzeug-nahrung", "sachtext-erschliessen", "sesshaft", "neue-geraete", "hausbau-umwelt", "quelle-oder-darstellung", "quellenarten", "epochen-eintragen", "eiszeit-klima", "nach-norden", "evolution", "hoehlenmalerei", "sicher-oder-vermutet", "blick-zurueck", "zeitstrahl", "epochen", "quellen", "menschenarten", "faehigkeiten", "ueberleben"]
     }
   ]
 }
