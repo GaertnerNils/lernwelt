@@ -5,6 +5,8 @@
   "order": 2,
   "enabled": true,
   "lines": [
+    { "id": "terme", "name": "Term-Linie", "short": "Terme", "color": "#5E35B1" },
+    { "id": "diagramme", "name": "Diagramm-Linie", "short": "Diagramme", "color": "#00897B" },
     { "id": "erster-schritt", "name": "Erster-Schritt-Linie", "short": "Erster Schritt", "color": "#0277BD" },
     { "id": "roemisch", "name": "Römer-Linie", "short": "Römische Zahlen", "color": "#00695C" },
     { "id": "minecraft", "name": "Minecraft-Linie", "short": "Minecraft", "color": "#6AAA3A" },

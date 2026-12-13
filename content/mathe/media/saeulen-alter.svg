@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" role="img" aria-label="Säulendiagramm: Alter der Kinder einer Klasse">
+<!-- saeulen-alter: 9 Jahre 2, 10 Jahre 8, 11 Jahre 4, 12 Jahre 2 Kinder -->
+<rect x="0" y="0" width="700" height="380" rx="14" fill="#faf6ee"/>
+<path d="M90 330H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="338" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">0</text>
+<path d="M90 300H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="308" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">1</text>
+<path d="M90 270H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="278" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">2</text>
+<path d="M90 240H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="248" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">3</text>
+<path d="M90 210H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="218" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">4</text>
+<path d="M90 180H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="188" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">5</text>
+<path d="M90 150H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="158" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">6</text>
+<path d="M90 120H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="128" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">7</text>
+<path d="M90 90H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="98" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">8</text>
+<path d="M90 60H660" stroke="#d9cfbf" stroke-width="1.5"/>
+<text x="76" y="68" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#3a2e25">9</text>
+<rect x="140" y="270" width="70" height="60" fill="#5DADE2" stroke="#3a2e25" stroke-width="2"/>
+<text x="175" y="360" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">9</text>
+<rect x="270" y="90" width="70" height="240" fill="#5DADE2" stroke="#3a2e25" stroke-width="2"/>
+<text x="305" y="360" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">10</text>
+<rect x="400" y="210" width="70" height="120" fill="#5DADE2" stroke="#3a2e25" stroke-width="2"/>
+<text x="435" y="360" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">11</text>
+<rect x="530" y="270" width="70" height="60" fill="#5DADE2" stroke="#3a2e25" stroke-width="2"/>
+<text x="565" y="360" font-family="sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#3a2e25">12</text>
+<path d="M90 330H670M90 330V42.0" stroke="#3a2e25" stroke-width="3"/>
+<path d="M82 54.0L90 40.0L98 54.0M658 322L672 330L658 338" stroke="#3a2e25" stroke-width="3" fill="none"/>
+<text x="90" y="24" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#3a2e25">Anzahl</text>
+<text x="640" y="360" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#3a2e25">Alter</text>
+</svg>

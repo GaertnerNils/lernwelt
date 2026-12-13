@@ -1,0 +1,40 @@
+{
+  "id": "zoo-prognose",
+  "line": "diagramme",
+  "order": 3,
+  "title": "Auswerten und vorhersagen",
+  "subtitle": "Wie viele Tiere leben bald im Zoo?",
+  "icon": "🦒",
+  "card": "Merke: Eine **Prognose** ist eine Vorhersage. Kommen jedes Jahr gleich viele dazu, wächst jede Säule um denselben Betrag. Was nicht in den Daten steht, **kann man nicht wissen**.",
+  "explain": [
+    { "p": "Am Jahresende 2024 werden in einem Zoo alle Tiere gezählt:" },
+    { "table": { "head": ["Tiergruppe", "Tiere", "Arten"], "rows": [
+      ["Säugetiere", "420", "60"],
+      ["Reptilien", "95", "24"],
+      ["Fische", "630", "41"],
+      ["Vögel", "512", "70"],
+      ["Amphibien", "23", "5"],
+      ["wirbellose Tiere", "120", "14"]
+    ] } },
+    { "p": "Man geht davon aus, dass jedes Jahr etwa **160 Tiere geboren** werden und **40 sterben**. Dann kommen jedes Jahr **160 − 40 = 120** Tiere dazu." },
+    { "tip": "Zuerst **überschlagen**, dann genau rechnen: 400 + 100 + 600 + 500 + 0 + 100 = 1700. Das genaue Ergebnis muss in der Nähe liegen." },
+    { "p": "Eine **Prognose** (Vorhersage) rechnet so weiter: Ende 2025 etwa 1800 + 120, Ende 2026 noch einmal 120 mehr, und so weiter. Im Säulendiagramm wird jede Säule um gleich viel höher." },
+    { "p": "Manche Fragen kann man mit den Daten **nicht** beantworten: Wie viele **Säugetiere** es 2025 gibt, steht nirgends. Man kennt nur die Gesamtzahl." }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Überschlag", "q": "Wie viele Tiere leben ungefähr im Zoo? (420 + 95 + 630 + 512 + 23 + 120)", "options": ["etwa 1700", "etwa 700", "etwa 3000", "etwa 17 000"], "answer": "etwa 1700" },
+    { "type": "input", "task": "Wie viele sind es genau?", "q": "420 + 95 + 630 + 512 + 23 + 120 = ___ Tiere", "answer": "1800", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele sind es genau?", "q": "60 + 24 + 41 + 70 + 5 + 14 = ___ Arten", "answer": "214", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele kommen dazu?", "q": "Jedes Jahr werden 160 Tiere geboren und 40 sterben. Wie viele Tiere kommen pro Jahr dazu? ___", "answer": "120", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Prognose", "q": "Ende 2024: 1800 Tiere, jedes Jahr 120 mehr. Wie viele Tiere sind es Ende **2025**? ___", "answer": "1920", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Prognose", "q": "Ende 2024: 1800 Tiere, jedes Jahr 120 mehr. Wie viele Tiere sind es Ende **2027**? ___", "answer": "2160", "numeric": true, "placeholder": "Zahl", "explain": "Drei Jahre: 1800 + 3 · 120 = 1800 + 360 = **2160**." },
+    { "type": "input", "task": "Rückwärts gerechnet", "q": "Ende 2024: 1800 Tiere, jedes Jahr 120 mehr. Wie viele Tiere waren es Ende **2023**? ___", "answer": "1680", "numeric": true, "placeholder": "Zahl", "explain": "Ein Jahr vorher waren es 120 weniger: 1800 − 120 = **1680**." },
+    { "type": "choice", "task": "Wahr, falsch oder nicht bekannt?", "q": "„In unserem Zoo gibt es über 250 Tierarten.“", "options": ["falsch", "wahr", "kann man nicht wissen"], "answer": "falsch", "explain": "Es sind 214 Arten." },
+    { "type": "choice", "task": "Wahr, falsch oder nicht bekannt?", "q": "„Ende 2023 hatte der Zoo 120 Tiere weniger als Ende 2024.“", "options": ["wahr", "falsch", "kann man nicht wissen"], "answer": "wahr" },
+    { "type": "choice", "task": "Wahr, falsch oder nicht bekannt?", "q": "„Ende 2025 leben genau 450 Säugetiere im Zoo.“", "options": ["kann man nicht wissen", "wahr", "falsch"], "answer": "kann man nicht wissen", "explain": "Die Prognose sagt nur etwas über **alle** Tiere zusammen, nicht über die Säugetiere." },
+    { "type": "choice", "task": "Wahr, falsch oder nicht bekannt?", "q": "„Ende 2026 leben etwa 2040 Tiere im Zoo.“", "options": ["wahr", "falsch", "kann man nicht wissen"], "answer": "wahr", "explain": "1800 + 2 · 120 = **2040**." },
+    { "type": "choice", "task": "Wahr, falsch oder nicht bekannt?", "q": "„Die Fische sind die größte Tiergruppe im Zoo.“", "options": ["wahr", "falsch", "kann man nicht wissen"], "answer": "wahr", "explain": "630 Fische, mehr als jede andere Gruppe." },
+    { "type": "choice", "q": "Wie sehen die Säulen einer Prognose aus, wenn jedes Jahr gleich viele Tiere dazukommen?", "options": ["Jede Säule ist um gleich viel höher als die davor.", "Alle Säulen sind gleich hoch.", "Jede Säule ist doppelt so hoch wie die davor.", "Die Säulen werden kleiner."], "answer": "Jede Säule ist um gleich viel höher als die davor." },
+    { "type": "choice", "q": "Was ist eine **Prognose**?", "options": ["eine Vorhersage", "eine Strichliste", "ein Rechenfehler", "eine Tierart"], "answer": "eine Vorhersage" }
+  ]
+}
