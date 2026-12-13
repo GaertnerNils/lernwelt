@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Vier Noten: Viertel, Ganze, Achtel, Halbe">
+<!-- noten-einzeln: vier einzelne Notenwerte mit Feld (slot) zum Markieren; Namen nur im Merke -->
+<rect x="0" y="0" width="720" height="260" rx="14" fill="#faf6ee"/>
+<g id="n-viertel" class="area"><rect class="slot" x="50" y="20" width="140" height="180" rx="16"/><ellipse cx="120" cy="140" rx="16" ry="11" transform="rotate(-22 120 140)" fill="#3a2e25" stroke="#3a2e25" stroke-width="3"/><path d="M135 137V70" stroke="#3a2e25" stroke-width="3"/></g>
+<g id="n-ganze" class="area"><rect class="slot" x="210" y="20" width="140" height="180" rx="16"/><ellipse cx="280" cy="140" rx="16" ry="11" transform="rotate(-22 280 140)" fill="#faf6ee" stroke="#3a2e25" stroke-width="3"/></g>
+<g id="n-achtel" class="area"><rect class="slot" x="370" y="20" width="140" height="180" rx="16"/><ellipse cx="440" cy="140" rx="16" ry="11" transform="rotate(-22 440 140)" fill="#3a2e25" stroke="#3a2e25" stroke-width="3"/><path d="M455 137V70" stroke="#3a2e25" stroke-width="3"/><path d="M455 70c4 18 26 24 22 48c-2-14-10-20-22-24" fill="#3a2e25" stroke="#3a2e25" stroke-width="2"/></g>
+<g id="n-halbe" class="area"><rect class="slot" x="530" y="20" width="140" height="180" rx="16"/><ellipse cx="600" cy="140" rx="16" ry="11" transform="rotate(-22 600 140)" fill="#faf6ee" stroke="#3a2e25" stroke-width="3"/><path d="M615 137V70" stroke="#3a2e25" stroke-width="3"/></g>
+<g class="labels"><text x="120" y="240">Viertel</text><text x="280" y="240">Ganze</text><text x="440" y="240">Achtel</text><text x="600" y="240">Halbe</text></g>
+</svg>

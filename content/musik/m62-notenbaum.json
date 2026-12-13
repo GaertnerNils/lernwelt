@@ -1,0 +1,35 @@
+{
+  "id": "notenbaum",
+  "line": "noten",
+  "order": 62,
+  "title": "Der Notenbaum",
+  "subtitle": "Wie viele passen in eine Ganze?",
+  "icon": "🌳",
+  "card": "Merke: 1 Ganze = 2 Halbe = 4 Viertel = 8 Achtel. Jede Stufe im Notenbaum teilt die Note in **zwei** gleich lange Hälften.",
+  "explain": [
+    { "p": "Im **Notenbaum** teilt sich jede Note in **zwei** Noten, die halb so lang sind." },
+    { "map": "notenwerte", "legend": [["ganze", "1 Ganze"], ["halbe", "2 Halbe"], ["viertel", "4 Viertel"], ["achtel", "8 Achtel"]] },
+    { "table": { "head": ["Eine …", "dauert so lang wie …"], "rows": [
+      ["**Ganze**", "2 Halbe, 4 Viertel oder 8 Achtel"],
+      ["**Halbe**", "2 Viertel oder 4 Achtel"],
+      ["**Viertel**", "2 Achtel"]
+    ] } },
+    { "tip": "Der Name verrät es: Eine **Viertel** ist ein Viertel von einer Ganzen, also passen **4** hinein. Eine **Achtel** ist ein Achtel, also passen **8** hinein." }
+  ],
+  "exercises": [
+    { "id": "baum-halbe", "type": "choice", "task": "Welche Notenwerte sind markiert?", "map": "notenwerte", "mark": "halbe", "options": ["Halbe", "Ganze", "Viertel", "Achtel"], "answer": "Halbe" },
+    { "id": "baum-achtel", "type": "choice", "task": "Welche Notenwerte sind markiert?", "map": "notenwerte", "mark": "achtel", "options": ["Achtel", "Viertel", "Halbe", "Ganze"], "answer": "Achtel" },
+    { "id": "baum-viertel", "type": "choice", "task": "Welche Notenwerte sind markiert?", "map": "notenwerte", "mark": "viertel", "options": ["Viertel", "Achtel", "Halbe", "Ganze"], "answer": "Viertel" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Halbe** dauern so lang wie eine **Ganze**?", "answer": "2", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Viertel** dauern so lang wie eine **Ganze**?", "answer": "4", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Achtel** dauern so lang wie eine **Ganze**?", "answer": "8", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Viertel** dauern so lang wie eine **Halbe**?", "answer": "2", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Achtel** dauern so lang wie eine **Halbe**?", "answer": "4", "numeric": true, "placeholder": "Zahl" },
+    { "type": "input", "task": "Wie viele passen hinein?", "q": "Wie viele **Achtel** dauern so lang wie eine **Viertel**?", "answer": "2", "numeric": true, "placeholder": "Zahl" },
+    { "type": "choice", "q": "Zwei Viertel dauern so lang wie …", "options": ["eine Halbe", "eine Ganze", "eine Achtel", "vier Halbe"], "answer": "eine Halbe" },
+    { "type": "choice", "q": "Vier Achtel dauern so lang wie …", "options": ["eine Halbe", "eine Viertel", "eine Ganze", "zwei Ganze"], "answer": "eine Halbe" },
+    { "type": "choice", "q": "Eine Halbe und zwei Viertel dauern zusammen so lang wie …", "options": ["eine Ganze", "eine Halbe", "drei Viertel", "zwei Achtel"], "answer": "eine Ganze", "explain": "Zwei Viertel sind eine Halbe. Zwei Halbe sind eine Ganze." },
+    { "type": "choice", "q": "Was passiert im Notenbaum von einer Stufe zur nächsten?", "options": ["Jede Note teilt sich in zwei halb so lange Noten.", "Jede Note wird doppelt so lang.", "Die Noten werden lauter.", "Die Noten werden höher."], "answer": "Jede Note teilt sich in zwei halb so lange Noten." },
+    { "type": "choice", "q": "Welche Rechnung stimmt?", "options": ["1 Ganze = 8 Achtel", "1 Ganze = 4 Achtel", "1 Halbe = 4 Viertel", "1 Viertel = 4 Achtel"], "answer": "1 Ganze = 8 Achtel" }
+  ]
+}
