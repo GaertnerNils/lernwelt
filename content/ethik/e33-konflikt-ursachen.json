@@ -1,0 +1,42 @@
+{
+  "id": "konflikt-ursachen",
+  "line": "konflikt",
+  "order": 33,
+  "title": "Warum streiten Menschen?",
+  "subtitle": "Ursachen von Konflikten",
+  "icon": "⚡",
+  "card": "Merke: Oft streiten wir nicht wegen verschiedener Meinungen, sondern wegen Launen und Gefühlen. Dann hilft die Frage: Warum bin ich so ärgerlich? Was geht in mir vor?",
+  "explain": [
+    { "p": "Ein **Konflikt** ist ein Streit oder eine Auseinandersetzung. Herauszufinden, **warum** Menschen streiten, ist oft schwierig. Manchmal wissen es die Streitenden selbst nicht." },
+    { "table": { "head": ["Ursache", "Was heißt das?"], "rows": [
+      ["**schlechte Laune**", "Man ist genervt und lässt es an anderen aus."],
+      ["**Angeberei**", "Jemand gibt mit etwas an, zum Beispiel einem teuren Handy."],
+      ["**Neid und Missgunst**", "Man gönnt dem anderen etwas nicht."],
+      ["**Eifersucht**", "Man hat Angst, einen Freund an jemand anderen zu verlieren."],
+      ["**Missverständnis**", "Man versteht etwas falsch."],
+      ["**Unehrlichkeit**", "Jemand lügt oder schiebt die Schuld auf andere."],
+      ["**Ungerechtigkeit**", "Jemand wird ohne guten Grund schlechter behandelt."],
+      ["**Beleidigung**, **Respektlosigkeit**", "Jemand wird beschimpft oder herabgesetzt."],
+      ["**Misserfolg**", "Etwas klappt nicht, und man ist frustriert."],
+      ["**Unzuverlässigkeit**", "Jemand hält sich nicht an Absprachen."]
+    ] } },
+    { "p": "Auffällig ist: Oft geht es **nicht um verschiedene Meinungen**, sondern um **Launen und Gefühle**. Für die eigene Laune ist man selbst verantwortlich." },
+    { "tip": "Frag dich: **Warum bin ich so ärgerlich? Was geht in mir vor? Was fühle ich?** Dann lässt sich ein Streit oft vermeiden." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was ist ein **Konflikt**?", "options": ["ein Streit oder eine Auseinandersetzung", "ein Fest", "ein Gefühl der Freude", "eine Hausaufgabe"], "answer": "ein Streit oder eine Auseinandersetzung" },
+    { "type": "choice", "q": "Marius hat aus Versehen den Mülleimer umgestoßen. Er sagt, Tine war es. Welche Ursache steckt hinter dem Streit?", "options": ["Unehrlichkeit", "Angeberei", "Eifersucht", "schlechte Laune"], "answer": "Unehrlichkeit", "explain": "Marius schiebt die Schuld auf Tine. Das ist unehrlich." },
+    { "type": "choice", "q": "Nisa übt jetzt immer mit Alina Mathe und hat kaum noch Zeit für Zeynep. Zeynep ist sauer. Welche Ursache passt?", "options": ["Eifersucht", "Angeberei", "Unehrlichkeit", "Misserfolg"], "answer": "Eifersucht", "explain": "Zeynep hat Angst, ihre Freundin zu verlieren." },
+    { "type": "choice", "q": "Wenn Jonas mit Beret spricht, redet er nur von seinem teuren Smartphone. Welche Ursache passt?", "options": ["Angeberei", "Eifersucht", "Missverständnis", "Ungerechtigkeit"], "answer": "Angeberei" },
+    { "type": "choice", "q": "Schon zum dritten Mal darf Andrej den Elfmeter schießen, obwohl Anton im Training der Beste war. Welche Ursache passt?", "options": ["Ungerechtigkeit", "Angeberei", "schlechte Laune", "Unehrlichkeit"], "answer": "Ungerechtigkeit", "explain": "Anton fühlt sich ohne guten Grund übergangen." },
+    { "type": "choice", "q": "Ein Spieler wird von einem Gegenspieler wegen seiner Hautfarbe beschimpft. Welche Ursache passt?", "options": ["Beleidigung und Respektlosigkeit", "Missverständnis", "Eifersucht", "Misserfolg"], "answer": "Beleidigung und Respektlosigkeit" },
+    { "type": "choice", "q": "Bei Luisa geht heute alles schief: Die Lieblingsjeans ist in der Wäsche, der Bus ist weg. Dann motzt sie ihre beste Freundin an. Welche Ursache passt?", "options": ["schlechte Laune", "Angeberei", "Unehrlichkeit", "Ungerechtigkeit"], "answer": "schlechte Laune", "explain": "Die Freundin hat gar nichts getan. Luisa lässt ihre Laune an ihr aus." },
+    { "type": "choice", "q": "Welche Ursache hatte der Streit zwischen Sarah und Julia?", "options": ["ein Missverständnis", "Angeberei", "Unehrlichkeit", "ein Misserfolg"], "answer": "ein Missverständnis", "explain": "Sarah dachte, Julia feiert ohne sie. Das stimmte nicht." },
+    { "type": "choice", "q": "Man gönnt einem anderen seinen Erfolg nicht. Wie nennt man das?", "options": ["Neid", "Angeberei", "Respekt", "Freude"], "answer": "Neid", "recall": "Man gönnt einem anderen seinen Erfolg nicht. Wie nennt man das?", "accept": ["der Neid", "Missgunst", "Neid und Missgunst"] },
+    { "type": "choice", "q": "Tom hat versprochen, um drei Uhr zu kommen, und kommt nicht. Schon wieder. Welche Ursache passt?", "options": ["Unzuverlässigkeit", "Angeberei", "Eifersucht", "Missverständnis"], "answer": "Unzuverlässigkeit" },
+    { "type": "choice", "q": "Mia hat das Spiel verloren und wirft wütend die Karten weg. Welche Ursache passt?", "options": ["Misserfolg", "Angeberei", "Unehrlichkeit", "Eifersucht"], "answer": "Misserfolg" },
+    { "type": "choice", "q": "Worum geht es bei Streit **oft**, wenn man genau hinschaut?", "options": ["um Launen und Gefühle", "immer um verschiedene Meinungen", "nur um Geld", "um gar nichts"], "answer": "um Launen und Gefühle" },
+    { "type": "choice", "q": "Wer ist für die **eigene schlechte Laune** verantwortlich?", "options": ["man selbst", "die beste Freundin", "die Lehrerin", "der Busfahrer"], "answer": "man selbst" },
+    { "type": "choice", "q": "Welche Frage kann helfen, einen Streit zu vermeiden?", "options": ["„Warum bin ich gerade so ärgerlich?“", "„Wer ist schuld?“", "„Wie zahle ich es ihm heim?“", "„Warum immer ich?“"], "answer": "„Warum bin ich gerade so ärgerlich?“" }
+  ]
+}
