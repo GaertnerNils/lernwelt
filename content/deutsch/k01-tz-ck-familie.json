@@ -1,0 +1,49 @@
+{
+  "id": "tz-ck-familie",
+  "line": "knack",
+  "order": 1,
+  "title": "tz und ck bleiben in der Familie",
+  "subtitle": "sitzen – der Sitz – er sitzt",
+  "icon": "🪑",
+  "card": "Nach einem kurzen Vokal kommt tz oder ck, nie zz oder kk. Das bleibt in der ganzen Wortfamilie: sitzen, der Sitz, er sitzt.",
+  "explain": [
+    { "p": "Nach einem **kurzen Vokal** schreibt man **tz** und **ck**. Das bleibt in der ganzen **Wortfamilie**." },
+    { "table": { "head": ["Verb", "Verwandte Wörter"], "rows": [
+      ["si**tz**en", "der Si**tz**, er si**tz**t"],
+      ["ba**ck**en", "der Bä**ck**er, sie ba**ck**t"],
+      ["schü**tz**en", "der Schu**tz**, es schü**tz**t"],
+      ["schme**ck**en", "es schme**ck**t, der Geschma**ck**"]
+    ] }},
+    { "tip": "Statt **zz** schreibt man **tz**, statt **kk** schreibt man **ck**." },
+    { "p": "Hört man nach dem Vokal schon **l, n** oder **r**? Dann reicht **z** oder **k**: Pi**lz**, Ke**rz**e, O**nk**el, sta**rk**. Nach einem langen Vokal und nach **au, ei, eu** auch: Ha**k**en, Kreu**z**." },
+    { "ex": [["Kat-ze, sit-zen", "tz wird getrennt"], ["Ja-cke, ba-cken", "ck bleibt zusammen"]] }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Scha___", "options": ["z", "tz", "zz"], "answer": "tz", "explain": "Kurzes a: Schatz." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Pla___", "options": ["z", "tz", "zz"], "answer": "tz", "explain": "Kurzes a: Platz." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "pu___en", "options": ["z", "tz", "zz"], "answer": "tz", "explain": "Kurzes u: putzen." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "die Ker___e", "options": ["z", "tz", "zz"], "answer": "z", "explain": "Nach r: Kerze." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Pil___", "options": ["z", "tz", "zz"], "answer": "z", "explain": "Nach l: Pilz." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "das Kreu___", "options": ["z", "tz", "zz"], "answer": "z", "explain": "Nach eu: Kreuz." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "die Bre___el", "options": ["z", "tz", "zz"], "answer": "z", "explain": "Langes e: Brezel." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "die Brü___e", "options": ["k", "ck", "kk"], "answer": "ck", "explain": "Kurzes ü: Brücke." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "das Glü___", "options": ["k", "ck", "kk"], "answer": "ck", "explain": "Kurzes ü: Glück." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Ha___en", "options": ["k", "ck", "kk"], "answer": "k", "explain": "Langes a: Haken." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der On___el", "options": ["k", "ck", "kk"], "answer": "k", "explain": "Nach n: Onkel." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "star___", "options": ["k", "ck", "kk"], "answer": "k", "explain": "Nach r: stark." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "er si___t", "options": ["z", "tz", "zz"], "answer": "tz", "explain": "Von **sitzen**: Das tz bleibt: er sitzt." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "es schme___t", "options": ["k", "ck", "kk"], "answer": "ck", "explain": "Von **schmecken**: Das ck bleibt: es schmeckt." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Bä___er", "options": ["k", "ck", "kk"], "answer": "ck", "explain": "Von **backen**: der Bäcker." },
+    { "type": "choice", "q": "Welches Nomen gehört zu **schützen**?", "options": ["der Schutz", "der Schuz", "der Schuzz"], "answer": "der Schutz", "explain": "schützen – der Schutz: Das tz bleibt in der Familie." },
+    { "type": "choice", "q": "Wie trennt man **Katze**?", "options": ["Kat-ze", "Ka-tze", "Katz-e"], "answer": "Kat-ze", "explain": "**tz** wird getrennt: Kat-ze." },
+    { "type": "choice", "q": "Wie trennt man **Jacke**?", "options": ["Ja-cke", "Jac-ke", "Jack-e"], "answer": "Ja-cke", "explain": "**ck** bleibt zusammen: Ja-cke." },
+    { "type": "choice", "q": "Wie trennt man **Zucker**?", "options": ["Zu-cker", "Zuc-ker", "Zuck-er"], "answer": "Zu-cker", "explain": "**ck** bleibt zusammen: Zu-cker." },
+    { "type": "choice", "q": "Wie trennt man **Mütze**?", "options": ["Müt-ze", "Mü-tze", "Mütz-e"], "answer": "Müt-ze", "explain": "**tz** wird getrennt: Müt-ze." },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Pfütze", "Pfüze", "Pfüzze"], "answer": "Pfütze", "explain": "Kurzes ü: **tz**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "die Pfütze", "accept": ["die Pfütze"] },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Schnecke", "Schneke", "Schnekke"], "answer": "Schnecke", "explain": "Kurzes e: **ck**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "die Schnecke", "accept": ["die Schnecke"] },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Nach dem Regen springt Tom in jede ___.", "answer": "Pfütze", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Die Suppe ___ richtig gut.", "answer": "schmeckt", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Im Wald wachsen viele ___.", "answer": "Pilze", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Der Hund ___ sich hinter dem Ohr.", "answer": "kratzt", "say": true }
+  ]
+}

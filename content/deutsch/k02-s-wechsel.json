@@ -1,0 +1,46 @@
+{
+  "id": "s-wechsel",
+  "line": "knack",
+  "order": 2,
+  "title": "Wenn der Vokal wechselt",
+  "subtitle": "gießen – goss, wissen – weiß",
+  "icon": "🔁",
+  "card": "Wird der Vokal kurz, wird aus ß ein ss: gießen – goss. Wird er lang oder kommt ei, wird aus ss ein ß: wissen – ich weiß.",
+  "explain": [
+    { "p": "Bei manchen Verben wechselt der Vokal von **lang** zu **kurz** oder umgekehrt. Dann wechselt auch die Schreibweise." },
+    { "table": { "head": ["Grundform", "Andere Form", "Was passiert?"], "rows": [
+      ["gie**ß**en", "er go**ss**", "langes ie → kurzes o"],
+      ["schlie**ß**en", "sie schlo**ss**", "langes ie → kurzes o"],
+      ["bei**ß**en", "er bi**ss**", "ei → kurzes i"],
+      ["wi**ss**en", "ich wei**ß**", "kurzes i → ei"]
+    ] }},
+    { "tip": "Hilft es, das Wort langsam zu sprechen? Kurzer Vokal: **ss**. Langer Vokal oder ei, und es zischt: **ß**." },
+    { "ex": [["der Schlüssel", "kurzes ü, wie in „schloss“"], ["der Guss", "kurzes u, wie in „goss“"]] }
+  ],
+  "exercises": [
+    { "type": "choice", "task": "Was fehlt hier?", "q": "gie___en", "options": ["s", "ss", "ß"], "answer": "ß", "explain": "Langes ie, und es zischt: gießen." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "er go___ die Blumen", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "gießen – er goss: kurzes o." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "schlie___en", "options": ["s", "ss", "ß"], "answer": "ß", "explain": "Langes ie, und es zischt: schließen." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "sie schlo___ die Tür", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "schließen – sie schloss: kurzes o." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "bei___en", "options": ["s", "ss", "ß"], "answer": "ß", "explain": "Nach ei, und es zischt: beißen." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Hund bi___", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "beißen – er biss: kurzes i." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "wi___en", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "Kurzes i: wissen." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "ich wei___", "options": ["s", "ss", "ß"], "answer": "ß", "explain": "wissen – ich weiß: nach ei zischt es." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "sie wu___te es", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "wissen – sie wusste: kurzes u." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "das Wasser flo___", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "fließen – es floss: kurzes o." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "das Papier ri___", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "reißen – es riss: kurzes i." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Schlü___el", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "Kurzes ü: Schlüssel, wie in „schloss“." },
+    { "type": "choice", "task": "Was fehlt hier?", "q": "der Regengu___", "options": ["s", "ss", "ß"], "answer": "ss", "explain": "gießen – der Guss: kurzes u." },
+    { "type": "choice", "q": "Gestern ___ Mia die Blumen.", "options": ["goss", "goß", "gos"], "answer": "goss", "explain": "gießen – sie goss: kurzes o, **ss**." },
+    { "type": "choice", "q": "Mama ___ die Tür ab.", "options": ["schließt", "schliesst", "schlisst"], "answer": "schließt", "explain": "Von **schließen**: langes ie, und es zischt: **ß**." },
+    { "type": "choice", "q": "Der Hund hat in den Ball ___.", "options": ["gebissen", "gebißen", "gebisen"], "answer": "gebissen", "explain": "Kurzes i: gebissen." },
+    { "type": "choice", "q": "___ du, wo mein Buch ist?", "options": ["Weißt", "Weisst", "Weist"], "answer": "Weißt", "explain": "wissen – du weißt: nach ei zischt es: **ß**." },
+    { "type": "choice", "q": "Welches Wort hat einen **kurzen** Vokal?", "options": ["goss", "gießen", "fließen", "beißen"], "answer": "goss", "explain": "Bei **goss** ist das o kurz, darum **ss**." },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["Schlüssel", "Schlüßel", "Schlüsel"], "answer": "Schlüssel", "explain": "Kurzes ü: **ss**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "der Schlüssel", "accept": ["der Schlüssel"] },
+    { "type": "choice", "task": "Welche Schreibweise stimmt?", "options": ["gegossen", "gegoßen", "gegosen"], "answer": "gegossen", "explain": "Kurzes o: **ss**.", "recall": "Was hörst du? Wie schreibt man das?", "say": "gegossen" },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Mia sucht den ___ für die Haustür.", "answer": "Schlüssel", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Tom ___ gestern die Blumen.", "answer": "goss", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Der Bach ___ in den See.", "answer": "fließt", "say": true },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Ich ___ nicht, wo das ist.", "answer": "weiß", "say": true }
+  ]
+}
