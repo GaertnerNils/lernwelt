@@ -1,0 +1,37 @@
+{
+  "id": "fisch-flossen",
+  "line": "fisch",
+  "order": 1,
+  "title": "Bewegung im Wasser",
+  "subtitle": "Flossen, Schwimmblase und Stromlinienform",
+  "icon": "🐟",
+  "card": "Merke: Die **Schwanzflosse** treibt an, **Rücken-** und **Afterflosse** halten den Fisch aufrecht, **Brust-** und **Bauchflossen** steuern und bremsen. Mit der **Schwimmblase** schwebt der Fisch.",
+  "explain": [
+    { "p": "Fische sind an das Leben im Wasser **angepasst**. Ihr Körper hat eine **Stromlinienform**: vorne und hinten schmal, in der Mitte dick, wie eine Spindel. So hat er wenig **Wasserwiderstand**. Schuppen und Schleim machen ihn glatt." },
+    { "map": "fisch", "legend": [["schwanzflosse", "Schwanzflosse"], ["rueckenflosse", "Rückenflosse"], ["afterflosse", "Afterflosse"], ["bauchflosse", "Bauchflosse"], ["brustflosse", "Brustflosse"], ["schwimmblase", "Schwimmblase"]] },
+    { "table": { "head": ["Körperteil", "Aufgabe"], "rows": [
+      ["**Schwanzflosse**", "**Antrieb**: Sie schiebt den Fisch nach vorne."],
+      ["**Rückenflosse** und **Afterflosse**", "**Gleichgewicht**: Sie verhindern, dass der Fisch kippt."],
+      ["**Brustflossen** und **Bauchflossen**", "**Steuern** und **Bremsen**, nach oben und unten lenken"],
+      ["**Schwimmblase**", "**Schweben**: Sie ist mit Gas gefüllt. Mit mehr Gas steigt der Fisch, mit weniger sinkt er."]
+    ] } },
+    { "tip": "Vorbild Natur: Ein Unterwasserfahrzeug ist am schnellsten, wenn es die **Stromlinienform** eines Fisches hat. Eine Kugel oder ein Zylinder hätte viel mehr Wasserwiderstand." }
+  ],
+  "exercises": [
+    { "id": "fisch-schwanzflosse", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "schwanzflosse", "options": ["Schwanzflosse", "Afterflosse", "Rückenflosse", "Bauchflosse"], "answer": "Schwanzflosse", "recall": true, "placeholder": "Flosse" },
+    { "id": "fisch-rueckenflosse", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "rueckenflosse", "options": ["Rückenflosse", "Schwanzflosse", "Brustflosse", "Afterflosse"], "answer": "Rückenflosse", "recall": true, "accept": ["Rueckenflosse"], "placeholder": "Flosse" },
+    { "id": "fisch-afterflosse", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "afterflosse", "options": ["Afterflosse", "Bauchflosse", "Brustflosse", "Schwanzflosse"], "answer": "Afterflosse", "recall": true, "placeholder": "Flosse" },
+    { "id": "fisch-bauchflosse", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "bauchflosse", "options": ["Bauchflosse", "Afterflosse", "Brustflosse", "Rückenflosse"], "answer": "Bauchflosse", "recall": true, "placeholder": "Flosse" },
+    { "id": "fisch-brustflosse", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "brustflosse", "options": ["Brustflosse", "Bauchflosse", "Afterflosse", "Rückenflosse"], "answer": "Brustflosse", "recall": true, "placeholder": "Flosse" },
+    { "id": "fisch-schwimmblase", "type": "choice", "task": "Wie heißt der markierte Teil?", "map": "fisch", "mark": "schwimmblase", "options": ["Schwimmblase", "Kiemen", "Magen", "Herz"], "answer": "Schwimmblase", "recall": true, "placeholder": "Organ" },
+    { "type": "choice", "q": "Welche Flosse treibt den Fisch an?", "options": ["die Schwanzflosse", "die Rückenflosse", "die Brustflosse", "die Afterflosse"], "answer": "die Schwanzflosse" },
+    { "type": "choice", "q": "Wozu dienen **Rückenflosse** und **Afterflosse**?", "options": ["Sie halten den Fisch im Gleichgewicht, damit er nicht kippt.", "Sie treiben den Fisch an.", "Mit ihnen atmet der Fisch.", "Mit ihnen frisst der Fisch."], "answer": "Sie halten den Fisch im Gleichgewicht, damit er nicht kippt." },
+    { "type": "choice", "q": "Wozu dienen **Brust-** und **Bauchflossen**?", "options": ["zum Steuern und Bremsen", "zum Atmen", "zum Schweben", "nur zum Angeben"], "answer": "zum Steuern und Bremsen" },
+    { "type": "choice", "q": "Was ist die Aufgabe der **Schwimmblase**?", "options": ["Der Fisch kann damit ohne Kraft im Wasser schweben.", "Der Fisch atmet damit unter Wasser.", "Sie verdaut die Nahrung.", "Sie treibt den Fisch an."], "answer": "Der Fisch kann damit ohne Kraft im Wasser schweben." },
+    { "type": "choice", "q": "Was passiert, wenn der Fisch **mehr Gas** in die Schwimmblase lässt?", "options": ["Er steigt nach oben.", "Er sinkt nach unten.", "Er schwimmt schneller.", "Er bekommt mehr Sauerstoff."], "answer": "Er steigt nach oben." },
+    { "type": "choice", "q": "Welche Körperform hat ein Fisch?", "options": ["Stromlinienform: vorne und hinten schmal, in der Mitte dick", "Kugelform", "Würfelform", "Zylinderform wie eine Dose"], "answer": "Stromlinienform: vorne und hinten schmal, in der Mitte dick", "recall": "Wie nennt man die Körperform eines Fisches mit wenig Wasserwiderstand?", "accept": ["Stromlinienform", "die Stromlinienform", "spindelförmig"] },
+    { "type": "choice", "q": "Ein Unterwasserfahrzeug soll möglichst schnell sein. Welche Form ist am besten?", "options": ["eine Spindel wie ein Fischkörper", "eine Kugel", "ein Zylinder", "ein Würfel"], "answer": "eine Spindel wie ein Fischkörper" },
+    { "type": "choice", "q": "**Warum** ist die Spindelform am schnellsten?", "options": ["Sie hat den geringsten Wasserwiderstand.", "Sie ist am schwersten.", "Sie ist am buntesten.", "Sie kann am besten rollen."], "answer": "Sie hat den geringsten Wasserwiderstand.", "explain": "Das Wasser gleitet an der Stromlinienform gut vorbei. Darum ist sie schnell." },
+    { "type": "choice", "q": "Was macht den Fischkörper zusätzlich glatt?", "options": ["Schuppen und Schleim", "Federn", "Fell", "Haare"], "answer": "Schuppen und Schleim" }
+  ]
+}

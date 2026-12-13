@@ -1,0 +1,48 @@
+{
+  "id": "tier-stammbaum",
+  "line": "fisch",
+  "order": 3,
+  "title": "Der Stammbaum der Tiere",
+  "subtitle": "Wirbellose und Wirbeltiere",
+  "icon": "🌳",
+  "card": "Merke: Alle Tiere stammen von **Einzellern** ab. **Wirbeltiere** haben eine Wirbelsäule: Knorpelfische, Knochenfische, Amphibien, Reptilien, Vögel und Säugetiere.",
+  "explain": [
+    { "p": "Ein **Stammbaum** zeigt, wie Tiergruppen miteinander verwandt sind. Ganz unten stehen die ältesten Lebewesen: die **Einzeller**. Aus ihnen entwickelten sich die **Vielzeller**." },
+    { "table": { "head": ["Gruppe", "Beispiele"], "rows": [
+      ["Schwämme", "Badeschwamm"],
+      ["Hohltiere", "Qualle"],
+      ["Plattwürmer", "Bandwurm"],
+      ["Schlauchwürmer", "Spulwurm"],
+      ["Weichtiere", "Schnecke, Muschel, Tintenfisch"],
+      ["Ringelwürmer", "Regenwurm"],
+      ["**Gliederfüßer**: Tausendfüßer, Krebstiere, Spinnentiere, Insekten", "Hundertfüßer, Flusskrebs, Kreuzspinne, Biene"]
+    ] } },
+    { "p": "Alle diese Tiere haben **keine Wirbelsäule**. Man nennt sie **Wirbellose**. Gliederfüßer haben stattdessen ein hartes **Außenskelett** und gegliederte Beine: Insekten haben **6** Beine, Spinnentiere **8**." },
+    { "table": { "head": ["Wirbeltiere", "Beispiele"], "rows": [
+      ["Knorpelfische", "Hai, Rochen"],
+      ["Knochenfische", "Karpfen, Forelle"],
+      ["Amphibien (Lurche)", "Frosch, Molch"],
+      ["Reptilien (Kriechtiere)", "Eidechse, Schildkröte"],
+      ["Vögel", "Amsel, Pinguin"],
+      ["Säugetiere", "Hund, Rind, Mensch"]
+    ] } },
+    { "tip": "Im Stammbaum der Wirbeltiere stehen die **Fische** unten, dann kommen **Amphibien**, dann **Reptilien**, und ganz oben **Vögel** und **Säugetiere**. Das ist auch die Reihenfolge, in der sie entstanden sind." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Was steht ganz unten im Stammbaum der Tiere?", "options": ["die Einzeller", "die Säugetiere", "die Insekten", "die Fische"], "answer": "die Einzeller", "recall": "Welche Lebewesen stehen ganz unten im Stammbaum der Tiere?", "accept": ["Einzeller"] },
+    { "type": "choice", "q": "Was haben alle **Wirbeltiere** gemeinsam?", "options": ["eine Wirbelsäule", "sechs Beine", "Federn", "ein Außenskelett"], "answer": "eine Wirbelsäule" },
+    { "type": "choice", "q": "Welche Gruppe gehört **nicht** zu den Wirbeltieren?", "options": ["Insekten", "Amphibien", "Reptilien", "Vögel"], "answer": "Insekten", "explain": "Insekten sind **Gliederfüßer** und haben keine Wirbelsäule." },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört der **Hai**?", "options": ["Knorpelfische", "Knochenfische", "Säugetiere", "Reptilien"], "answer": "Knorpelfische" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört der **Karpfen**?", "options": ["Knochenfische", "Knorpelfische", "Amphibien", "Weichtiere"], "answer": "Knochenfische" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört der **Frosch**?", "options": ["Amphibien", "Reptilien", "Fische", "Weichtiere"], "answer": "Amphibien" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört die **Eidechse**?", "options": ["Reptilien", "Amphibien", "Säugetiere", "Insekten"], "answer": "Reptilien" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört der **Regenwurm**?", "options": ["Ringelwürmer", "Plattwürmer", "Insekten", "Reptilien"], "answer": "Ringelwürmer" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört die **Schnecke**?", "options": ["Weichtiere", "Insekten", "Ringelwürmer", "Hohltiere"], "answer": "Weichtiere" },
+    { "type": "choice", "q": "Zu welcher Gruppe gehört die **Qualle**?", "options": ["Hohltiere", "Fische", "Weichtiere", "Schwämme"], "answer": "Hohltiere" },
+    { "type": "choice", "q": "Welche vier Gruppen gehören zu den **Gliederfüßern**?", "options": ["Tausendfüßer, Krebstiere, Spinnentiere, Insekten", "Fische, Amphibien, Reptilien, Vögel", "Schwämme, Hohltiere, Plattwürmer, Ringelwürmer", "Schnecken, Muscheln, Würmer, Quallen"], "answer": "Tausendfüßer, Krebstiere, Spinnentiere, Insekten" },
+    { "type": "choice", "q": "Wie viele Beine hat eine **Spinne**?", "options": ["8", "6", "4", "10"], "answer": "8", "explain": "Spinnentiere haben 8 Beine, Insekten 6." },
+    { "type": "choice", "q": "Was haben Gliederfüßer statt einer Wirbelsäule?", "options": ["ein hartes Außenskelett", "Federn", "eine Schwimmblase", "Schuppen und Fell"], "answer": "ein hartes Außenskelett" },
+    { "type": "choice", "q": "Welche Reihenfolge stimmt im Stammbaum der Wirbeltiere, von **unten** nach **oben**?", "options": ["Fische – Amphibien – Reptilien – Vögel und Säugetiere", "Säugetiere – Vögel – Reptilien – Fische", "Amphibien – Fische – Vögel – Reptilien", "Reptilien – Fische – Säugetiere – Amphibien"], "answer": "Fische – Amphibien – Reptilien – Vögel und Säugetiere" },
+    { "type": "choice", "q": "Wie nennt man Tiere **ohne** Wirbelsäule?", "options": ["Wirbellose", "Wirbeltiere", "Säugetiere", "Einzeller"], "answer": "Wirbellose", "recall": "Wie nennt man Tiere ohne Wirbelsäule?", "accept": ["die Wirbellosen", "wirbellose Tiere"] }
+  ]
+}

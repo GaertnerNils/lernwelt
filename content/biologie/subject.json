@@ -4,6 +4,7 @@
   "icon": "🐾",
   "order": 4,
   "lines": [
+    { "id": "fisch", "name": "Fisch-Linie", "short": "Fische", "color": "#0277BD" },
     { "id": "vogelflug", "name": "Vogelflug-Linie", "short": "Vogelflug", "color": "#A68A00" },
     { "id": "rind", "name": "Rind-Linie", "short": "Rind", "color": "#C0392B" },
     { "id": "heimtier", "name": "Heimtier-Linie", "short": "Heimtier", "color": "#B7791F" },
