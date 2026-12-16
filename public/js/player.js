@@ -174,6 +174,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
   }
 
   function reshuffle(q) {
+    for (const part of q.parts ?? []) part.options = shuffle(part.options);
     for (const k of ['options', 'words']) {
       if (!(q[k]?.length > 1)) continue;
       const before = q[k].join('|');
@@ -190,6 +191,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       case 'input': return inputArea(q);
       case 'order': return orderArea(q);
       case 'match': return matchArea(q);
+      case 'multi': return multiArea(q);
       case 'column': return columnArea(q);
       default: return h('p', 'Unbekannter Aufgabentyp');
     }
@@ -212,6 +214,46 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
         html: md(opt),
       }));
     return h('.options', buttons);
+  }
+
+  /** Mehrere Auswahl-Reihen nebeneinander (z. B. Bundesland und Hauptstadt). Gewertet wird erst mit „Prüfen“. */
+  function multiArea(q) {
+    const picked = q.parts.map(() => null);
+    let done = false;
+    const groups = q.parts.map((part, pi) => {
+      const buttons = part.options.map((opt) =>
+        h('button.opt', {
+          type: 'button',
+          'data-value': opt,
+          html: md(opt),
+          onclick: (e) => {
+            if (busy || done) return;
+            buttons.forEach((b) => b.classList.toggle('sel', b === e.currentTarget));
+            picked[pi] = opt;
+            checkBtn.disabled = picked.some((p) => p == null);
+          },
+        }));
+      return { buttons, el: h('.col', { role: 'group', 'aria-label': part.label }, h('p.part-label', part.label), buttons) };
+    });
+    const check = async () => {
+      if (busy || done || checkBtn.disabled) return;
+      q.picked = [...picked];
+      const res = await submit(q, [...picked]);
+      if (!res) return;
+      done = true;
+      checkBtn.disabled = true;
+      const sol = String(res.solution ?? '').split(' · ');
+      groups.forEach(({ buttons }, i) => buttons.forEach((b) => {
+        b.disabled = true;
+        b.classList.remove('sel');
+        if (b.dataset.value === sol[i]) b.classList.add('right');
+        else if (b.dataset.value === picked[i]) b.classList.add('wrong');
+      }));
+    };
+    const checkBtn = h('button.btn.line.big', { type: 'button', disabled: true, onclick: () => check() }, 'Prüfen');
+    onEnter = check;
+    dock(checkBtn);
+    return h('.multi', groups.map((g) => g.el));
   }
 
   function inputArea(q) {
@@ -946,6 +988,12 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       // Beim schriftlichen Rechnen stehen in den Kästchen jetzt die richtigen Ziffern – die eigene Eingabe soll sichtbar bleiben.
       if (q.type === 'column' && q.entered) lines.push(h('p.explain', `Du hast ${q.entered} eingetragen.`));
       lines.push(h('p.solution', { html: `Richtig ist: ${md(res.solution)}` }));
+      // Mehrteilige Auswahl: sagen, welcher Teil schon gestimmt hat
+      if (q.type === 'multi' && q.picked) {
+        const sol = String(res.solution ?? '').split(' · ');
+        const ok = q.parts.filter((part, i) => q.picked[i] === sol[i]).map((part) => part.label);
+        if (ok.length) lines.push(h('p.explain', `${ok.join(' und ')} ${ok.length > 1 ? 'stimmen' : 'stimmt'} schon!`));
+      }
       if (q.type === 'column') lines.push(columnSteps(q.rows, { op: q.op }));
       if (res.reveal) lines.push(h('p.explain', { html: `Das Wort war: <strong>${escapeHtml(res.reveal)}</strong>` }));
       if (res.explain) lines.push(h('div.explain', { html: `<p>${md(res.explain)}</p>` }));

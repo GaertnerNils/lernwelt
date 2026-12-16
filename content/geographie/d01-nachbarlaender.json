@@ -1,0 +1,43 @@
+{
+  "id": "nachbarlaender",
+  "line": "laender",
+  "order": 1,
+  "title": "Die Nachbarländer",
+  "subtitle": "9 Länder rund um Deutschland",
+  "icon": "🤝",
+  "card": "Wusstest du? Die längste Grenze hat Deutschland mit Österreich: über 800 km. Die kürzeste mit Dänemark: nur knapp 70 km.",
+  "explain": [
+    { "p": "Deutschland hat **9 Nachbarländer**. Oben angefangen und im Uhrzeigersinn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande." },
+    { "map": "deutschland", "legend": [["daenemark", "Dänemark"], ["polen", "Polen"], ["tschechien", "Tschechien"], ["oesterreich", "Österreich"], ["schweiz", "Schweiz"], ["frankreich", "Frankreich"], ["luxemburg", "Luxemburg"], ["belgien", "Belgien"], ["niederlande", "Niederlande"]] },
+    { "table": { "head": ["Wo?", "Nachbarländer"], "rows": [
+      ["im Norden", "**Dänemark**"],
+      ["im Osten", "**Polen**, **Tschechien**"],
+      ["im Süden", "**Österreich**, **Schweiz**"],
+      ["im Westen", "**Frankreich**, **Luxemburg**, **Belgien**, **Niederlande**"]
+    ] } },
+    { "tip": "Ein Merksatz im Uhrzeigersinn: **D**icke **P**inguine **t**anzen **ö**fter **s**onntags **f**rüh, **l**achen **b**is **n**achts. (Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande)" },
+    { "tip": "Die drei Kleinen im Westen, von Norden nach Süden: **Niederlande**, **Belgien**, **Luxemburg**. Belgien liegt in der Mitte." },
+    { "tip": "Zwei Länder mit T: **Tschechien** grenzt an Deutschland. Die **Türkei** liegt weit weg am Schwarzen Meer, sie ist kein Nachbarland." }
+  ],
+  "exercises": [
+    { "id": "karte-daenemark", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "daenemark", "options": ["Dänemark", "Niederlande", "Polen", "Schweden"], "answer": "Dänemark", "recall": true, "placeholder": "Land" },
+    { "id": "karte-polen", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "polen", "options": ["Polen", "Tschechien", "Dänemark", "Österreich"], "answer": "Polen", "recall": true, "placeholder": "Land" },
+    { "id": "karte-tschechien", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "tschechien", "options": ["Tschechien", "Türkei", "Polen", "Österreich"], "answer": "Tschechien", "recall": true, "accept": ["Tschechische Republik"], "placeholder": "Land", "explain": "Das ist **Tschechien**, östlich von Bayern und Sachsen. Die Türkei liegt viel weiter weg." },
+    { "id": "karte-oesterreich", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "oesterreich", "options": ["Österreich", "Schweiz", "Tschechien", "Italien"], "answer": "Österreich", "recall": true, "accept": ["Oesterreich"], "placeholder": "Land" },
+    { "id": "karte-schweiz", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "schweiz", "options": ["Schweiz", "Österreich", "Frankreich", "Luxemburg"], "answer": "Schweiz", "recall": true, "accept": ["die Schweiz"], "placeholder": "Land" },
+    { "id": "karte-frankreich", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "frankreich", "options": ["Frankreich", "Belgien", "Schweiz", "Luxemburg"], "answer": "Frankreich", "recall": true, "placeholder": "Land" },
+    { "id": "karte-luxemburg", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "luxemburg", "options": ["Luxemburg", "Belgien", "Niederlande", "Schweiz"], "answer": "Luxemburg", "recall": true, "placeholder": "Land", "explain": "Das kleine Land zwischen Belgien und Frankreich ist **Luxemburg**." },
+    { "id": "karte-belgien", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "belgien", "options": ["Belgien", "Luxemburg", "Niederlande", "Frankreich"], "answer": "Belgien", "recall": true, "placeholder": "Land", "explain": "Von Norden nach Süden: Niederlande, **Belgien**, Luxemburg. Belgien liegt in der Mitte." },
+    { "id": "karte-niederlande", "type": "choice", "task": "Wie heißt das markierte Nachbarland?", "map": "deutschland", "mark": "niederlande", "options": ["Niederlande", "Belgien", "Dänemark", "Luxemburg"], "answer": "Niederlande", "recall": true, "accept": ["die Niederlande", "Holland"], "placeholder": "Land" },
+    { "type": "choice", "q": "Wie viele Nachbarländer hat Deutschland?", "options": ["9", "7", "8", "10"], "answer": "9" },
+    { "type": "choice", "q": "Welches Land ist **kein** Nachbarland von Deutschland?", "options": ["Türkei", "Tschechien", "Belgien", "Luxemburg"], "answer": "Türkei", "explain": "Die **Türkei** liegt weit im Südosten, am Schwarzen Meer. **Tschechien** grenzt an Bayern und Sachsen." },
+    { "type": "choice", "q": "Welches Land ist **kein** Nachbarland von Deutschland?", "options": ["Italien", "Österreich", "Schweiz", "Frankreich"], "answer": "Italien", "explain": "Italien liegt hinter den Alpen, südlich von Österreich und der Schweiz." },
+    { "type": "choice", "q": "Was ist Hannover?", "options": ["eine Stadt in Deutschland", "ein Nachbarland von Deutschland", "ein Meer", "ein Gebirge"], "answer": "eine Stadt in Deutschland", "explain": "**Hannover** ist eine Stadt, die Hauptstadt von Niedersachsen. Nachbarländer sind eigene Länder **neben** Deutschland." },
+    { "type": "choice", "q": "Welches Nachbarland liegt im Norden?", "options": ["Dänemark", "Polen", "Niederlande", "Schweiz"], "answer": "Dänemark", "recall": true },
+    { "type": "choice", "q": "Welche zwei Nachbarländer liegen im Osten?", "options": ["Polen und Tschechien", "Polen und Österreich", "Dänemark und Polen", "Tschechien und die Türkei"], "answer": "Polen und Tschechien" },
+    { "type": "choice", "q": "Welche zwei Nachbarländer liegen im Süden?", "options": ["Österreich und die Schweiz", "Frankreich und die Schweiz", "Österreich und Italien", "Tschechien und Österreich"], "answer": "Österreich und die Schweiz" },
+    { "type": "choice", "q": "Welches Land liegt zwischen den Niederlanden und Luxemburg?", "options": ["Belgien", "Frankreich", "Dänemark", "Schweiz"], "answer": "Belgien", "recall": true },
+    { "type": "choice", "q": "Die Menschen dort heißen Tschechen. Wie heißt das Land?", "options": ["Tschechien", "Tschechen", "Tschechin", "Tchechien"], "answer": "Tschechien", "recall": true, "explain": "Das Land heißt **Tschechien**: mit **Tsch** am Anfang und **ien** am Ende, wie Belgien." },
+    { "type": "choice", "q": "Welcher Satz stimmt?", "options": ["Belgien liegt westlich von Deutschland.", "Belgien liegt im Westen von Deutschland.", "Belgien liegt östlich von Deutschland.", "Belgien liegt im Osten von Deutschland."], "answer": "Belgien liegt westlich von Deutschland.", "explain": "Belgien ist ein eigenes Land **daneben** → **westlich von** Deutschland." }
+  ]
+}

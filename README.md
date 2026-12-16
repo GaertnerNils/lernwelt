@@ -99,18 +99,20 @@ Nach den Heften und Arbeitsblättern aus der Schule. Bei einem Fehler zeigen vie
 
 Dazu gibt es den „Rechenregel-Blitz“. Zahlen dürfen mit Tausenderpunkt oder Leerzeichen eingetippt werden: 45.000 und 45 000 zählen wie 45000.
 
-**Geographie: Die Erde, der Atlas, Kontinente und Meere (4 Linien, 13 Stationen)**
+**Geographie: Deutschland, die Erde, der Atlas, Kontinente und Meere (6 Linien, 21 Stationen)**
 
 Die Welt-Linie hat die Stationen Die Kontinente, Kontinente-Wissen, Die Ozeane und Meere in Europa. Auf einer Welt- bzw. Europakarte wird ein Gebiet farbig markiert, und dein Kind wählt oder schreibt den Namen. Dazu kommen Wissensfragen (größter Kontinent, Sylt liegt in der …). Im „Merke“ ist jeweils eine bunte Karte mit Legende.
 
 | Linie | Stationen |
 |---|---|
+| Landschafts-Linie | Die vier Großlandschaften (Norddeutsches Tiefland, Mittelgebirgsland, Alpenvorland, Alpen auf einer Deutschlandkarte und in einem Höhenprofil von Nord nach Süd; Reihenfolge, Höhen, Tiefland ist kein Tal), Woran erkennt man sie? (Relief, Gewässer und Nutzung wie in der Tabelle aus dem Heft; Fotos in Worten beschrieben: Welche Großlandschaft ist das?), Eine Landschaft beschreiben (Höhe, Berge, Täler, Pflanzen mit ganzen Sätzen statt Stichworten, Baumgrenze, Gipfel, Hang, Gletscher, Alm) |
+| Länder-Linie | Die Nachbarländer (alle 9 auf der Karte, Merksatz im Uhrzeigersinn, Niederlande – Belgien – Luxemburg, Tschechien und nicht die Türkei, Hannover ist eine Stadt), Die 16 Bundesländer (Karte nach Norden, Osten, Westen und Süden, Stadtstaaten, Nordrhein-Westfalen und die anderen Namen mit Bindestrich), Die Landeshauptstädte (Düsseldorf statt Köln, Wiesbaden statt Frankfurt, Potsdam für Brandenburg, in beide Richtungen gefragt), Stumme Karte: Bundesländer (ein Bundesland ist markiert, Bundesland **und** Hauptstadt werden nebeneinander ausgewählt, richtig ist es nur, wenn beides stimmt; stimmt ein Teil, sagt die App das dazu), Stumme Karte: Nachbarländer (genauso mit Land und Lage: nördlich, östlich, südlich oder westlich von Deutschland; Hauptstädte der Nachbarländer werden nicht gefragt) |
 | Kompass-Linie | Zwischen zwei Richtungen (Nord oder Süd steht vorne, gegenüberliegende Richtungen, Abkürzungen), Drin oder daneben? (erst fragen, ob ein Ort im Land liegt: im Norden von oder nördlich von), Im Atlas suchen (Register oder Inhaltsverzeichnis, Seite und Planquadrat, physische oder thematische Karte, Legende) |
 | Erde-Linie | Der Globus (Pole, Erdachse, Äquator, Halbkugeln an einer Globus-Zeichnung; was Geographie ist), Die Planeten, Tag und Nacht, Sommer und Winter (Rotation und Revolution) |
 | Atlas-Linie | Himmelsrichtungen an der Kompassrose, Lagebeschreibung („nördlich von“ oder „im Norden von“), Der Atlas (physische und thematische Karten, Register) |
 | Welt-Linie | Die Kontinente, Kontinente-Wissen, Die Ozeane, Meere in Europa |
 
-Dazu gibt es den „Welt-Blitz“ und den „Erde-und-Atlas-Blitz“.
+Die Karte der Bundesländer mit den Nachbarländern und die Karte der Großlandschaften (`deutschland.svg`, `grosslandschaften.svg`) sind aus Natural-Earth-Daten gebaut. Die Großlandschaften sind auf den Umriss von Deutschland zugeschnitten (`clip-path`), Rhein, Donau und Elbe sind zur Orientierung eingezeichnet. Kleine Länder wie Berlin, Hamburg und Bremen haben einen Ring, damit man die Markierung sieht. Dazu gibt es den „Deutschland-Blitz“, den „Welt-Blitz“ und den „Erde-und-Atlas-Blitz“.
 
 **Biologie: Heimtiere, Reiz und Reaktion, Katze, Merkmale des Lebens, Versuche und Hund (8 Linien, 25 Stationen, je mit Endbahnhof)**
 
@@ -474,7 +476,7 @@ Alle Lerninhalte liegen als JSON-Dateien in `content/<fach>/`. Nach einer Änder
 ```
 
 - **`vocab`**: Aus Wortlisten werden die Aufgaben automatisch gebaut (Auswahl, Eintippen, Hören, Paare finden). `alt` sind weitere richtige Schreibweisen. Mit `"typing": false` auf Stationsebene muss nichts eingetippt werden, bei Sätzen wird dann aus Wortkärtchen gebaut.
-- **`exercises`**: `choice` (Auswahl), `input` (Eintippen, `___` markiert die Lücke) und `order` (Satz bauen). Weitere Felder: `accept` für weitere richtige Antworten, `task` für einen eigenen Aufgabentext, `de` für eine deutsche Übersetzung als Hilfe, `"numeric": true` für eine Zahlentastatur, `"speak": false`, wenn der Satz nicht vorgelesen werden soll, und `"strict": true`, wenn Kurz- und Langform (don't / do not) nicht beide gelten sollen.
+- **`exercises`**: `choice` (Auswahl), `input` (Eintippen, `___` markiert die Lücke), `order` (Satz bauen) und `multi` (mehrere Auswahl-Reihen nebeneinander, z. B. Bundesland und Hauptstadt: `"parts": [{ "label": "Bundesland", "options": […], "answer": "Bayern" }, { "label": "Hauptstadt", … }]`, gewertet mit „Prüfen“, richtig nur, wenn alle Teile stimmen; nicht in Blitzrunden mit `"types": ["choice"]`). Weitere Felder: `accept` für weitere richtige Antworten, `task` für einen eigenen Aufgabentext, `de` für eine deutsche Übersetzung als Hilfe, `"numeric": true` für eine Zahlentastatur, `"speak": false`, wenn der Satz nicht vorgelesen werden soll, und `"strict": true`, wenn Kurz- und Langform (don't / do not) nicht beide gelten sollen.
 - **`"recall": true`** an einer `choice`-Aufgabe: Sie kommt erst zum Auswählen und ab der zweiten Box zum Schreiben (siehe „Erst auswählen, dann selbst schreiben“). Für die Schreib-Form gelten `answer` und `accept`, optional `placeholder`. Statt `true` geht auch ein eigener Aufgabentext für die Schreib-Form, z. B. `"recall": "Lückentext: Welches Wort fehlt?"`. Eine zweite Aufgabe zum Schreiben derselben Sache ist dann überflüssig – `npm run check` meldet sie. In Englisch braucht eine recall-Aufgabe `de` oder `hint`, sonst weiß das Kind beim Schreiben nicht, welches Wort gemeint ist. Passt nur für Fragen, die man auch ohne Auswahl beantworten kann (nicht für „Was gehört **nicht** dazu?“).
 - **`"say"`** an einer `input`-Aufgabe oder einer `choice`-Aufgabe mit `recall`: Diktat. Beim Schreiben wird vorgelesen, bei `true` der Satz samt fehlendem Wort, sonst der angegebene Text. Das Fach braucht dafür `speechLang`.
 - **`"audio"`** an einer `choice`-Aufgabe: ein Wort oder Satz zum Anhören (🔊), z. B. für Aussprache-Aufgaben wie „Wie klingt das -s in bags?“ (`"audio": "bags"`). Das Fach braucht dafür `speechLang`.

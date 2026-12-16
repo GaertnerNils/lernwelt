@@ -1,0 +1,47 @@
+{
+  "id": "landschaft-beschreiben",
+  "line": "landschaft",
+  "order": 3,
+  "title": "Eine Landschaft beschreiben",
+  "subtitle": "Höhe, Berge, Täler, Pflanzen",
+  "icon": "✍️",
+  "card": "Wusstest du? In den Alpen wachsen ab etwa 1800 m keine Bäume mehr. Diese Linie heißt Baumgrenze.",
+  "explain": [
+    { "p": "Eine Landschaft beschreibt man am besten Punkt für Punkt: **Höhe**, **Berge**, **Täler** und **Pflanzen**. Zu jedem Punkt passt **ein ganzer Satz**." },
+    { "table": { "head": ["Punkt", "Frage", "Beispiel: die Alpen"], "rows": [
+      ["**Höhe**", "Wie hoch ist es?", "Die Alpen sind ein Hochgebirge. Viele Berge sind über 1500 m hoch, die Zugspitze sogar 2962 m."],
+      ["**Berge**", "Wie sehen die Berge aus?", "Die Berge sind steil und felsig und haben spitze Gipfel. Oben liegt Schnee."],
+      ["**Täler**", "Wie sehen die Täler aus?", "Zwischen den Bergen liegen tiefe, enge Täler. In manchen Tälern liegt ein See."],
+      ["**Pflanzen**", "Was wächst dort?", "Unten wächst Wald. Weiter oben gibt es nur noch Wiesen, ganz oben Fels und Schnee."]
+    ] } },
+    { "tip": "Stichwort oder Satz? „Hohe Berge“ ist ein **Stichwort**. „Die Alpen haben hohe Berge.“ ist ein **Satz**: Er hat ein Verb (haben) und endet mit einem Punkt." },
+    { "p": "In den Alpen ändern sich die Pflanzen mit der Höhe: unten **Laub- und Mischwald**, dann **Nadelwald**. An der **Baumgrenze** hören die Bäume auf. Darüber liegen **Almen** (Wiesen, auf denen im Sommer Kühe grasen), ganz oben nur noch **Fels, Schnee und Eis**." },
+    { "table": { "head": ["Wort", "Bedeutung"], "rows": [
+      ["**Gipfel**", "der höchste Punkt eines Berges"],
+      ["**Hang**", "die schräge Seite eines Berges"],
+      ["**Tal**", "das tiefe Land zwischen Bergen, oft mit Fluss oder See"],
+      ["**Gletscher**", "ein Strom aus Eis, der ganz langsam bergab fließt"],
+      ["**Alm**", "eine Sommerwiese hoch in den Bergen"]
+    ] } }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Welcher Satz beschreibt die **Höhe**?", "options": ["Viele Berge sind über 1500 m hoch.", "Unten wächst Nadelwald.", "Zwischen den Bergen liegen enge Täler.", "Die Gipfel sind spitz und felsig."], "answer": "Viele Berge sind über 1500 m hoch." },
+    { "type": "choice", "q": "Welcher Satz beschreibt die **Pflanzen**?", "options": ["Unten wächst Nadelwald, oben gibt es nur Wiesen.", "Viele Berge sind über 1500 m hoch.", "Zwischen den Bergen liegen enge Täler.", "Die Gipfel sind spitz und felsig."], "answer": "Unten wächst Nadelwald, oben gibt es nur Wiesen." },
+    { "type": "choice", "q": "Welcher Satz beschreibt die **Täler**?", "options": ["Zwischen den Bergen liegen tiefe, enge Täler.", "Die Gipfel sind spitz und felsig.", "Unten wächst Nadelwald.", "Die Zugspitze ist 2962 m hoch."], "answer": "Zwischen den Bergen liegen tiefe, enge Täler." },
+    { "type": "choice", "q": "Welcher Satz beschreibt die **Berge**?", "options": ["Die Berge sind steil und haben spitze Gipfel.", "Zwischen den Bergen liegen enge Täler.", "Unten wächst Nadelwald.", "Im Tal liegt ein See."], "answer": "Die Berge sind steil und haben spitze Gipfel." },
+    { "type": "choice", "q": "Was davon ist ein **ganzer Satz**?", "options": ["Die Alpen haben steile, hohe Berge.", "Hohe, steile Berge.", "Steile Berge und Schnee", "Berge hoch und spitz"], "answer": "Die Alpen haben steile, hohe Berge.", "explain": "Ein ganzer Satz hat ein **Verb** (haben) und endet mit einem Punkt. Die anderen sind Stichworte." },
+    { "type": "choice", "q": "Was davon ist ein **ganzer Satz**?", "options": ["Oben auf den Gipfeln liegt Schnee.", "Schnee auf den Gipfeln.", "Oben Schnee und Fels", "Gipfel mit Schnee"], "answer": "Oben auf den Gipfeln liegt Schnee.", "explain": "Hier ist das Verb **liegt**. Ohne Verb ist es nur ein Stichwort." },
+    { "type": "order", "task": "Wie heißt der Satz zur Höhe?", "q": "Höhe", "answer": "Die Alpen sind ein Hochgebirge." },
+    { "type": "order", "task": "Wie heißt der Satz zu den Bergen?", "q": "Berge", "answer": "Die Berge haben spitze Gipfel.", "accept": ["Spitze Gipfel haben die Berge."] },
+    { "type": "order", "task": "Wie heißt der Satz zu den Tälern?", "q": "Täler", "answer": "Zwischen den Bergen liegen tiefe Täler.", "accept": ["Tiefe Täler liegen zwischen den Bergen."] },
+    { "type": "order", "task": "Wie heißt der Satz zu den Pflanzen?", "q": "Pflanzen", "answer": "Oben wachsen keine Bäume mehr." },
+    { "type": "choice", "q": "Was ist die **Baumgrenze**?", "options": ["die Höhe, ab der keine Bäume mehr wachsen", "ein Zaun um einen Wald", "die Grenze zwischen zwei Ländern im Wald", "der höchste Baum auf einem Berg"], "answer": "die Höhe, ab der keine Bäume mehr wachsen", "explain": "Weiter oben ist es zu kalt und zu windig für Bäume. In den Alpen liegt die Baumgrenze bei etwa 1800 m." },
+    { "type": "choice", "q": "Welche Reihe stimmt in den Alpen von unten nach oben?", "options": ["Wald – Almwiesen – Fels und Schnee", "Fels und Schnee – Wald – Almwiesen", "Almwiesen – Fels und Schnee – Wald", "Wald – Fels und Schnee – Almwiesen"], "answer": "Wald – Almwiesen – Fels und Schnee" },
+    { "type": "choice", "q": "Der höchste Punkt eines Berges heißt ___.", "options": ["Gipfel", "Hang", "Tal", "Alm"], "answer": "Gipfel", "recall": true },
+    { "type": "choice", "q": "Die schräge Seite eines Berges heißt ___.", "options": ["Hang", "Gipfel", "Tal", "Gletscher"], "answer": "Hang", "recall": true },
+    { "type": "choice", "q": "Ein Strom aus Eis, der ganz langsam bergab fließt, heißt ___.", "options": ["Gletscher", "Kanal", "Bach", "Alm"], "answer": "Gletscher", "recall": true },
+    { "type": "choice", "q": "Eine Sommerwiese hoch in den Bergen, auf der Kühe grasen, heißt ___.", "options": ["Alm", "Tal", "Deich", "Gipfel"], "answer": "Alm", "recall": true, "accept": ["Almwiese", "Alpe"] },
+    { "type": "choice", "q": "Welche Beschreibung passt zum **Mittelgebirgsland**?", "options": ["Die Berge sind rund und mit Wald bedeckt. Dazwischen liegen viele Täler mit Flüssen.", "Die Berge sind spitz und felsig. Oben liegt das ganze Jahr Schnee.", "Das Land ist ganz flach. Es gibt keine Berge.", "Es gibt nur Sand und Dünen."], "answer": "Die Berge sind rund und mit Wald bedeckt. Dazwischen liegen viele Täler mit Flüssen." },
+    { "type": "choice", "q": "Welche Beschreibung passt zum **Norddeutschen Tiefland**?", "options": ["Das Land ist flach und liegt niedrig. Es gibt viele Felder, Wiesen und Flüsse.", "Die Berge sind steil und haben Gletscher.", "Runde Berge mit Wald, dazwischen enge Täler.", "Sanfte Hügel, im Süden sieht man die Alpen."], "answer": "Das Land ist flach und liegt niedrig. Es gibt viele Felder, Wiesen und Flüsse." }
+  ]
+}

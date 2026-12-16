@@ -84,6 +84,8 @@ export async function loadContent() {
       unit.vocab ??= [];
       unit.exercises ??= [];
       unit.explain ??= [];
+      // Mehrteilige Auswahl ("multi"): Die Antwort sind alle Teil-Antworten, z. B. „Niedersachsen · Hannover“.
+      for (const ex of unit.exercises) if (ex.type === 'multi' && Array.isArray(ex.parts)) ex.answer ??= ex.parts.map((p) => p.answer).join(' · ');
       units.push(unit);
       validateUnit(meta, unit, file, problems, subjectDir);
     }
@@ -172,7 +174,15 @@ function validateUnit(meta, unit, file, problems, subjectDir) {
     const key = exerciseKey(meta.id, unit.id, ex);
     if (keys.has(key)) problems.push(`${where}: doppelte Aufgabe ${JSON.stringify(ex)}`);
     keys.add(key);
-    if (!['choice', 'input', 'order'].includes(ex.type)) problems.push(`${where}: unbekannter Aufgabentyp "${ex.type}"`);
+    if (!['choice', 'input', 'order', 'multi'].includes(ex.type)) problems.push(`${where}: unbekannter Aufgabentyp "${ex.type}"`);
+    if (ex.type === 'multi') {
+      if (!Array.isArray(ex.parts) || ex.parts.length < 2) problems.push(`${where}: multi-Aufgabe braucht mindestens zwei "parts": ${JSON.stringify(ex)}`);
+      else for (const p of ex.parts) {
+        if (!p.label || !p.options?.includes(p.answer) || new Set(p.options).size !== p.options.length || p.options.some((o) => o.includes(' · '))) {
+          problems.push(`${where}: Teil braucht "label" und "options" ohne Doppelte, in denen "answer" steht: ${JSON.stringify(p)}`);
+        }
+      }
+    }
     if (ex.answer == null) problems.push(`${where}: Aufgabe ohne "answer": ${JSON.stringify(ex)}`);
     if (ex.type === 'choice' && !ex.options?.includes(ex.answer))
       problems.push(`${where}: Antwort "${ex.answer}" steht nicht in options: ${JSON.stringify(ex)}`);

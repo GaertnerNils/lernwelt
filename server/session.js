@@ -242,6 +242,15 @@ function exerciseQuestion(subjectId, cand, canSpeak, stat = null, mode = 'unit')
       expected: [ex.answer], qtype: 'choice',
     };
   }
+  if (ex.type === 'multi') {
+    // Mehrere Auswahl-Reihen (z. B. Bundesland und Hauptstadt): richtig nur, wenn alle Teile stimmen
+    return {
+      ...base,
+      speak: null,
+      pub: { type: 'multi', prompt: ex.task ?? 'Was passt?', text: ex.q, map, parts: ex.parts.map((p) => ({ label: p.label, options: shuffle(p.options) })) },
+      expected: [ex.answer], qtype: 'multi',
+    };
+  }
   if (ex.type === 'order') {
     return {
       ...base,
@@ -468,6 +477,9 @@ export function answerQuestion(sessionId, qid, given) {
     const mistakes = Math.max(0, Number(given?.mistakes) || 0);
     result = { correct: mistakes <= 1, mistakes };
     givenText = `${mistakes} Fehler`;
+  } else if (q.pub.type === 'multi') {
+    givenText = (Array.isArray(given) ? given : []).map(String).join(' · ');
+    result = { correct: givenText === q.expected[0] };
   } else {
     givenText = Array.isArray(given) ? given.join(' ') : String(given ?? '');
     result = isSkip(q, givenText) ? { correct: false, skipped: true } : checkAnswer(q, givenText);
