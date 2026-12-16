@@ -548,6 +548,8 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
 .geo-map .foot { fill: var(--ink-2); }
 .geo-map .pole { fill: var(--ink-2); }
 .geo-map .area.line-part { fill: none; stroke: var(--ink-2); stroke-width: 4; }
+/* Flüsse auf der Karte der Großlandschaften */
+.geo-map .river { fill: none; stroke: #3f86cf; stroke-width: 1.6; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .geo-map .axis { stroke-dasharray: 12 8; }
 .geo-map .area.line-part.mark { stroke: var(--focus); stroke-width: 10; }
 .geo-map.colored .area.line-part.show { fill: none; stroke: var(--c); stroke-width: 7; }
@@ -680,6 +682,12 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
 .match .opt { min-height: 56px; font-size: 1.05rem; }
 .match .opt.sel { border-color: var(--line); background: color-mix(in srgb, var(--line) 12%, var(--paper)); }
 .match .opt.done { opacity: 0.35; border-color: var(--go); }
+/* Mehrteilige Auswahl (z. B. Bundesland und Hauptstadt): eine Spalte pro Teil */
+.multi { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.multi .col { display: grid; gap: 10px; align-content: start; }
+.multi .part-label { margin: 0; font-weight: 700; color: var(--muted); }
+.multi .opt { min-height: 56px; font-size: 1.02rem; overflow-wrap: anywhere; hyphens: auto; }
+.multi .opt.sel { border-color: var(--line); background: color-mix(in srgb, var(--line) 12%, var(--paper)); }
 
 .sheet {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;

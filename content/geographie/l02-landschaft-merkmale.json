@@ -1,0 +1,38 @@
+{
+  "id": "landschaft-merkmale",
+  "line": "landschaft",
+  "order": 2,
+  "title": "Woran erkennt man sie?",
+  "subtitle": "Relief, Gewässer und Nutzung",
+  "icon": "🔎",
+  "card": "Wusstest du? Im Norddeutschen Tiefland sind viele Flüsse durch Kanäle verbunden. So können Schiffe von der Nordsee bis nach Berlin fahren.",
+  "explain": [
+    { "p": "Jede Großlandschaft hat ihre eigenen **Merkmale**. Das **Relief** ist die Form der Oberfläche: flach, hügelig oder bergig, hoch oder tief." },
+    { "table": { "head": ["", "Relief", "Gewässer", "Nutzung"], "rows": [
+      ["**Norddeutsches Tiefland**", "flach bis leicht hügelig, bis 200 m", "viele Flüsse, Seen und Kanäle, im Norden Nordsee und Ostsee", "Ackerland, Weideland, Tourismus"],
+      ["**Mittelgebirgsland**", "200 bis 1500 m, abgerundete Berge, Hochflächen, viele Täler, flache Becken", "viele Flüsse in Tälern, z. B. Rhein, Main, Mosel", "Land- und Forstwirtschaft (Wald), Naturschutzgebiete"],
+      ["**Alpenvorland**", "400 bis 800 m, flachwellig, sanfte Hügel", "viele Seen, z. B. Chiemsee und Bodensee", "Landwirtschaft (Wiesen und Kühe), Tourismus"],
+      ["**Alpen**", "über 1500 m, steile, schroffe Felsen, spitze Gipfel, tiefe Täler", "Gletscher, Schnee, Gebirgsbäche, Bergseen", "Tourismus (Wandern, Skifahren), Almen"]
+    ] } },
+    { "tip": "Bei einem Foto hilft die Frage: **Wie sehen die Berge aus?** Keine Berge, alles flach → Tiefland. Runde Berge mit Wald → Mittelgebirgsland. Sanfte Hügel und hinten vielleicht hohe Berge → Alpenvorland. Spitze Felsen und Schnee → Alpen." },
+    { "map": "landschaftsprofil", "legend": [["tiefland", "Norddeutsches Tiefland"], ["mittelgebirgsland", "Mittelgebirgsland"], ["alpenvorland", "Alpenvorland"], ["alpen", "Alpen"]] }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Auf einem Foto: weite, flache Felder bis zum Horizont, ein breiter Fluss, nirgends ein Berg. Welche Großlandschaft ist das?", "options": ["Norddeutsches Tiefland", "Mittelgebirgsland", "Alpenvorland", "Alpen"], "answer": "Norddeutsches Tiefland", "explain": "Flach und weit, keine Berge: das **Norddeutsche Tiefland**. Ein Tal wäre es nur, wenn rechts und links Berge wären." },
+    { "type": "choice", "q": "Auf einem Foto: eine Stadt an einem Fluss, rundherum runde Berge, die ganz mit Wald bedeckt sind. Welche Großlandschaft ist das?", "options": ["Mittelgebirgsland", "Alpen", "Norddeutsches Tiefland", "Alpenvorland"], "answer": "Mittelgebirgsland", "explain": "Abgerundete Berge mit Wald und ein Fluss im Tal: das **Mittelgebirgsland**." },
+    { "type": "choice", "q": "Auf einem Foto: grüne Wiesen, sanfte Hügel, ein Dorf mit Kirche, und ganz hinten am Horizont hohe Berge mit Schnee. Welche Großlandschaft ist das?", "options": ["Alpenvorland", "Alpen", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Alpenvorland", "explain": "Die hohen Berge sind weit hinten, davor sanfte Hügel: Das ist das Land **vor** den Alpen, das **Alpenvorland**." },
+    { "type": "choice", "q": "Auf einem Foto: steile Felswände, spitze Gipfel mit Schnee, unten in einem engen Tal ein See. Welche Großlandschaft ist das?", "options": ["Alpen", "Alpenvorland", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Alpen", "explain": "Steil, felsig, Schnee auf den Gipfeln: das Hochgebirge, die **Alpen**." },
+    { "type": "choice", "q": "Auf einem Foto: ein Deich, Kühe auf flachen Wiesen und ein Kanal mit Schiffen. Welche Großlandschaft ist das?", "options": ["Norddeutsches Tiefland", "Alpenvorland", "Mittelgebirgsland", "Alpen"], "answer": "Norddeutsches Tiefland" },
+    { "type": "choice", "q": "Auf einem Foto: eine flache Hochfläche mit Feldern, dann geht es hinunter in ein Flusstal mit Weinbergen. Welche Großlandschaft ist das?", "options": ["Mittelgebirgsland", "Norddeutsches Tiefland", "Alpen", "Alpenvorland"], "answer": "Mittelgebirgsland", "explain": "Hochflächen und viele Täler gehören zum **Mittelgebirgsland**, z. B. an der Mosel oder am Rhein." },
+    { "type": "choice", "q": "Was bedeutet **Relief**?", "options": ["die Form der Oberfläche: flach, hügelig oder bergig", "wie viele Menschen dort wohnen", "welche Pflanzen dort wachsen", "wie das Wetter ist"], "answer": "die Form der Oberfläche: flach, hügelig oder bergig" },
+    { "type": "choice", "q": "Wo gibt es **Gletscher**?", "options": ["in den Alpen", "im Alpenvorland", "im Mittelgebirgsland", "im Norddeutschen Tiefland"], "answer": "in den Alpen", "recall": "Wo gibt es Gletscher? (Großlandschaft)", "accept": ["Alpen", "die Alpen"], "placeholder": "Großlandschaft" },
+    { "type": "choice", "q": "Wo gibt es besonders viele **Kanäle**?", "options": ["im Norddeutschen Tiefland", "in den Alpen", "im Mittelgebirgsland", "im Alpenvorland"], "answer": "im Norddeutschen Tiefland", "explain": "Im flachen Land kann man Kanäle leicht graben, ohne Berge im Weg." },
+    { "type": "choice", "q": "Wo sind die Berge **abgerundet** und oft mit **Wald** bedeckt?", "options": ["im Mittelgebirgsland", "in den Alpen", "im Norddeutschen Tiefland", "im Alpenvorland"], "answer": "im Mittelgebirgsland" },
+    { "type": "choice", "q": "Wo liegen viele große **Seen** wie der Chiemsee?", "options": ["im Alpenvorland", "im Mittelgebirgsland", "in den Alpen", "im Norddeutschen Tiefland"], "answer": "im Alpenvorland" },
+    { "type": "choice", "q": "Wo ist die Oberfläche **flach bis leicht hügelig** und liegt unter 200 m?", "options": ["im Norddeutschen Tiefland", "im Alpenvorland", "im Mittelgebirgsland", "in den Alpen"], "answer": "im Norddeutschen Tiefland" },
+    { "type": "choice", "q": "Wie nutzen die Menschen das Mittelgebirgsland vor allem?", "options": ["Land- und Forstwirtschaft", "Skifahren auf Gletschern", "Schiffe auf Kanälen", "Badeurlaub am Meer"], "answer": "Land- und Forstwirtschaft", "explain": "**Forstwirtschaft** heißt: Wald pflegen und Holz ernten. Im Mittelgebirgsland gibt es viel Wald." },
+    { "type": "choice", "q": "Was ist in den Alpen besonders wichtig?", "options": ["Tourismus: Wandern und Skifahren", "Ackerbau auf weiten Feldern", "Häfen für Schiffe", "Kanäle"], "answer": "Tourismus: Wandern und Skifahren" },
+    { "type": "choice", "q": "Welcher Satz über das **Alpenvorland** stimmt?", "options": ["Es ist flachwellig und liegt 400 bis 800 m hoch.", "Es hat spitze Gipfel über 2000 m.", "Es liegt an der Nordsee.", "Es hat Gletscher."], "answer": "Es ist flachwellig und liegt 400 bis 800 m hoch." },
+    { "type": "choice", "q": "Welcher Satz über das **Mittelgebirgsland** stimmt?", "options": ["Es hat abgerundete Berge, Hochflächen und viele Täler.", "Es ist ganz flach und liegt unter 200 m.", "Es hat Gletscher und ewigen Schnee.", "Es liegt südlich der Alpen."], "answer": "Es hat abgerundete Berge, Hochflächen und viele Täler." }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "grosslandschaften",
+  "line": "landschaft",
+  "order": 1,
+  "title": "Die vier Großlandschaften",
+  "subtitle": "von der Küste bis zu den Alpen",
+  "icon": "🏞️",
+  "card": "Wusstest du? Von der Nordsee bis zur Zugspitze steigt Deutschland fast 3000 Meter an – wie eine riesige Treppe mit vier Stufen.",
+  "explain": [
+    { "p": "Deutschland hat **vier Großlandschaften**. Von Norden nach Süden wird das Land immer **höher**, fast wie eine Treppe." },
+    { "map": "grosslandschaften", "legend": [["tiefland", "Norddeutsches Tiefland"], ["mittelgebirgsland", "Mittelgebirgsland"], ["alpenvorland", "Alpenvorland"], ["alpen", "Alpen"]] },
+    { "p": "So sieht es aus, wenn man Deutschland von Norden nach Süden durchschneidet (die Höhe ist stark übertrieben):" },
+    { "map": "landschaftsprofil", "legend": [["tiefland", "Norddeutsches Tiefland"], ["mittelgebirgsland", "Mittelgebirgsland"], ["alpenvorland", "Alpenvorland"], ["alpen", "Alpen"]] },
+    { "table": { "head": ["", "Großlandschaft", "Höhe"], "rows": [
+      ["1", "**Norddeutsches Tiefland**", "bis 200 m über dem Meer"],
+      ["2", "**Mittelgebirgsland**", "200 bis 1500 m"],
+      ["3", "**Alpenvorland**", "400 bis 800 m"],
+      ["4", "**Alpen**", "über 1500 m, die Zugspitze ist 2962 m hoch"]
+    ] } },
+    { "tip": "Die Reihenfolge von Norden nach Süden: **Tief** – **Mittel** – **Vor** – **Alpen**. Das Alpen**vor**land liegt **vor** den Alpen, die Donau ist ungefähr seine Grenze im Norden." },
+    { "tip": "**Tiefland** ist kein Tal! Ein **Tal** liegt eng zwischen Bergen. Das **Tiefland** ist weit und flach und liegt **tief**, also nur wenig über dem Meer." },
+    { "p": "Die Namen ganz genau: **Norddeutsches Tiefland**, **Mittelgebirgsland**, **Alpenvorland** und **Alpen**. Die Alpen sind ein **Hochgebirge**." }
+  ],
+  "exercises": [
+    { "id": "karte-tiefland", "type": "choice", "task": "Wie heißt die markierte Großlandschaft?", "map": "grosslandschaften", "mark": "tiefland", "options": ["Norddeutsches Tiefland", "Mittelgebirgsland", "Alpenvorland", "Alpen"], "answer": "Norddeutsches Tiefland", "recall": true, "accept": ["Tiefland", "Norddeutsche Tiefland"], "placeholder": "Großlandschaft" },
+    { "id": "karte-mittelgebirgsland", "type": "choice", "task": "Wie heißt die markierte Großlandschaft?", "map": "grosslandschaften", "mark": "mittelgebirgsland", "options": ["Mittelgebirgsland", "Norddeutsches Tiefland", "Alpenvorland", "Alpen"], "answer": "Mittelgebirgsland", "recall": true, "placeholder": "Großlandschaft", "explain": "Der ganze breite Streifen in der Mitte ist das **Mittelgebirgsland**: viele runde Berge wie der Harz oder der Schwarzwald." },
+    { "id": "karte-alpenvorland", "type": "choice", "task": "Wie heißt die markierte Großlandschaft?", "map": "grosslandschaften", "mark": "alpenvorland", "options": ["Alpenvorland", "Alpen", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Alpenvorland", "recall": true, "placeholder": "Großlandschaft", "explain": "Es liegt **vor** den Alpen, zwischen der Donau und den Bergen: das **Alpenvorland**." },
+    { "id": "karte-alpen", "type": "choice", "task": "Wie heißt die markierte Großlandschaft?", "map": "grosslandschaften", "mark": "alpen", "options": ["Alpen", "Alpenvorland", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Alpen", "recall": true, "placeholder": "Großlandschaft" },
+    { "id": "profil-tiefland", "type": "choice", "task": "Welche Großlandschaft ist im Höhenprofil markiert?", "map": "landschaftsprofil", "mark": "tiefland", "options": ["Norddeutsches Tiefland", "Mittelgebirgsland", "Alpenvorland", "Alpen"], "answer": "Norddeutsches Tiefland", "explain": "Ganz im Norden, flach und niedrig: das **Norddeutsche Tiefland**." },
+    { "id": "profil-mittelgebirgsland", "type": "choice", "task": "Welche Großlandschaft ist im Höhenprofil markiert?", "map": "landschaftsprofil", "mark": "mittelgebirgsland", "options": ["Mittelgebirgsland", "Alpen", "Alpenvorland", "Norddeutsches Tiefland"], "answer": "Mittelgebirgsland", "explain": "Runde Berge, aber nicht so hoch wie die Alpen: das **Mittelgebirgsland**." },
+    { "id": "profil-alpenvorland", "type": "choice", "task": "Welche Großlandschaft ist im Höhenprofil markiert?", "map": "landschaftsprofil", "mark": "alpenvorland", "options": ["Alpenvorland", "Mittelgebirgsland", "Alpen", "Norddeutsches Tiefland"], "answer": "Alpenvorland", "explain": "Flachwellig und direkt **vor** den hohen Bergen: das **Alpenvorland**." },
+    { "id": "profil-alpen", "type": "choice", "task": "Welche Großlandschaft ist im Höhenprofil markiert?", "map": "landschaftsprofil", "mark": "alpen", "options": ["Alpen", "Mittelgebirgsland", "Alpenvorland", "Norddeutsches Tiefland"], "answer": "Alpen" },
+    { "type": "order", "task": "In welcher Reihenfolge liegen sie von Norden nach Süden?", "q": "Von Norden nach Süden", "answer": "Tiefland Mittelgebirgsland Alpenvorland Alpen" },
+    { "type": "choice", "q": "Wie hoch liegt das Norddeutsche Tiefland ungefähr?", "options": ["bis 200 m über dem Meer", "200 bis 1500 m", "400 bis 800 m", "über 1500 m"], "answer": "bis 200 m über dem Meer" },
+    { "type": "choice", "q": "Welche Großlandschaft reicht über 1500 m hoch?", "options": ["Alpen", "Alpenvorland", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Alpen", "recall": true },
+    { "type": "choice", "q": "Ein Dorf liegt 600 m hoch zwischen sanften Hügeln. Im Süden sieht man hohe Berge mit Schnee. Wo liegt das Dorf?", "options": ["im Alpenvorland", "in den Alpen", "im Norddeutschen Tiefland", "im Mittelgebirgsland"], "answer": "im Alpenvorland", "explain": "Die hohen Berge sind noch **vor** dem Dorf, also ist es das **Alpenvorland**." },
+    { "type": "choice", "q": "Ist ein Tiefland dasselbe wie ein Tal?", "options": ["Nein: Ein Tal liegt eng zwischen Bergen, ein Tiefland ist weit und flach.", "Ja, Tiefland ist ein anderes Wort für Tal.", "Ja, ein Tiefland ist ein besonders tiefes Tal."], "answer": "Nein: Ein Tal liegt eng zwischen Bergen, ein Tiefland ist weit und flach.", "explain": "Im **Tiefland** gibt es keine Berge rundherum. „Tief“ heißt hier: nur wenig über dem Meer." },
+    { "type": "choice", "q": "Wie heißt der höchste Berg Deutschlands?", "options": ["Zugspitze", "Brocken", "Feldberg", "Watzmann"], "answer": "Zugspitze", "recall": true, "accept": ["die Zugspitze"], "explain": "Die **Zugspitze** in den Alpen ist 2962 m hoch." },
+    { "type": "choice", "q": "Zwischen welchen Großlandschaften liegt das Alpenvorland?", "options": ["zwischen Mittelgebirgsland und Alpen", "zwischen Tiefland und Mittelgebirgsland", "zwischen Nordsee und Tiefland", "zwischen Alpen und Mittelmeer"], "answer": "zwischen Mittelgebirgsland und Alpen" },
+    { "type": "choice", "q": "Welcher Fluss ist ungefähr die Grenze zwischen Mittelgebirgsland und Alpenvorland?", "options": ["Donau", "Rhein", "Elbe", "Weser"], "answer": "Donau", "recall": true, "accept": ["die Donau"] },
+    { "type": "choice", "q": "Welcher Name gehört **nicht** zu den vier Großlandschaften Deutschlands?", "options": ["Hochland", "Alpenvorland", "Mittelgebirgsland", "Norddeutsches Tiefland"], "answer": "Hochland", "explain": "Die vier heißen: Norddeutsches Tiefland, Mittelgebirgsland, Alpenvorland und Alpen." },
+    { "type": "choice", "q": "Die Alpen sind kein Mittelgebirge, sondern ein ___.", "options": ["Hochgebirge", "Hochland", "Tiefland", "Hügelland"], "answer": "Hochgebirge", "recall": true }
+  ]
+}

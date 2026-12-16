@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-label="Höhenprofil von Norden nach Süden">
+<!-- Schnitt durch Deutschland von Norden (links) nach Süden (rechts), Höhe stark übertrieben. y = 400 − Höhe · 0,105 -->
+<path class="water" d="M0 0H1000V470H0Z"/>
+<path class="leader" stroke-dasharray="6 9" d="M70 347.5H1000M70 295H1000M70 190H1000M70 85H1000"/>
+<text class="tick" x="38" y="354">500 m</text>
+<text class="tick" x="38" y="302">1000 m</text>
+<text class="tick" x="38" y="197">2000 m</text>
+<text class="tick" x="38" y="92">3000 m</text>
+<path id="tiefland" class="area land" style="--c:#5DAE4B" d="M0 470V401C40 399 70 396 110 397S170 392 200 393S260 388 300 384V470Z"/>
+<path id="mittelgebirgsland" class="area land" style="--c:#D9B44A" d="M300 470V384C318 360 332 318 352 316S382 366 392 368C404 340 418 252 432 248S460 340 470 356C480 320 492 296 502 295S528 346 540 352C548 350 554 352 560 352V470Z"/>
+<path id="alpenvorland" class="area land" style="--c:#E8893A" d="M560 470V352C590 344 610 332 640 334S690 324 715 326S745 318 760 322V470Z"/>
+<path id="alpen" class="area land" style="--c:#9B6A4A" d="M760 470V322L800 326L832 168L862 305L905 89L940 274L975 148L1000 190V470Z"/>
+<path class="star2" d="M832 168L826 197L831 192L835 198L838 196Z"/>
+<path class="star2" d="M905 89L899 118L903 113L907 119L910.5 118Z"/>
+<path class="star2" d="M975 148L966 170L971 166L975 172L979.5 165Z"/>
+<text class="tick" x="80" y="34">◀ Norden</text>
+<text class="tick" x="930" y="34">Süden ▶</text>
+<g class="labels">
+<text x="150" y="365" style="font-size:30px">Tiefland</text>
+<text x="430" y="225" style="font-size:30px">Mittelgebirgsland</text>
+<text x="660" y="300" style="font-size:30px">Alpenvorland</text>
+<text x="880" y="410" style="font-size:30px">Alpen</text>
+<text x="760" y="76" style="font-size:26px">Zugspitze 2962 m</text>
+</g>
+</svg>
