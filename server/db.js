@@ -154,6 +154,27 @@ CREATE TABLE IF NOT EXISTS avatar_skins (
   created_at TEXT NOT NULL,
   PRIMARY KEY (child_id, skin_id)
 );
+
+-- Vom Kind gemeldete Fragen (siehe reports.js). question, given und expected sind JSON: die Aufgabe, wie sie auf dem
+-- Bildschirm stand, alle Antworten des Kindes darauf und alles, was als richtig gezählt hätte.
+CREATE TABLE IF NOT EXISTS reports (
+  id INTEGER PRIMARY KEY,
+  child_id INTEGER NOT NULL REFERENCES children(id) ON DELETE CASCADE,
+  session_id TEXT NOT NULL,
+  qid INTEGER NOT NULL,
+  subject TEXT NOT NULL,
+  unit_id TEXT,
+  item_key TEXT,
+  mode TEXT NOT NULL,
+  question TEXT NOT NULL,
+  given TEXT NOT NULL,
+  expected TEXT NOT NULL,
+  help TEXT,
+  note TEXT NOT NULL DEFAULT '',
+  created_at TEXT NOT NULL,
+  resolved_at TEXT,
+  UNIQUE (session_id, qid)
+);
 `);
 
 // Spalten, die nach der ersten Version dazugekommen sind

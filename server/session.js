@@ -6,12 +6,16 @@ import { practiceItems, recordAnswer } from './srs.js';
 import { normalize, levenshtein, shuffle, pick, randomId, nowIso, localDay } from './util.js';
 
 const active = new Map();
+// Beendete Fahrten, damit das Kind auch am Ziel noch eine Frage melden kann (siehe reportable)
+const ended = new Map();
 const SESSION_TTL_MS = 3 * 60 * 60 * 1000;
 const BLITZ_SECONDS = 60;
 
 setInterval(() => {
   const cutoff = Date.now() - SESSION_TTL_MS;
-  for (const [id, s] of active) if (new Date(s.startedAt).getTime() < cutoff) active.delete(id);
+  for (const map of [active, ended]) {
+    for (const [id, s] of map) if (new Date(s.startedAt).getTime() < cutoff) map.delete(id);
+  }
 }, 30 * 60 * 1000).unref();
 
 const httpError = (status, message) => Object.assign(new Error(message), { status });
@@ -384,7 +388,7 @@ export function startSession({ childId, subjectId, unitId, line: lineId, topic: 
     // Diese Aufgaben „sitzen“ seit dieser Fahrt (Box 3 erreicht)
     newlyKnown: [],
     // credit: Punkte für den ersten Versuch – 1, ½ (selbst verbessert) oder 0
-    questions: questions.map((q) => ({ ...q, answered: false, credit: 0 })),
+    questions: questions.map((q) => ({ ...q, answered: false, credit: 0, given: [] })),
   };
   active.set(id, session);
 
@@ -487,6 +491,7 @@ export function answerQuestion(sessionId, qid, given) {
     if (q.switched) delete result.almost;
   }
   const now = nowIso();
+  q.given.push({ text: givenText.slice(0, 200), correct: !!result.correct });
   const log = (correct, firstTry) =>
     logAnswer.run(s.id, s.childId, s.subject, q.unitId, q.key, q.qtype, correct ? 1 : 0, firstTry ? 1 : 0, givenText.slice(0, 200), q.expected[0] ?? '', now);
 
@@ -562,6 +567,7 @@ export function finishSession(sessionId, { early = false } = {}) {
     throw httpError(400, 'Es sind noch Aufgaben offen.');
   }
   active.delete(sessionId);
+  ended.set(sessionId, s);
   return completeSession({
     sessionId: s.id,
     childId: s.childId,
@@ -578,6 +584,23 @@ export function finishSession(sessionId, { early = false } = {}) {
     full: s.mode === 'unit' || s.mode === 'review' || s.mode === 'due' ? s.full : null,
     newlyKnown: s.newlyKnown,
   });
+}
+
+/** Alles, was zu einer gemeldeten Frage gehört: was das Kind gesehen und geantwortet hat und was richtig gewesen wäre. */
+export function reportable(sessionId, qid) {
+  const s = active.get(sessionId) ?? ended.get(sessionId);
+  if (!s) throw httpError(404, 'Diese Übung ist schon zu lange her.');
+  const q = s.questions[qid];
+  if (!q) throw httpError(400, 'Unbekannte Aufgabe.');
+  // Vor der ersten Antwort nicht: Die Meldung soll kein Weg an der Aufgabe vorbei sein.
+  if (!q.given.length) throw httpError(400, 'Melden geht, sobald die Frage beantwortet ist.');
+  return {
+    childId: s.childId, subject: s.subject, unitId: q.unitId, key: q.key ?? null, mode: s.mode,
+    question: { ...q.pub, options: q.pub.options ?? (q.switched ? q.choices : undefined), reveal: q.reveal, explain: q.explain ?? undefined },
+    given: q.given,
+    expected: q.expected,
+    help: [q.hinted ? 'mit Tipp' : null, q.switched ? 'ausgewählt statt geschrieben' : null].filter(Boolean).join(', ') || null,
+  };
 }
 
 /** „Eckzähne“ → „E_______“, „get up“ → „g__ u_“: der erste Buchstabe jedes Worts, der Rest als Lücken. */

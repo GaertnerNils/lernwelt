@@ -1,4 +1,4 @@
-import { h, toast, starRow, fmtDate, relDay, ask, fmtScore, prefs, showPanel } from './ui.js';
+import { h, md, mapFigure, toast, starRow, fmtDate, relDay, ask, fmtScore, prefs, showPanel, OP_SIGN } from './ui.js';
 import { api, parentToken } from './api.js';
 import { faceOf } from './avatar.js';
 import { CATS, SKINS, avatarSvg, avatarText } from './avatar-data.js';
@@ -231,6 +231,7 @@ async function dashboard(root, render, reloadMeta) {
     head('Elternbereich'),
     data.pinIsDefault ? h('p.alert', '⚠️ Die Eltern-PIN ist noch „1234“. Bitte unten eine eigene PIN festlegen.') : null,
     pending,
+    data.reports.length ? foldable(reportPanel(data.reports, refresh), 'dash.reports') : null,
     kids,
     foldable(h('section.panel',
       h('h2', '📖 Letzte Fahrten'),
@@ -244,6 +245,56 @@ async function dashboard(root, render, reloadMeta) {
     data.pinIsDefault ? pinForm : foldable(pinForm, 'dash.pin', { open: false }),
     foldable(contentPanel, 'dash.content', { open: false })
   );
+}
+
+// ================================================================ Gemeldete Fragen
+
+/** Von den Kindern gemeldete Fragen: wie sie auf dem Bildschirm standen, mit Antwort und Lösung. */
+function reportPanel(reports, refresh) {
+  const done = async (id) => {
+    try {
+      await papi(`/reports/${id}/resolve`, { method: 'POST' });
+      toast('Meldung erledigt.');
+      refresh();
+    } catch (err) { toast(err.message); }
+  };
+  const row = (label, ...content) => h('div', h('dt', label), h('dd', content));
+  const choices = (options, answers) => h('span', options.map((o, i) => [
+    i ? ' · ' : null, h('span', { class: answers.includes(o) ? 'pos' : '', html: md(o) }),
+  ]));
+  const item = (r) => {
+    const q = r.question;
+    const solutions = q.type === 'multi' ? String(r.expected[0] ?? '').split(' · ') : r.expected;
+    return h('li.report',
+      h('.report-head',
+        h('.what',
+          h('strong', `${r.subject} · ${r.unit}`),
+          h('div.muted.small', `${avatarText(r.avatar)} ${r.childName} · ${fmtDate(r.createdAt, true)}${r.mode === 'blitz' ? ' · Blitzrunde' : ''}`)),
+        h('button.btn.go.small', { type: 'button', onclick: () => done(r.id) }, 'Erledigt')),
+      r.note ? h('p.report-note', `💬 ${r.note}`) : null,
+      h('p.muted', q.prompt),
+      q.text ? h('p.report-q', { html: md(q.text) }) : null,
+      q.type === 'column' ? h('p.report-q', q.rows.join(` ${OP_SIGN[q.op]} `)) : null,
+      q.map ? mapFigure(q.map.src, { mark: q.map.mark }) : null,
+      h('dl',
+        q.textDe ? row('Deutsch', q.textDe) : null,
+        q.hint ? row('Hilfe', h('span', { html: md(q.hint) })) : null,
+        q.audio ? row('Vorgelesen', q.audio) : null,
+        q.options ? row('Zur Auswahl', choices(q.options, solutions)) : null,
+        (q.parts ?? []).map((p, i) => row(p.label, choices(p.options, [solutions[i]]))),
+        q.words ? row('Wörter', q.words.join(' · ')) : null,
+        q.pairs ? row('Paare', q.pairs.map((p) => p.join(' = ')).join(' · ')) : null,
+        row(r.given.length > 1 ? 'Antworten' : 'Antwort', r.given.map((g, i) => [
+          i ? ', dann ' : null, h(`strong.${g.correct ? 'pos' : 'neg'}`, g.text || '–'), g.correct ? ' ✔' : ' ✘',
+        ]), r.help ? h('span.muted', ` (${r.help})`) : null),
+        r.expected.length ? row('Richtig wäre', h('span', { html: r.expected.map(md).join(' <span class="muted">oder</span> ') })) : null,
+        q.explain ? row('Erklärung', h('span', { html: md(q.explain) })) : null,
+        row('Aufgabe', h('code', r.ref))));
+  };
+  return h('section.panel',
+    h('h2', `🚩 Gemeldete Fragen (${reports.length})`),
+    h('p.muted', 'Hier fand dein Kind eine Frage merkwürdig oder seine Antwort zu Unrecht falsch. An Sternen und Lernstand ändert eine Meldung nichts.'),
+    h('ul.reports', reports.map(item)));
 }
 
 // ================================================================ Fahrtenbuch

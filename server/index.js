@@ -18,6 +18,7 @@ import {
 import { lootboxes, openLootbox, giftLootbox } from './lootbox.js';
 import { avatarState, equip, grantSkin, cleanAvatar } from './avatars.js';
 import { werkstatt, werkstattCounts, addPuzzle, deletePuzzle, tryPuzzle } from './werkstatt.js';
+import { reportQuestion, openReports, resolveReport } from './reports.js';
 import { THEMES, DEFAULT_THEME } from '../public/js/themes.js';
 
 const PORT = Number(process.env.PORT) || 8080;
@@ -195,6 +196,11 @@ app.post('/api/sessions/:id/choices', (req, res) => {
   res.json(chooseQuestion(req.params.id, Number(req.body?.qid)));
 });
 
+// „Frage melden“: geht während der Fahrt und noch am Ziel
+app.post('/api/sessions/:id/report', (req, res) => {
+  res.json(reportQuestion(req.params.id, Number(req.body?.qid), req.body?.note));
+});
+
 app.post('/api/sessions/:id/finish', (req, res) => {
   res.json(finishSession(req.params.id, { early: !!req.body?.early }));
 });
@@ -286,6 +292,7 @@ parent.get('/overview', (req, res) => {
     children, pending, settings: getPublicSettings(), pinIsDefault: getSetting('pinIsDefault') === '1',
     today, todayLimit: starLimitFor(today), dayLimits: upcomingDayLimits(), boost: activeBoost(), content: contentSource(),
     recent: logEntries({ limit: 8 }).entries,
+    reports: openReports(),
     subjects: publicSubjects().map(({ id, name, icon, lines, units }) => ({
       id, name, icon, lines: lines.map(({ id, name }) => ({ id, name })), units: units.map(({ id, title, line }) => ({ id, title, line })),
     })),
@@ -474,6 +481,11 @@ parent.post('/tickets/:id', async (req, res) => {
   if (status === 'approved' && t?.status === 'pending' && t.target === 'pc') booking = await bookPcTime(t);
   const result = decideTicket(id, status, { booked: !!booking });
   res.json({ ...result, booking: booking ? { endsAt: booking.account?.ends_at ?? null, remainingSeconds: booking.account?.remaining_seconds ?? null } : null });
+});
+
+parent.post('/reports/:id/resolve', (req, res) => {
+  if (!resolveReport(Number(req.params.id))) throw fail(404, 'Diese Meldung gibt es nicht mehr.');
+  res.json({ ok: true });
 });
 
 parent.put('/settings', (req, res) => {

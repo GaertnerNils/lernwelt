@@ -2,6 +2,7 @@ import { h, md, gapText, sfx, mapFigure, confetti, rankMeter, guardBack, ask, di
 import { api } from './api.js';
 import { W } from './themes.js';
 import { faceOf } from './avatar.js';
+import { questionLog } from './report.js';
 
 /**
  * Blitzrunde: 60 Sekunden, so viele Aufgaben wie möglich. Keine Wiederholungen,
@@ -10,6 +11,8 @@ import { faceOf } from './avatar.js';
 export function runBlitz(root, { childId, subject, topic, lineColor, onExit, onAgain }) {
   const keys = new AbortController();
   let session = null;
+  // Melden geht erst nach der Runde – unterwegs würde es Zeit kosten.
+  let asked = null;
   let stopped = false;
   let cd = 0;
   let pos = 0;
@@ -81,6 +84,7 @@ export function runBlitz(root, { childId, subject, topic, lineColor, onExit, onA
       return;
     }
     if (stopped) return;
+    asked = questionLog(session.sessionId);
     const total = session.seconds * 1000;
     endAt = Date.now() + total;
     timerId = setInterval(() => {
@@ -139,6 +143,7 @@ export function runBlitz(root, { childId, subject, topic, lineColor, onExit, onA
       busy = false;
       return;
     }
+    asked.add(q, answer, res);
     const card = stage.querySelector('.qcard');
     el?.classList.add(res.correct ? 'right' : 'wrong');
     if (res.correct) {
@@ -212,7 +217,8 @@ export function runBlitz(root, { childId, subject, topic, lineColor, onExit, onA
         : null,
       h('.actions',
         h('button.btn.line.big', { type: 'button', onclick: onAgain }, '⚡ Nochmal'),
-        h('button.btn.ghost.big', { type: 'button', onclick: onExit }, 'Zurück'))));
+        h('button.btn.ghost.big', { type: 'button', onclick: onExit }, 'Zurück')),
+      h('p.report-row', asked.button('Frage melden'))));
     window.scrollTo(0, 0);
   }
 }
