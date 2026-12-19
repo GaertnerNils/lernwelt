@@ -317,6 +317,8 @@ Im Elternbereich siehst du pro Kind: Übungszeit der letzten 14 Tage, was noch s
 
 Das **Fahrtenbuch** listet jede abgeschlossene Fahrt aller Kinder: Uhrzeit, Station mit Fach und Linie, wie viel Prozent richtig war, die Bewertung (1–3 Sterne) und wie viele Sterne es dafür gab. Wiederholungen am selben Tag und Fahrten mit doppelten Sternen sind markiert. Filtern lässt es sich nach Kind und Zeitraum; die letzten Fahrten stehen auch direkt auf der Übersicht.
 
+**Gemeldete Fragen:** Zählt eine richtige Antwort nicht oder ist eine Frage merkwürdig, kann das Kind sie melden: während der Fahrt mit „🚩 Vorherige Frage melden“, nach einem Fehler direkt bei der Lösung und am Ziel (auch nach der Blitzrunde) für jede beantwortete Frage. Ein Satz dazu ist freiwillig. Im Elternbereich steht dann die Frage, wie sie auf dem Bildschirm war, mit allen Antworten des Kindes, den akzeptierten Lösungen und der Kennung der Aufgabe in `content/`. Mit „Erledigt“ verschwindet sie aus der Liste. Punkte, Sterne und Lernstand ändert eine Meldung nicht.
+
 **Die Eltern-PIN ist am Anfang `1234`.** Bitte gleich im Elternbereich ändern (oder vor dem ersten Start `PARENT_PIN` setzen).
 
 ---
@@ -529,6 +531,7 @@ server/        Node.js-Server (Express, SQLite über das eingebaute node:sqlite)
   progress.js    Ränge, Serie, Wochenkarte, Tagesfahrplan, Endbahnhöfe, Abstellgleis und Archiv
   lootbox.js     Lootboxen
   content.js     liest die Inhalte ein
+  reports.js     vom Kind gemeldete Fragen
   srs.js         Wiederholen mit Abständen, „Das sitzt“
   generators/    berechnete Aufgaben (Mathe, Englisch-Sätze)
 public/        Oberfläche (reines HTML/CSS/JS, kein Build-Schritt)

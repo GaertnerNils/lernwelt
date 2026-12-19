@@ -1663,3 +1663,27 @@ button.blitz-tile[disabled] { opacity: 0.6; cursor: progress; }
 [data-thema='ruhig'] .blitz-tile { background: linear-gradient(120deg, #6b5b95, #8a6a8f); }
 [data-thema='ruhig'] .blitz-tile.due { background: linear-gradient(120deg, #477a66, #4f7f8f); }
 [data-thema='ruhig'] .blitz-tile.review { background: linear-gradient(120deg, #a0586a, #a8745a); }
+
+/* Frage melden: unauffällig unter der Aufgabe, bei der Lösung und am Ziel */
+.report-row { margin: 14px 0 0; text-align: center; }
+.report-row.in-sheet { margin: 0; text-align: left; }
+.report-btn {
+  border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 0.9rem; font-weight: 600;
+  min-height: 44px; padding: 8px 14px; border-radius: 999px; text-decoration: underline; text-underline-offset: 3px;
+}
+.in-sheet .report-btn { padding-left: 0; }
+.report-preview { margin: 0 0 14px; padding: 12px 14px; border-radius: 12px; background: var(--paper-2); overflow-wrap: anywhere; }
+.report-preview p { margin: 0 0 4px; }
+.report-q { font-size: 1.1rem; font-weight: 700; }
+textarea.input { font: inherit; resize: vertical; }
+.reports { list-style: none; padding: 0; margin: 0; }
+.report { padding: 14px 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.report p { margin: 8px 0 0; }
+.report-head { display: flex; align-items: center; gap: 12px; }
+.report-head .what { flex: 1; min-width: 0; }
+.report-note { padding: 8px 12px; border-radius: 10px; background: var(--star-bg); color: var(--ink); font-weight: 600; }
+.report dl { margin: 8px 0 0; display: grid; gap: 4px; }
+.report dl > div { display: grid; grid-template-columns: 110px 1fr; gap: 10px; }
+.report dt { color: var(--muted); font-size: 0.9rem; }
+.report dd { margin: 0; }
+.report .geo-map svg { max-height: 260px; }

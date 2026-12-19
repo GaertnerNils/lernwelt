@@ -8,6 +8,7 @@ import { W, cap } from './themes.js';
 import { arrivalArt } from './theme-art.js';
 import { lootbox } from './lootbox.js';
 import { companion } from './companion.js';
+import { questionLog } from './report.js';
 
 const PRAISE = ['Richtig!', 'Super!', 'Klasse!', 'Genau!', 'Stark!', 'Perfekt!'];
 /** So lange bleibt die Lösung nach einem Fehler stehen, bevor „Weiter“ geht. */
@@ -40,6 +41,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
   let ended = false;
   // Was beim ersten Versuch nicht (ganz) geklappt hat – für den Rückblick am Ziel
   const misses = [];
+  // Alle beantworteten Aufgaben – damit das Kind eine davon melden kann
+  const asked = questionLog(session.sessionId);
   const keys = new AbortController();
 
   const say = (text, slow = false) => lang && text && speak(text, lang, { slow });
@@ -55,6 +58,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
   const count = h('span.ride-count');
   const comboBadge = h('span.combo', { 'aria-live': 'polite' });
   const stage = h('div');
+  // Nach einer richtigen Antwort geht es gleich weiter – darum lässt sich hier die Frage davor melden.
+  const reportRow = h('p.report-row', { hidden: true }, asked.button('Vorherige Frage melden'));
   // Companion: die gewählte Katze (mit Skin) begleitet die Fahrt – jede auf ihre eigene Art (companion.js).
   let cat = null;
   let child = null;
@@ -68,7 +73,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     session.noStars ? h('p.nostars-note.ride-nostars', `💤 ${cap(W.ride.dies())} bringt heute keine Sterne – üben darfst du trotzdem.`) : null,
     comboBadge,
     catSlot,
-    stage);
+    stage,
+    reportRow);
   root.replaceChildren(wrap);
   loadCompanion();
   window.scrollTo(0, 0);
@@ -145,6 +151,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     onEnter = null;
     onKey = null;
     busy = false;
+    reportRow.hidden = asked.empty;
     updateTrack();
     const { q, retry } = queue[pos];
     // Beim zweiten Mal stehen die Antworten woanders – sonst merkt man sich nur den Platz.
@@ -905,6 +912,9 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       cat?.encourage();
       return res;
     }
+    asked.add(q, answer, res);
+    // Bis zur nächsten Aufgabe wäre „vorherige“ missverständlich; nach einem Fehler steht „Frage melden“ bei der Lösung.
+    reportRow.hidden = true;
     if (res.firstTry) status[q.id] = res.half ? 'half' : res.correct ? 'ok' : 'miss';
     if (res.firstTry && (!res.correct || res.half) && q.type !== 'match') misses.push({ q, res });
     if (!res.correct && res.firstTry && q.type !== 'match') queue.push({ q, retry: true });
@@ -1006,6 +1016,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
         }, '📌 Merke ansehen')));
       }
     }
+    lines.push(h('p.report-row.in-sheet', asked.button('Frage melden')));
     // Ein falsch geschriebenes Wort einmal richtig abschreiben – das prägt die Schreibweise ein.
     const copy = !res.correct && q.type === 'input' && q.copy && /[a-z]/i.test(res.solution ?? '') ? copyField(res.solution) : null;
     const btn = h('button.btn.big.sheet-go', { type: 'button', class: res.correct ? 'go' : '', onclick: next }, 'Weiter');
@@ -1233,7 +1244,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
               h('.badge.pop', { style: { animationDelay: `${0.8 + i * 0.25}s` } },
                 h('.medal', { 'aria-hidden': 'true' }, W.badge(b).icon), h('.bname', W.badge(b).name), h('.bdesc', W.badge(b).desc)))))
         : null,
-      arrivalActions(result)));
+      arrivalActions(result),
+      h('p.report-row', asked.button('Frage melden'))));
     // Der wichtigste Knopf steht unten fest – sonst müsste man erst an allen Kästen vorbei scrollen.
     dock(arrivalMain(result), h('button.btn.ghost.big', { type: 'button', 'aria-label': W.map.zu, title: W.map.zu, onclick: onMap }, W.icons.map));
     window.scrollTo(0, 0);

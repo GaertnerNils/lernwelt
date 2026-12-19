@@ -504,6 +504,14 @@ export function showPanel(title, content) {
   return dialog(title, content, [{ label: 'Schließen', value: true, cls: 'line', focus: true }], { cancelValue: true, wide: true });
 }
 
+/** Ein Fenster mit eigenem Inhalt und zwei Knöpfen (z. B. ein kleines Formular). → Promise<boolean> */
+export function askPanel(title, content, { ok = 'OK', cancel = 'Abbrechen' } = {}) {
+  return dialog(title, content, [
+    { label: cancel, value: false, cls: 'ghost', focus: true },
+    { label: ok, value: true, cls: 'line' },
+  ], { wide: true });
+}
+
 export const dialogOpen = () => !!openDialog;
 
 /** Schließt ein offenes Fenster (z. B. wenn die Blitzrunde abläuft oder die Seite wechselt). */
