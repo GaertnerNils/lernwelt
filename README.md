@@ -273,7 +273,7 @@ Im **Elternbereich** stellst du ein:
 - wie viele Minuten Medienzeit ein Stern wert ist (Standard: 1 Minute, auch 0,5er-Schritte möglich)
 - wie viele Sterne es höchstens pro Tag gibt (Standard: 60). Üben geht danach weiter, nur ohne Sterne.
 - optional ein eigenes Limit fürs Wochenende (Samstag und Sonntag). Leer bleibt es beim normalen Limit.
-- welche Ticket-Größen es gibt (Standard: 15, 30 und 60 Minuten)
+- welche Ticket-Größen es gibt (Standard: 15, 30 und 60 Minuten). Daneben kann dein Kind immer auch eine eigene Minutenzahl eintauschen, z. B. 7 Minuten (ganze Minuten, 1 bis 240 pro Ticket).
 
 Für besondere Tage gibt es im Elternbereich zwei Extras (sie gelten für alle Kinder):
 - **Tageslimit für einzelne Tage:** ein eigenes Tageslimit für ein bestimmtes Datum, höher (z. B. am Wochenende) oder niedriger. Ein Knopf legt es gleich für Samstag und Sonntag fest.

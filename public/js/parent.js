@@ -1,4 +1,4 @@
-import { h, md, mapFigure, toast, starRow, fmtDate, relDay, ask, fmtScore, prefs, showPanel, OP_SIGN } from './ui.js';
+import { h, md, mapFigure, toast, starRow, fmtDate, relDay, ask, fmtScore, prefs, showPanel, OP_SIGN, minutesText, starsText } from './ui.js';
 import { api, parentToken } from './api.js';
 import { faceOf } from './avatar.js';
 import { CATS, SKINS, avatarSvg, avatarText } from './avatar-data.js';
@@ -104,7 +104,7 @@ async function dashboard(root, render, reloadMeta) {
       if (status !== 'approved') toast('Ticket abgelehnt, Sterne zurückgebucht.');
       else if (r.booking) {
         const until = r.booking.endsAt ? ` – am PC bis ${new Date(r.booking.endsAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })}` : '';
-        toast(`Genehmigt, ${r.minutes} Minuten sind auf dem PC${until}.`);
+        toast(`Genehmigt, ${minutesText(r.minutes)} ${r.minutes === 1 ? 'ist' : 'sind'} auf dem PC${until}.`);
       } else toast('Ticket genehmigt.');
       refresh();
     } catch (err) { toast(err.message); }
@@ -117,8 +117,8 @@ async function dashboard(root, render, reloadMeta) {
           h('li',
             h('span', { style: { fontSize: '1.6rem' } }, avatarText(t.avatar)),
             h('.what',
-              h('strong', `${t.child_name}: ${t.minutes} Minuten ${t.target === 'pc' ? 'am PC 🖥️' : 'Medienzeit'}`),
-              h('div.muted.small', `${t.stars} Sterne · ${relDay(t.created_at)}${t.target === 'pc' ? ' · wird beim Genehmigen direkt auf dem PC gebucht' : ''}`)),
+              h('strong', `${t.child_name}: ${minutesText(t.minutes)} ${t.target === 'pc' ? 'am PC 🖥️' : 'Medienzeit'}`),
+              h('div.muted.small', `${starsText(t.stars)} · ${relDay(t.created_at)}${t.target === 'pc' ? ' · wird beim Genehmigen direkt auf dem PC gebucht' : ''}`)),
             h('button.btn.go.small', { type: 'button', onclick: () => decide(t.id, 'approved') }, 'Genehmigen'),
             h('button.btn.danger.small', { type: 'button', onclick: () => decide(t.id, 'rejected') }, 'Ablehnen')))))
     : null;
@@ -181,7 +181,7 @@ async function dashboard(root, render, reloadMeta) {
       f('weekendStarLimit', 'Maximale Sterne am Wochenende', s.weekendStarLimit ?? '', 'Gilt samstags und sonntags. Leer = wie unter der Woche, 0 = unbegrenzt.', { type: 'number', min: 0, max: 2000, placeholder: `wie unter der Woche (${s.dailyStarLimit})` }),
       f('questionsPerSession', 'Aufgaben pro Übung', s.questionsPerSession, 'Empfohlen: 8–12.', { type: 'number', min: 5, max: 30 }),
       f('retireAfter', 'Abstellgleis nach … Tagen mit 3 Sternen', s.retireAfter, 'Pro Tag zählt eine Fahrt. Danach bringt die Station keine Sterne mehr, dafür gibt es einmal eine Lootbox. 0 = nie.', { type: 'number', min: 0, max: 50 }),
-      f('ticketMinutes', 'Ticket-Größen in Minuten', s.ticketMinutes.join(', '), 'Mit Komma getrennt, z. B. 15, 30, 60.')),
+      f('ticketMinutes', 'Ticket-Größen in Minuten', s.ticketMinutes.join(', '), 'Mit Komma getrennt, z. B. 15, 30, 60. Dein Kind kann daneben auch eine eigene Minutenzahl wählen.')),
     h('button.btn', { type: 'submit' }, 'Speichern'));
 
   const pinForm = h('form.panel', {

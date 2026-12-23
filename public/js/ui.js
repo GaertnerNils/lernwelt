@@ -519,6 +519,10 @@ export function closeDialogs() {
   openDialog?.close(false);
 }
 
+/** „1 Minute“, „7 Minuten“ bzw. „1 Stern“, „7 Sterne“ */
+export const minutesText = (m) => `${m} ${m === 1 ? 'Minute' : 'Minuten'}`;
+export const starsText = (n) => `${n} ${n === 1 ? 'Stern' : 'Sterne'}`;
+
 /** Punkte mit halben Punkten fürs Verbessern: 8.5 → „8½“. */
 export function fmtScore(n) {
   const whole = Math.floor(n);

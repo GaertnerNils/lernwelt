@@ -1,4 +1,4 @@
-import { h, starRow, toast, prefs, speak, canSpeak, rankMeter, sfx, renderExplain, ask, closeDialogs, weekStrip, weekHint } from './ui.js';
+import { h, starRow, toast, prefs, speak, canSpeak, rankMeter, sfx, renderExplain, ask, closeDialogs, weekStrip, weekHint, minutesText, starsText } from './ui.js';
 import { api } from './api.js';
 import { runRide, collectCard } from './player.js';
 import { runBlitz, runChart, familyBoard } from './blitz.js';
@@ -1095,15 +1095,15 @@ let ticketTarget = 'pc';
 
 async function ticketsView(id) {
   const ov = await kidOverview(id);
-  const { minutesPerStar, ticketMinutes } = ov.settings;
+  const { minutesPerStar, ticketMinutes, freeTicketMax } = ov.settings;
   const target = () => (ov.pcTime ? ticketTarget : 'other');
 
   const buy = async (minutes, stars) => {
     const pc = target() === 'pc';
     const text = pc
-      ? `Das kostet ${stars} Sterne. Sobald deine Eltern das Ticket bestätigen, sind die Minuten auf dem PC.`
-      : `Das kostet ${stars} Sterne. Danach müssen deine Eltern das Ticket noch bestätigen.`;
-    if (!(await ask(`${minutes} Minuten ${pc ? 'am PC' : 'Medienzeit'} eintauschen?`, { text, ok: 'Eintauschen', cancel: 'Lieber nicht' }))) return;
+      ? `Das kostet ${starsText(stars)}. Sobald deine Eltern das Ticket bestätigen, ist die Zeit auf dem PC.`
+      : `Das kostet ${starsText(stars)}. Danach müssen deine Eltern das Ticket noch bestätigen.`;
+    if (!(await ask(`${minutesText(minutes)} ${pc ? 'am PC' : 'Medienzeit'} eintauschen?`, { text, ok: 'Eintauschen', cancel: 'Lieber nicht' }))) return;
     try {
       await api(`/children/${id}/tickets`, { method: 'POST', body: { minutes, target: target() } });
       toast('Ticket gelöst! Jetzt müssen deine Eltern es noch bestätigen.');
@@ -1138,6 +1138,59 @@ async function ticketsView(id) {
     return [value, btn];
   });
 
+  const price = (m) => Math.ceil(m / minutesPerStar);
+  const ticketLabel = () => {
+    const label = h('span.t-label', target() === 'pc' ? 'PC-Zeit' : 'Medienzeit');
+    labels.push(label);
+    return label;
+  };
+
+  // Eigene Minutenzahl: Das Kind stellt ein, wie viel es eintauschen möchte (z. B. 7 Minuten), der Preis rechnet mit.
+  const affordable = Math.min(freeTicketMax, Math.floor(ov.balance * minutesPerStar));
+  const freeTicket = () => {
+    const input = h('input.input', {
+      type: 'number', min: 1, max: freeTicketMax, step: 1, inputmode: 'numeric', autocomplete: 'off',
+      'aria-label': 'Wie viele Minuten?', value: Math.max(1, Math.min(5, affordable)),
+    });
+    const cost = h('span.t-price', { 'aria-live': 'polite' });
+    const go = h('button.btn', { type: 'submit' });
+    // null, solange keine gültige ganze Zahl im Feld steht
+    const minutes = () => {
+      const n = Number(input.value);
+      return input.value.trim() !== '' && Number.isInteger(n) && n >= 1 && n <= freeTicketMax ? n : null;
+    };
+    const update = () => {
+      const m = minutes();
+      const missing = m ? price(m) - ov.balance : 0;
+      cost.textContent = m ? `${price(m)} ★` : '– ★';
+      go.disabled = !m || missing > 0;
+      go.textContent = !m ? `1 bis ${freeTicketMax} Minuten` : missing > 0 ? `Noch ${missing} ★ sammeln` : 'Eintauschen';
+    };
+    const step = (d) => {
+      input.value = Math.min(freeTicketMax, Math.max(1, Math.round(Number(input.value) || 0) + d));
+      update();
+    };
+    input.addEventListener('input', update);
+    update();
+    return h('form.ticket.free', {
+      novalidate: true,
+      onsubmit: (e) => {
+        e.preventDefault();
+        const m = minutes();
+        if (m && !go.disabled) buy(m, price(m));
+      },
+    },
+      ticketLabel(),
+      h('.t-min.t-free',
+        h('button.btn.ghost.small', { type: 'button', 'aria-label': 'Eine Minute weniger', onclick: () => step(-1) }, '−'),
+        input,
+        h('button.btn.ghost.small', { type: 'button', 'aria-label': 'Eine Minute mehr', onclick: () => step(1) }, '+'),
+        h('span', 'Min.')),
+      cost,
+      h('span.t-hint', affordable >= 1 ? `Such dir selbst aus, wie viel. Deine Sterne reichen für ${minutesText(affordable)}.` : 'Such dir selbst aus, wie viel.'),
+      go);
+  };
+
   render(
     kidBar(ov),
     h('section.panel',
@@ -1149,23 +1202,21 @@ async function ticketsView(id) {
         ? h('div', { style: { display: 'flex', gap: '8px', flexWrap: 'wrap', marginTop: '10px' } }, choices.map(([, b]) => b))
         : null),
     h('.tickets', ticketMinutes.map((m) => {
-      const stars = Math.ceil(m / minutesPerStar);
+      const stars = price(m);
       const missing = stars - ov.balance;
-      const label = h('span.t-label', target() === 'pc' ? 'PC-Zeit' : 'Medienzeit');
-      labels.push(label);
       return h('.ticket',
-        label,
+        ticketLabel(),
         h('span.t-min', `${m} Min.`),
         h('span.t-price', `${stars} ★`),
         h('button.btn', { type: 'button', disabled: missing > 0, onclick: () => buy(m, stars) },
           missing > 0 ? `Noch ${missing} ★ sammeln` : 'Eintauschen'));
-    })),
+    }), freeTicket()),
     h('section.panel', { style: { marginTop: '20px' } },
       h('h2', 'Deine Tickets'),
       ov.tickets.length
         ? h('ul.ticket-list', ov.tickets.map((t) =>
             h('li',
-              h('strong', `${t.target === 'pc' ? '🖥️ ' : ''}${t.minutes} Minuten`),
+              h('strong', `${t.target === 'pc' ? '🖥️ ' : ''}${minutesText(t.minutes)}`),
               h('span.muted', `${t.stars} ★ · ${new Date(t.created_at).toLocaleDateString('de-DE')}`),
               h('span.status', { class: t.status }, t.status === 'approved' && t.booked_at ? 'auf dem PC' : STATUS[t.status] ?? t.status),
               t.status === 'pending' ? h('button.btn.ghost.small', { type: 'button', onclick: () => cancel(t.id) }, 'Zurückgeben') : null)))

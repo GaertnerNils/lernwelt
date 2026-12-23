@@ -768,6 +768,14 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
 .ticket .t-min { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.6rem; line-height: 1.1; white-space: nowrap; }
 .ticket .t-price { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.2rem; color: var(--star-ink); grid-row: 1 / span 2; grid-column: 2; text-align: right; }
 .ticket .btn { grid-column: 1 / -1; margin-top: 10px; }
+/* Eigene Minutenzahl: Feld mit − und + */
+.ticket .t-free { display: flex; align-items: center; gap: 6px; grid-column: 1 / -1; }
+.ticket.free .t-price { grid-row: 1; white-space: nowrap; }
+.ticket .t-free .btn { margin: 0; min-width: 38px; padding: 6px 0; }
+.ticket .t-free .input { width: 68px; min-height: 42px; padding: 2px 4px; text-align: center; appearance: textfield; -moz-appearance: textfield; }
+.ticket .t-free .input::-webkit-inner-spin-button, .ticket .t-free .input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.ticket .t-free span { font-size: 1.1rem; }
+.ticket .t-hint { grid-column: 1 / -1; font-size: 0.85rem; color: var(--muted); }
 .ticket-list { list-style: none; padding: 0; margin: 0; }
 .ticket-list li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
 .status { font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }

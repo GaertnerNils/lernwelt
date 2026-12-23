@@ -350,17 +350,23 @@ export function completeSession({
   });
 }
 
-/** target: 'pc' (wird beim Genehmigen auf dem PC gebucht) oder 'other' (Medienzeit, die die Eltern von Hand geben). */
+/**
+ * minutes: eine der Ticket-Größen der Eltern oder eine frei gewählte ganze Zahl (z. B. 7) bis freeTicketMax.
+ * target: 'pc' (wird beim Genehmigen auf dem PC gebucht) oder 'other' (Medienzeit, die die Eltern von Hand geben).
+ */
 export function requestTicket(childId, minutes, target = 'other') {
-  const { minutesPerStar, ticketMinutes } = getPublicSettings();
-  if (!ticketMinutes.includes(minutes)) throw Object.assign(new Error('Dieses Ticket gibt es nicht.'), { status: 400 });
+  const { minutesPerStar, ticketMinutes, freeTicketMax } = getPublicSettings();
+  const free = Number.isInteger(minutes) && minutes >= 1 && minutes <= freeTicketMax;
+  if (!free && !ticketMinutes.includes(minutes)) {
+    throw Object.assign(new Error(`Möglich sind ganze Minuten von 1 bis ${freeTicketMax}.`), { status: 400 });
+  }
   if (!['pc', 'other'].includes(target)) throw Object.assign(new Error('Wofür ist das Ticket?'), { status: 400 });
   const stars = Math.ceil(minutes / minutesPerStar);
   return transaction(() => {
     if (balance(childId) < stars) throw Object.assign(new Error('Dafür reichen deine Sterne noch nicht.'), { status: 400 });
     const now = nowIso();
     db.prepare('INSERT INTO star_ledger (child_id, amount, kind, note, day, created_at) VALUES (?, ?, ?, ?, ?, ?)').run(
-      childId, -stars, 'ticket', `Ticket: ${minutes} Minuten${target === 'pc' ? ' am PC' : ''}`, localDay(), now
+      childId, -stars, 'ticket', `Ticket: ${minutes} ${minutes === 1 ? 'Minute' : 'Minuten'}${target === 'pc' ? ' am PC' : ''}`, localDay(), now
     );
     const { lastInsertRowid } = db
       .prepare('INSERT INTO redemptions (child_id, stars, minutes, status, created_at, target) VALUES (?, ?, ?, ?, ?, ?)')
