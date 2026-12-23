@@ -1,7 +1,6 @@
-import { h, sfx, confetti, toast, reducedMotion } from './ui.js';
+import { h, sfx, confetti, toast, reducedMotion, minutesText } from './ui.js';
 import { api } from './api.js';
 
-const minutesText = (m) => `${m} ${m === 1 ? 'Minute' : 'Minuten'}`;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Seltenheitsstufen von unten nach oben – wie LOOT in server/lootbox.js. */

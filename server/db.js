@@ -262,6 +262,9 @@ export function setSetting(key, value) {
   db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, String(value));
 }
 
+/** Längstes Ticket mit frei gewählten Minuten. Mehr bucht auch das Bildschirmzeit-Relay nicht auf einmal. */
+const FREE_TICKET_MAX = 240;
+
 export function getPublicSettings() {
   return {
     minutesPerStar: Number(getSetting('minutesPerStar')),
@@ -274,6 +277,7 @@ export function getPublicSettings() {
       .split(',')
       .map((m) => Number(m.trim()))
       .filter((m) => m > 0),
+    freeTicketMax: FREE_TICKET_MAX,
   };
 }
 
