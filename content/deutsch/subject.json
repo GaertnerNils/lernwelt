@@ -16,7 +16,7 @@
   ],
   "blitz": [
     { "id": "rechtschreibung", "title": "Rechtschreib-Blitz", "icon": "⚡", "subtitle": "Groß und klein, s-Laute, Verwandte und Vokale", "types": ["choice"],
-      "units": ["abc", "grundform", "merkwoerter", "kurz-lang", "tz-ck", "langes-i", "satzanfang-nomen", "verben-nomen", "gross-gemischt", "s-oder-eszett", "ss-kurz", "s-gemischt", "s-silben", "tz-ck-familie", "s-wechsel", "knack-gemischt", "e-oder-ae", "eu-oder-aeu", "verlaengern"] },
+      "units": ["abc", "grundform", "merkwoerter", "kurz-lang", "tz-ck", "langes-i", "satzanfang-nomen", "verben-nomen", "gross-gemischt", "s-oder-eszett", "ss-kurz", "s-gemischt", "s-silben", "tz-ck-familie", "s-wechsel", "knack-gemischt", "e-oder-ae", "eu-oder-aeu", "verlaengern", "ig-oder-ich"] },
     { "id": "schelme", "title": "Schelmen-Blitz", "icon": "⚡", "subtitle": "Schwank, Pointe, Eulenspiegel und Nasreddin", "line": "schelme", "types": ["choice"] }
   ]
 }

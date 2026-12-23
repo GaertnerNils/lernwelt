@@ -1,0 +1,57 @@
+{
+  "id": "ig-oder-ich",
+  "line": "verwandte",
+  "order": 4,
+  "title": "ig oder ich am Ende?",
+  "subtitle": "König – Könige, Teppich – Teppiche",
+  "icon": "👑",
+  "card": "Am Wortende klingt ig oft wie ich. Wird das Wort länger, hört man es: König – Könige (g), Teppich – Teppiche (ch).",
+  "explain": [
+    { "p": "Am Wortende klingt **ig** oft genau wie **ich**: König, Teppich. Hören allein reicht da nicht." },
+    { "tip": "Wird das Wort länger, hört man den Unterschied: Köni**g** – Köni**g**e, Teppi**ch** – Teppi**ch**e." },
+    { "table": { "head": ["Wort", "Verlängert", "Am Ende"], "rows": [
+      ["der König", "die Köni**g**e", "**ig**"],
+      ["mutig", "ein muti**g**es Kind", "**ig**"],
+      ["der Teppich", "die Teppi**ch**e", "**ich**"],
+      ["freundlich", "ein freundli**ch**er Hund", "**ich**"]
+    ] }},
+    { "p": "Viele Adjektive enden auf **lich**: fröhlich, ehrlich, pünktlich. Aber Achtung bei **langweilig** und **eilig**: Das l gehört schon zu Langeweile und Eile, dann kommt **ig**." },
+    { "p": "**Honig** und **Essig** werden fast nie verlängert. Das sind Merkwörter mit **ig**. Auch Zahlen wie zwanzig und vierzig enden auf **ig**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "Der ___ trägt eine goldene Krone.", "options": ["König", "Könich", "Könik"], "answer": "König", "explain": "der König – die Könige: Man hört das **g**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Der Hamster schläft in seinem ___.", "options": ["Käfig", "Käfich", "Käfik"], "answer": "Käfig", "explain": "der Käfig – die Käfige: Man hört das **g**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Mia isst ein Brot mit ___.", "options": ["Honig", "Honich", "Honik"], "answer": "Honig", "explain": "**Honig** ist ein Merkwort mit **ig**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Die Katze liegt auf dem ___.", "options": ["Teppich", "Teppig", "Teppisch"], "answer": "Teppich", "explain": "der Teppich – die Teppiche: Man hört das **ch**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Der ___ ist reif und süß.", "options": ["Pfirsich", "Pfirsig", "Pfirsisch"], "answer": "Pfirsich", "explain": "der Pfirsich – die Pfirsiche: Man hört das **ch**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Der Witz ist richtig ___.", "options": ["lustig", "lustich", "lustik"], "answer": "lustig", "explain": "ein lustiger Witz: Man hört das **g**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Tom hat sein Kuscheltier verloren und ist ___.", "options": ["traurig", "traurich", "traurik"], "answer": "traurig", "explain": "ein trauriges Kind: Man hört das **g**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Der Brief ist sehr ___.", "options": ["wichtig", "wichtich", "wichtik"], "answer": "wichtig", "explain": "ein wichtiger Brief: Man hört das **g**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Die neue Nachbarin ist ___.", "options": ["freundlich", "freundlig", "freundlisch"], "answer": "freundlich", "explain": "eine freundliche Nachbarin: Man hört das **ch**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Dünnes Eis auf dem See ist ___.", "options": ["gefährlich", "gefährlig", "gefährlisch"], "answer": "gefährlich", "explain": "ein gefährlicher Weg: Man hört das **ch**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+    { "type": "choice", "q": "Auf dem Heimweg regnet es ___.", "options": ["plötzlich", "plötzlig", "plötzlisch"], "answer": "plötzlich", "explain": "ein plötzlicher Regen: Man hört das **ch**.", "recall": "Was hörst du? Welches Wort fehlt?", "say": true },
+
+    { "type": "choice", "q": "Bei welchem Wort fehlt am Ende **ich**?", "options": ["glückl…", "mut…", "hungr…", "witz…"], "answer": "glückl…", "explain": "ein glückliches Kind: glückl**ich**. Aber: mutige, hungrige, witzige." },
+    { "type": "choice", "q": "Bei welchem Wort fehlt am Ende **ig**?", "options": ["langweil…", "freundl…", "ehrl…", "pünktl…"], "answer": "langweil…", "explain": "ein langweiliger Film: langweil**ig**. Das l gehört schon zu Langeweile." },
+    { "type": "choice", "q": "Bei welchem Nomen fehlt am Ende **ig**?", "options": ["der Kön…", "der Tepp…", "der Pfirs…", "der Kran…"], "answer": "der Kön…", "explain": "die Könige: Kön**ig**. Aber: Teppiche, Pfirsiche, Kraniche." },
+
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["fröhlig", "mutig", "Teppich", "Honig"], "answer": "fröhlig", "explain": "ein fröhliches Lied: **fröhlich** mit ch." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["hungrich", "pünktlich", "ruhig", "König"], "answer": "hungrich", "explain": "ein hungriger Hund: **hungrig** mit g." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["Teppig", "Käfig", "fleißig", "freundlich"], "answer": "Teppig", "explain": "die Teppiche: **Teppich** mit ch." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["eilich", "lustig", "ehrlich", "Pfirsich"], "answer": "eilich", "explain": "ein eiliger Brief: **eilig** mit g. Das l gehört schon zu Eile." },
+    { "type": "choice", "q": "Welches Wort ist **falsch** geschrieben?", "options": ["herzlig", "witzig", "Kranich", "salzig"], "answer": "herzlig", "explain": "herzliche Grüße: **herzlich** mit ch." },
+
+    { "type": "input", "task": "Welches Wort passt hier?", "q": "viele Kraniche – ein ___", "answer": "Kranich", "explain": "Kraniche: Man hört das **ch**." },
+    { "type": "input", "task": "Welches Wort passt hier?", "q": "ein ruhiger Abend – der Abend ist ___", "answer": "ruhig", "explain": "ruhiger: Man hört das **g**." },
+    { "type": "input", "task": "Welches Wort passt hier?", "q": "ein fröhlicher Clown – der Clown ist ___", "answer": "fröhlich", "explain": "fröhlicher: Man hört das **ch**." },
+    { "type": "input", "task": "Welches Wort passt hier?", "q": "eine pünktliche Bahn – die Bahn ist ___", "answer": "pünktlich", "explain": "pünktliche: Man hört das **ch**." },
+    { "type": "input", "task": "Welches Wort passt hier?", "q": "ein schmutziger Schuh – der Schuh ist ___", "answer": "schmutzig", "explain": "schmutziger: Man hört das **g**." },
+
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Nach dem Schwimmen ist Tom sehr ___.", "answer": "hungrig", "say": true, "explain": "ein hungriges Kind: Man hört das **g**." },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Am Strand ist es warm und ___.", "answer": "sonnig", "say": true, "explain": "ein sonniger Tag: Man hört das **g**." },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Mia findet den Film ___.", "answer": "langweilig", "say": true, "explain": "ein langweiliger Film: Man hört das **g**." },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "In der Dose sind ___ Kekse.", "answer": "zwanzig", "say": true, "explain": "Zahlen wie zwanzig und vierzig enden auf **ig**." },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Mia hat ein Tor geschossen und ist ___.", "answer": "glücklich", "say": true, "explain": "ein glückliches Kind: Man hört das **ch**." },
+    { "type": "input", "task": "Was hörst du? Welches Wort fehlt?", "q": "Tom sagt die Wahrheit. Er ist ___.", "answer": "ehrlich", "say": true, "explain": "eine ehrliche Antwort: Man hört das **ch**." }
+  ]
+}
