@@ -82,6 +82,12 @@ route();
 // Klappt nur über HTTPS (oder localhost), sonst still ignorieren.
 if ('serviceWorker' in navigator && window.isSecureContext) {
   navigator.serviceWorker.register('/sw.js').catch(() => {});
+  // Benachrichtigung angetippt, während die App offen ist
+  navigator.serviceWorker.addEventListener('message', ({ data }) => {
+    if (data?.type !== 'open') return;
+    if (location.hash === data.hash) route();
+    else location.hash = data.hash;
+  });
 }
 
 // ================================================================ Bausteine

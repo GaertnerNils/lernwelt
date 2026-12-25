@@ -283,6 +283,14 @@ Hattest du die Lernwelt schon vor der Staffelung im Einsatz, stellt sie beim ers
 
 Löst dein Kind ein Ticket, werden die Sterne sofort abgezogen und das Ticket wartet auf dein OK. Lehnst du ab (oder gibt dein Kind es zurück), kommen die Sterne zurück. Du kannst außerdem von Hand Sterne gutschreiben oder abziehen, etwa für einen guten Vokabeltest.
 
+### Benachrichtigung bei neuen Tickets
+
+Dein Handy kann sich melden, sobald ein Kind ein Ticket löst, auch wenn die Lernwelt gerade zu ist. Öffne dafür auf dem Handy den **Elternbereich** → **🔔 Benachrichtigungen** → **Auf diesem Gerät einschalten** und erlaube die Benachrichtigungen. Mit **Test schicken** siehst du gleich, ob es klappt. Antippen öffnet den Elternbereich, dort genehmigst du wie gewohnt mit der PIN. Das Einschalten gilt pro Gerät, so können auch beide Eltern Meldungen bekommen.
+
+- Die Seite muss über **HTTPS** laufen (siehe „Als App auf Android installieren“).
+- Der Container braucht eine Verbindung **ins** Internet, denn die Nachricht läuft über den Push-Dienst des Browsers (bei Chrome: Google). Der Inhalt ist Ende-zu-Ende verschlüsselt. Eine Portfreigabe ist nicht nötig.
+- Die Meldung kommt auch unterwegs an. Zum Genehmigen muss das Handy die Lernwelt erreichen, also im Heimnetz oder per VPN verbunden sein.
+
 ### Medienzeit direkt auf den PC
 
 Läuft auf dem Windows-PC deines Kindes die Bildschirmzeit aus dem Projekt FamilySafety (Relay auf Unraid plus Wächter-Dienst auf dem PC), kann die Lernwelt Tickets direkt dort gutschreiben. Dein Kind wählt beim Eintauschen **🖥️ Für den PC** oder **📺 Für etwas anderes**. Genehmigst du ein PC-Ticket, bucht die Lernwelt die Minuten sofort beim Relay; sie sind ein paar Sekunden später auf dem PC und im Overlay zu sehen. Erreicht die Lernwelt das Relay nicht, bleibt das Ticket offen und du siehst den Grund. Ein zweiter Versuch bucht nichts doppelt, denn das Relay nimmt jedes Ticket nur einmal an. Nicht genutzte Minuten gehen dort auf den nächsten Tag über, bis zur eingestellten Grenze. Die erlaubte Uhrzeit gilt trotzdem.
