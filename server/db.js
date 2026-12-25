@@ -175,6 +175,14 @@ CREATE TABLE IF NOT EXISTS reports (
   resolved_at TEXT,
   UNIQUE (session_id, qid)
 );
+
+-- Geräte der Eltern, die bei neuen Tickets eine Benachrichtigung bekommen (siehe push.js)
+CREATE TABLE IF NOT EXISTS push_subscriptions (
+  endpoint TEXT PRIMARY KEY,
+  p256dh TEXT NOT NULL,
+  auth TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
 `);
 
 // Spalten, die nach der ersten Version dazugekommen sind

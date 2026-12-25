@@ -19,6 +19,7 @@ import { lootboxes, openLootbox, giftLootbox } from './lootbox.js';
 import { avatarState, equip, grantSkin, cleanAvatar } from './avatars.js';
 import { werkstatt, werkstattCounts, addPuzzle, deletePuzzle, tryPuzzle } from './werkstatt.js';
 import { reportQuestion, openReports, resolveReport } from './reports.js';
+import { pushStatus, subscribePush, unsubscribePush, sendTestPush, notifyTicket } from './push.js';
 import { THEMES, DEFAULT_THEME } from '../public/js/themes.js';
 
 const PORT = Number(process.env.PORT) || 8080;
@@ -210,7 +211,9 @@ app.post('/api/children/:id/tickets', (req, res) => {
   if (child.adult) throw fail(400, 'Erwachsenen-Profile können keine Medienzeit eintauschen.');
   const target = req.body?.target === 'pc' ? 'pc' : 'other';
   if (target === 'pc' && !pcTimeFor(child)) throw fail(400, 'Für diesen PC gibt es noch keine Tickets.');
-  res.json(requestTicket(child.id, Number(req.body?.minutes), target));
+  const requested = requestTicket(child.id, Number(req.body?.minutes), target);
+  notifyTicket(child, requested); // ohne await: Das Kind wartet nicht auf den Push-Dienst
+  res.json(requested);
 });
 
 app.post('/api/children/:id/tickets/:ticket/cancel', (req, res) => {
@@ -481,6 +484,21 @@ parent.post('/tickets/:id', async (req, res) => {
   if (status === 'approved' && t?.status === 'pending' && t.target === 'pc') booking = await bookPcTime(t);
   const result = decideTicket(id, status, { booked: !!booking });
   res.json({ ...result, booking: booking ? { endsAt: booking.account?.ends_at ?? null, remainingSeconds: booking.account?.remaining_seconds ?? null } : null });
+});
+
+// Benachrichtigungen bei neuen Tickets, für jedes Gerät einzeln (endpoint = Adresse des Geräts beim Push-Dienst)
+parent.post('/push/status', (req, res) => {
+  res.json(pushStatus(req.body?.endpoint));
+});
+parent.post('/push/subscribe', (req, res) => {
+  res.json(subscribePush(req.body));
+});
+parent.post('/push/unsubscribe', (req, res) => {
+  res.json(unsubscribePush(req.body?.endpoint));
+});
+parent.post('/push/test', async (req, res) => {
+  await sendTestPush(req.body?.endpoint);
+  res.json({ ok: true });
 });
 
 parent.post('/reports/:id/resolve', (req, res) => {

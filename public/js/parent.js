@@ -4,6 +4,7 @@ import { faceOf } from './avatar.js';
 import { CATS, SKINS, avatarSvg, avatarText } from './avatar-data.js';
 import { RARITIES, rarityLevel } from './lootbox.js';
 import { THEMES, DEFAULT_THEME } from './themes.js';
+import { pushState, enablePush, disablePush, testPush, clearTicketNotifications } from './push.js';
 
 const AVATARS = [...Object.keys(CATS).map((k) => `cat:${k}`), '🦊', '🐼', '🐯', '🦁', '🐸', '🐙', '🦄', '🐲', '🐧', '🐨', '🦖', '🐱', '🐶', '🚀', '⚽', '🎮'];
 const KIND = { session: 'Übung', bonus: 'Bonus', badge: 'Abzeichen', ticket: 'Ticket', refund: 'Rückgabe', manual: 'Eltern', system: 'Hinweis', lootbox: 'Lootbox', streak: 'Serie', week: 'Wochenkarte' };
@@ -95,7 +96,8 @@ function loginView(root, rest, reloadMeta) {
 // ================================================================ Übersicht
 
 async function dashboard(root, render, reloadMeta) {
-  const data = await papi('/overview');
+  const [data, push] = await Promise.all([papi('/overview'), pushState(papi)]);
+  clearTicketNotifications();
   const refresh = () => dashboard(root, render, reloadMeta);
 
   const decide = async (id, status) => {
@@ -239,12 +241,55 @@ async function dashboard(root, render, reloadMeta) {
       h('a.btn.ghost.small', { href: '#/parent/log' }, 'Ganzes Fahrtenbuch →')), 'dash.recent'),
     foldable(boostPanel(data, refresh), 'dash.boost'),
     foldable(dayLimitPanel(data, refresh), 'dash.dayLimits'),
+    foldable(pushPanel(push), 'dash.push', { open: push === 'off' }),
     foldable(settingsForm, 'dash.settings', { open: false }),
     foldable(addForm, 'dash.add', { open: false }),
     // Solange die PIN noch 1234 ist, bleibt der Kasten offen – der Hinweis oben verweist darauf.
     data.pinIsDefault ? pinForm : foldable(pinForm, 'dash.pin', { open: false }),
     foldable(contentPanel, 'dash.content', { open: false })
   );
+}
+
+// ================================================================ Benachrichtigungen
+
+const PUSH_TEXT = {
+  on: 'Dieses Gerät meldet sich, sobald ein neues Ticket wartet.',
+  off: 'Möchtest du auf diesem Gerät eine Benachrichtigung bekommen, wenn ein neues Ticket wartet? Das klappt auch, wenn die Lernwelt zu ist.',
+  denied: 'Benachrichtigungen sind für die Lernwelt auf diesem Gerät gesperrt. Du kannst sie in den Einstellungen der App oder des Browsers erlauben und danach hierher zurückkommen.',
+  insecure: 'Benachrichtigungen gehen nur über HTTPS. Öffne die Lernwelt über ihre https-Adresse, dann kannst du sie hier einschalten.',
+  unsupported: 'Dieser Browser kann keine Benachrichtigungen empfangen. Auf iPhone und iPad geht es nur, wenn die Seite auf dem Home-Bildschirm liegt.',
+  error: 'Der Stand der Benachrichtigungen ließ sich gerade nicht abfragen. Lade die Seite später noch einmal.',
+};
+
+/** Benachrichtigungen bei neuen Tickets, gilt nur für dieses Gerät (Stand siehe pushState in push.js). */
+function pushPanel(state) {
+  const body = h('div');
+  const button = (label, cls, action, done) => {
+    const btn = h('button.btn.small', {
+      class: cls,
+      type: 'button',
+      onclick: async () => {
+        btn.disabled = true;
+        btn.textContent = 'Einen Moment …'; // das erste Einschalten kann eine Viertelminute dauern
+        try {
+          show((await action(papi)) ?? 'on');
+          if (done) toast(done);
+        } catch (err) {
+          toast(err.message);
+          show(await pushState(papi));
+        }
+      },
+    }, label);
+    return btn;
+  };
+  const show = (s) => body.replaceChildren(
+    h('p', PUSH_TEXT[s]),
+    h('div', { style: { display: 'flex', gap: '8px', flexWrap: 'wrap' } },
+      s === 'off' ? button('Auf diesem Gerät einschalten', 'go', enablePush) : null,
+      s === 'on' ? button('Test schicken', 'ghost', testPush, 'Test ist unterwegs.') : null,
+      s === 'on' ? button('Ausschalten', 'ghost', disablePush) : null));
+  show(state);
+  return h('section.panel', h('h2', '🔔 Benachrichtigungen'), body);
 }
 
 // ================================================================ Gemeldete Fragen

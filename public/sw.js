@@ -34,3 +34,21 @@ self.addEventListener('fetch', (event) => {
       )
   );
 });
+
+// Benachrichtigung an die Eltern: Ein neues Ticket wartet (siehe server/push.js).
+// Gleicher tag = die neue Meldung ersetzt die alte, meldet sich aber noch einmal (renotify).
+self.addEventListener('push', (event) => {
+  const { title = 'Lernwelt', body = '', tag = 'tickets' } = event.data?.json() ?? {};
+  event.waitUntil(self.registration.showNotification(title, { body, tag, renotify: true, icon: '/icon-192.png', lang: 'de' }));
+});
+
+// Antippen öffnet den Elternbereich, am liebsten in der schon offenen App
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil((async () => {
+    const [open] = await self.clients.matchAll({ type: 'window' });
+    if (!open) return self.clients.openWindow('/#/parent');
+    open.postMessage({ type: 'open', hash: '#/parent' });
+    return open.focus();
+  })());
+});
