@@ -1,0 +1,38 @@
+{
+  "id": "story-tims-day",
+  "line": "geschichten",
+  "order": 1,
+  "title": "Tim's day",
+  "subtitle": "Lückentext: ein Schultag",
+  "icon": "🎒",
+  "card": "be-**cause**, home-**work**, We-**dnes**-day: Lange Wörter schreiben sich leichter in Stücken.",
+  "explain": [
+    { "p": "Hier wartet eine kurze Geschichte mit **sechs Lücken**. Das deutsche Wort steht in Klammern dahinter. Der Text füllt sich Lücke für Lücke." },
+    { "p": "Drei Wörter daraus schreibt man anders, als man sie hört:" },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**Wednesday**", "Mittwoch", "Das **d** in der Mitte hört man nicht: We**d**-nes-day"],
+      ["**friends**", "Freunde", "**i** vor **e**, und am Schluss steht **end**: fri-end"],
+      ["**breakfast**", "Frühstück", "break + fast, mit **ea**"]
+    ] } },
+    { "tip": "Steht ein englisches Verb in Klammern, zum Beispiel (go), ist die passende Form gefragt: I go, aber he **goes**." }
+  ],
+  "story": {
+    "title": "Tim's day",
+    "text": [
+      "It is ___, and Tim gets up at seven o'clock.",
+      "He has ___ with his little sister.",
+      "At school he likes English ___ his teacher is funny.",
+      "After school he ___ home by bus.",
+      "He does his ___ in the kitchen.",
+      "In the evening he plays basketball with his ___."
+    ]
+  },
+  "exercises": [
+    { "id": "wednesday", "answer": "Wednesday", "hint": "Mittwoch", "options": ["Wednesday", "Thursday", "Tuesday", "Monday"], "explain": "We**d**-nes-day: Das **d** hört man nicht. Wochentage schreibt man groß." },
+    { "id": "breakfast", "answer": "breakfast", "hint": "Frühstück", "options": ["breakfast", "lunch", "dinner", "bread"], "explain": "break + fast = **breakfast**, mit **ea**." },
+    { "id": "because", "answer": "because", "hint": "weil", "options": ["because", "between", "without", "maybe"], "explain": "be + **cause**: Hinten steht **-ause**, auch wenn man ein o hört." },
+    { "id": "goes", "answer": "goes", "hint": "go", "form": true, "options": ["goes", "go", "gos", "going"], "explain": "Tim = he. Bei he/she/it bekommt go ein **-es**: he go**es**." },
+    { "id": "homework", "answer": "homework", "hint": "Hausaufgaben", "options": ["homework", "housework", "timetable", "lesson"], "explain": "home + work = **homework**. Ein Wort und immer ohne -s." },
+    { "id": "friends", "answer": "friends", "hint": "Freunde", "options": ["friends", "families", "parents", "pets"], "explain": "fri-**end**-s: erst **i**, dann **e**. Mehrere Freunde bekommen ein **-s**." }
+  ]
+}

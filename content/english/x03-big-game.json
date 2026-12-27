@@ -1,0 +1,39 @@
+{
+  "id": "story-big-game",
+  "line": "geschichten",
+  "order": 3,
+  "title": "The big game",
+  "subtitle": "Lückentext: Basketball",
+  "icon": "🏀",
+  "card": "try → she **tries**: Aus Konsonant + y wird **-ies**.",
+  "explain": [
+    { "p": "Heute ist Mias großes Basketballspiel. In der Geschichte fehlen **sechs Wörter**, das deutsche Wort steht in Klammern." },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**Saturday**", "Samstag", "Sa-**tur**-day, mit **u** in der Mitte"],
+      ["**trainers**", "Turnschuhe", "wie train (Zug) + **ers**"],
+      ["**noise**", "Lärm", "n-**oi**-s-**e**: mit oi und einem **e** am Ende"],
+      ["**ice cream**", "Eis", "zwei Wörter: ice + cr**ea**m"]
+    ] } },
+    { "tip": "Bei he/she/it wird aus Konsonant + y ein **-ies**: I try → she tr**ies**." }
+  ],
+  "story": {
+    "title": "The big game",
+    "text": [
+      "Today is ___, and Mia has got a basketball game.",
+      "Her new ___ are red and white.",
+      "Her ___ and her brother are there, too.",
+      "There is a lot of ___ in the gym.",
+      "Mia doesn't always get the ball, but she always ___ again.",
+      "After the game her team eats ___.",
+      "What a great day!"
+    ]
+  },
+  "exercises": [
+    { "id": "saturday", "answer": "Saturday", "hint": "Samstag", "options": ["Saturday", "Sunday", "Thursday", "Friday"], "explain": "Sa-**tur**-day. Wochentage schreibt man groß." },
+    { "id": "trainers", "answer": "trainers", "accept": ["sneakers"], "hint": "Turnschuhe", "options": ["trainers", "trousers", "teachers", "gloves"], "explain": "train + ers = **trainers**. Zwei Schuhe, darum mit **-s**." },
+    { "id": "parents", "answer": "parents", "hint": "Eltern", "options": ["parents", "grandparents", "friends", "cousins"], "explain": "par-**ent**-s: Mutter und Vater sind zwei, darum mit **-s**." },
+    { "id": "noise", "answer": "noise", "hint": "Lärm", "options": ["noise", "nose", "nice", "music"], "explain": "n-**oi**-s-e. Ohne das i wäre es nose, die Nase." },
+    { "id": "tries", "answer": "tries", "hint": "try", "form": true, "options": ["tries", "trys", "try", "tryes"], "explain": "Konsonant + y wird bei she zu **-ies**: try → tr**ies**." },
+    { "id": "ice-cream", "answer": "ice cream", "hint": "Eis", "options": ["ice cream", "biscuits", "crisps", "cake"], "explain": "Zwei Wörter: **ice** (Eis) + **cream** (Sahne)." }
+  ]
+}

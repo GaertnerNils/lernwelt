@@ -1,0 +1,39 @@
+{
+  "id": "story-hungry-cat",
+  "line": "geschichten",
+  "order": 4,
+  "title": "The hungry cat",
+  "subtitle": "Lückentext: Katze vor dem Kühlschrank",
+  "icon": "🐈‍⬛",
+  "card": "beau-ti-ful: drei Stücke, vorne **eau**, hinten nur **ein l**.",
+  "explain": [
+    { "p": "Emmas Katze hat morgens nur eins im Kopf. In der Geschichte fehlen **sechs Wörter**, das deutsche Wort steht in Klammern." },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**eyes**", "Augen", "**e-y-e**: vorne und hinten ein e, in der Mitte das y"],
+      ["**chair**", "Stuhl", "**ch** + **air** (Luft)"],
+      ["**fridge**", "Kühlschrank", "fri-**dge**, das d hört man kaum"],
+      ["**beautiful**", "wunderschön", "**beau**-ti-ful, hinten nur ein l"]
+    ] } },
+    { "tip": "Lange Wörter schreiben sich leichter in Stücken: beau – ti – ful." }
+  ],
+  "story": {
+    "title": "The hungry cat",
+    "text": [
+      "Emma has got a black cat with green ___.",
+      "At night it sleeps on a ___ in the living room.",
+      "In the ___ the cat is very hungry.",
+      "It sits in front of the ___ and waits.",
+      "Emma ___ the door and gets some fish.",
+      "Now the cat is happy.",
+      "Emma thinks it is a ___ cat."
+    ]
+  },
+  "exercises": [
+    { "id": "eyes", "answer": "eyes", "hint": "Augen", "options": ["eyes", "ears", "legs", "eggs"], "explain": "one **eye**, two eye**s**: e-y-e und dann das -s." },
+    { "id": "chair", "answer": "chair", "hint": "Stuhl", "options": ["chair", "desk", "shelf", "stairs"], "explain": "**ch** + **air** = chair." },
+    { "id": "morning", "answer": "morning", "hint": "Morgen", "options": ["morning", "evening", "afternoon", "weekend"], "explain": "morn + **ing**, wie in Good **morning**!" },
+    { "id": "fridge", "answer": "fridge", "accept": ["refrigerator"], "hint": "Kühlschrank", "options": ["fridge", "cupboard", "sink", "dishwasher"], "explain": "fri-**dge**: Das **d** vor dem g hört man kaum." },
+    { "id": "opens", "answer": "opens", "hint": "open", "form": true, "options": ["opens", "open", "openes", "opening"], "explain": "Emma = she. Bei he/she/it kommt ein **-s** ans Verb: she open**s**." },
+    { "id": "beautiful", "answer": "beautiful", "hint": "wunderschön", "options": ["beautiful", "boring", "difficult", "friendly"], "explain": "**beau**-ti-**ful**: vorne eau, hinten nur ein **l**." }
+  ]
+}
