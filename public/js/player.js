@@ -30,6 +30,9 @@ const shuffle = (arr) => {
  */
 export function runRide(root, session, { childId, subject = null, lineColor, train: trainIcon = W.icons.ride, card = null, onExit, onMap = onExit, onAgain, onNext }) {
   const lang = session.speechLang;
+  // Lückentext: der ganze Text und die Wörter, die schon drinstehen (Nummer der Lücke -> Wort)
+  const story = session.story ?? null;
+  const storyWords = new Map((story?.filled ?? []).map((w, i) => [i, w]));
   const total = session.questions.length;
   const queue = session.questions.map((q) => ({ q, retry: false }));
   const status = new Array(total).fill(null);
@@ -158,6 +161,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     if (retry) reshuffle(q);
 
     const listenOnly = q.audio && !q.text;
+    // Im Lückentext steht das Eingabefeld direkt in der Lücke.
+    const slot = story && q.gap != null ? h('span.gap-slot') : null;
     const card = h('article.qcard',
       h('.prompt',
         h('span', q.prompt),
@@ -167,17 +172,44 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
         ? canSpeak()
           ? listenBtns(q.audio, true)
           : h('.qtext', q.audio)
+        : slot ? storyText(q.gap, slot)
         : q.text ? h('.qtext', { html: gapText(q.text) }) : null,
       q.sound ? h('button.listen-btn', { type: 'button', 'aria-label': 'Anhören', onclick: () => playMusic(q.sound) }, '🎵') : null,
       q.map ? mapFigure(q.map.src, { mark: q.map.mark }) : null,
       q.textDe ? h('p.qde', `🇩🇪 ${q.textDe}`) : null,
-      q.hint ? h('span.qhint', { html: `Hilfe: ${md(q.hint)}` }) : null,
-      h('.answer-area', answerArea(q)));
+      q.hint && !slot ? h('span.qhint', { html: `Hilfe: ${md(q.hint)}` }) : null,
+      h('.answer-area', answerArea(q, slot)));
 
     stage.replaceChildren(card);
     if (q.autoplay) setTimeout(() => say(q.audio), 250);
     if (q.sound) setTimeout(() => playMusic(q.sound), 350);
     card.querySelector('input')?.focus();
+  }
+
+  /** Der Lückentext: fertige Wörter stehen drin, hinter offenen Lücken steht das deutsche Wort. slot: Platz für die Lücke now. */
+  function storyText(now, slot = null) {
+    let i = -1;
+    return h('.qtext.story', { lang: lang?.slice(0, 2) },
+      story.title ? h('strong.story-title', story.title) : null,
+      story.text.map((sentence) => {
+        const [before, after] = sentence.split(/_{3,}/);
+        if (after == null) return `${sentence} `;
+        i++;
+        const word = i === now ? null : storyWords.get(i);
+        if (word != null) return [before, h('strong.story-word', word), `${after} `];
+        return [before, i === now && slot ? slot : h('span.gap', '\u00a0'),
+          story.hints[i] ? h('span.gap-de', { lang: 'de' }, ` (${story.hints[i]})`) : null, `${after} `];
+      }));
+  }
+
+  /** Am Ziel: der fertige Text zum Lesen und Anhören – nur wenn alle Wörter drinstehen (nicht nach einer kurzen Fahrt). */
+  function storyPanel() {
+    if (!story || storyWords.size < story.hints.length) return null;
+    let i = 0;
+    const full = story.text.map((t) => t.replace(/_{3,}/, () => storyWords.get(i++)));
+    return h('section.panel', { style: { textAlign: 'left' } },
+      h('h2', '📖 Dein fertiger Text', lang && canSpeak() ? listenBtns(full) : null),
+      storyText(null));
   }
 
   function reshuffle(q) {
@@ -192,10 +224,10 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     }
   }
 
-  function answerArea(q) {
+  function answerArea(q, slot) {
     switch (q.type) {
       case 'choice': return choiceArea(q);
-      case 'input': return inputArea(q);
+      case 'input': return inputArea(q, slot);
       case 'order': return orderArea(q);
       case 'match': return matchArea(q);
       case 'multi': return multiArea(q);
@@ -263,7 +295,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     return h('.multi', groups.map((g) => g.el));
   }
 
-  function inputArea(q) {
+  function inputArea(q, slot = null) {
     const input = h('input.type-in', {
       type: 'text',
       autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
@@ -272,6 +304,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       placeholder: q.placeholder ?? '',
       'aria-label': 'Deine Antwort',
     });
+    // Im Lückentext wächst die Knopfleiste mit den Hilfen – die Lücke soll dabei sichtbar bleiben.
+    const keepInView = () => { if (slot) input.scrollIntoView({ block: 'center' }); };
     const check = async () => {
       if (busy) return;
       if (!input.value.trim()) {
@@ -287,9 +321,12 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
         input.readOnly = false;
         input.classList.add('almost', 'shake');
         setTimeout(() => input.classList.remove('shake'), 350);
+        if (switchRow) switchRow.hidden = false;
+        if (!res.almost) tryHint.textContent = '🤔 Noch nicht ganz. Magst du es nochmal probieren – oder lieber auswählen? Beides gibt noch einen halben Punkt.';
         if (res.caseOnly) tryHint.textContent = '🤏 Fast! Alle Buchstaben stimmen. Groß oder klein – was meinst du? Dann gibt es noch einen halben Punkt.';
         tryHint.hidden = false;
-        return input.focus();
+        input.focus();
+        return keepInView();
       }
       input.classList.remove('almost');
       input.classList.add(res.correct ? 'right' : 'wrong');
@@ -316,6 +353,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
                 retry ? null : h('span.muted.small', 'Mit Tipp gibt es ½ Punkt.'));
               maskLine.hidden = false;
               input.focus();
+              keepInView();
             } catch (err) {
               btn.disabled = false;
               toast(err.message);
@@ -325,8 +363,9 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       : null;
     // Schreiben ist ein Angebot, kein Muss: Bei Aufgaben, die vom Auswählen zum Schreiben gekommen sind (recall),
     // holt „Lieber auswählen?“ die Antworten zurück – dann gibt es wie beim Tipp ½ Punkt.
-    const switchRow = q.canChoose
-      ? h('p.switch-row', h('button.btn.ghost.small.switch-btn', {
+    // chooseLater (Lückentexte): erst nach dem ersten falschen Versuch, also bei der Wiederholung am Ende gleich.
+    const switchRow = q.canChoose || q.chooseLater
+      ? h('p.switch-row', { hidden: !!q.chooseLater && !retry }, h('button.btn.ghost.small.switch-btn', {
           type: 'button',
           onclick: async (e) => {
             const btn = e.currentTarget;
@@ -337,7 +376,10 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
               q.options = options;
               document.querySelectorAll('.dock').forEach((el) => el.remove());
               onEnter = null;
-              stage.querySelector('.answer-area')?.replaceChildren(choiceArea(q));
+              slot?.replaceChildren(h('span.gap.now', '\u00a0'));
+              const area = stage.querySelector('.answer-area');
+              area?.replaceChildren(choiceArea(q));
+              if (slot) area?.scrollIntoView({ block: 'end' });
             } catch (err) {
               btn.disabled = false;
               toast(err.message);
@@ -347,6 +389,12 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
       : null;
     onEnter = check;
     dock(hintBtn, h('button.btn.line.big', { type: 'button', onclick: check }, 'Prüfen'));
+    if (slot) {
+      // Unter dem langen Text würden die Hilfen hinter der Knopfleiste verschwinden – darum stehen sie in der Leiste.
+      slot.replaceChildren(input);
+      [...document.querySelectorAll('.dock')].at(-1).prepend(h('.dock-help', tryHint, maskLine, switchRow));
+      return session.spelling ? letterKeys(input) : null;
+    }
     return [input, session.spelling ? letterKeys(input) : null, tryHint, maskLine, switchRow];
   }
 
@@ -921,7 +969,8 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
     updateTrack();
     // Mehrere Lücken (z. B. ___ · ___ = 144) bekommen alle dieselbe Lösung.
     if (res.solution) {
-      for (const gap of stage.querySelectorAll('.qtext .gap')) {
+      if (story && q.gap != null) storyWords.set(q.gap, res.solution);
+      for (const gap of stage.querySelectorAll(story ? '.qtext .gap.now' : '.qtext .gap')) {
         gap.textContent = res.correct && q.type === 'input' ? String(answer).trim() : res.solution;
         gap.classList.add('filled');
       }
@@ -1194,6 +1243,7 @@ export function runRide(root, session, { childId, subject = null, lineColor, tra
           [1, 2, 3].map((i) => h('span', { class: i <= result.rating ? 'on' : 'off' }, '★'))),
         h('p.score', `${fmtScore(result.correct)} von ${result.total} beim ersten Versuch richtig${result.correct % 1 ? ' (½ = mit Hilfe geschafft)' : ''}. ${sub}`),
         comboLine),
+      storyPanel(),
       missPanel(),
       ...panels,
       h('section.panel', { style: { textAlign: 'left' } },

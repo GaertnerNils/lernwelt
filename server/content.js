@@ -86,6 +86,7 @@ export async function loadContent() {
       unit.explain ??= [];
       // Mehrteilige Auswahl ("multi"): Die Antwort sind alle Teil-Antworten, z. B. „Niedersachsen · Hannover“.
       for (const ex of unit.exercises) if (ex.type === 'multi' && Array.isArray(ex.parts)) ex.answer ??= ex.parts.map((p) => p.answer).join(' · ');
+      prepareStory(unit);
       units.push(unit);
       validateUnit(meta, unit, file, problems, subjectDir);
     }
@@ -119,6 +120,21 @@ function readJson(file, problems) {
     problems.push(`${path.relative(activeDir, file)}: ${err.message}`);
     return null;
   }
+}
+
+/**
+ * Lückentext ("story"): eine kurze Geschichte, in der das Kind die fehlenden Wörter selbst schreibt.
+ * "text" ist eine Liste von Sätzen mit höchstens einer Lücke, "exercises" sind die Lücken der Reihe nach. Den Satz (q)
+ * bekommt jede Lücke von hier – so steht sie im Fehler-Training und im Endbahnhof auch allein.
+ */
+function prepareStory(unit) {
+  if (!Array.isArray(unit.story?.text)) return;
+  const sentences = unit.story.text.filter((t) => /_{3,}/.test(t));
+  unit.exercises.forEach((ex, i) => {
+    ex.type ??= 'input';
+    ex.q ??= sentences[i];
+    ex.gap = i;
+  });
 }
 
 function validateUnit(meta, unit, file, problems, subjectDir) {
@@ -158,6 +174,19 @@ function validateUnit(meta, unit, file, problems, subjectDir) {
   else if (unit.generator) checkGenerator(unit, where, problems);
   if (!unit.generator && unit.vocab.length + unit.exercises.length < 5) problems.push(`${where}: weniger als 5 Aufgaben`);
 
+  if (unit.story) {
+    const text = unit.story.text;
+    if (!unit.story.title || !Array.isArray(text) || !text.every((t) => typeof t === 'string')) {
+      problems.push(`${where}: "story" braucht "title" und "text" (eine Liste von Sätzen)`);
+    } else {
+      const gaps = text.map((t) => (t.match(/_{3,}/g) ?? []).length);
+      if (gaps.some((n) => n > 1)) problems.push(`${where}: Im Lückentext darf jeder Satz höchstens eine Lücke haben`);
+      if (gaps.reduce((a, n) => a + n, 0) !== unit.exercises.length) problems.push(`${where}: Der Lückentext braucht genau so viele Lücken wie "exercises"`);
+      if (unit.vocab.length || unit.exercises.some((ex) => ex.type !== 'input')) problems.push(`${where}: Eine Station mit "story" hat nur Lücken (input), keine anderen Aufgaben`);
+      if (unit.exercises.some((ex) => !ex.hint)) problems.push(`${where}: Jede Lücke im Lückentext braucht "hint" (das deutsche Wort) – sonst passen oft mehrere Wörter`);
+    }
+  }
+
   const seen = new Set();
   for (const v of unit.vocab) {
     if (!v.en || !v.de) problems.push(`${where}: Vokabel ohne en/de: ${JSON.stringify(v)}`);
@@ -186,6 +215,8 @@ function validateUnit(meta, unit, file, problems, subjectDir) {
     if (ex.answer == null) problems.push(`${where}: Aufgabe ohne "answer": ${JSON.stringify(ex)}`);
     if (ex.type === 'choice' && !ex.options?.includes(ex.answer))
       problems.push(`${where}: Antwort "${ex.answer}" steht nicht in options: ${JSON.stringify(ex)}`);
+    if (ex.type === 'input' && ex.options && (!ex.options.includes(ex.answer) || new Set(ex.options.map((o) => normalize(o))).size !== ex.options.length))
+      problems.push(`${where}: "options" (Auswahl nach dem ersten Versuch) braucht "answer" und keine Doppelten: ${JSON.stringify(ex)}`);
     if (ex.type === 'order' && !ex.de && !ex.q) problems.push(`${where}: order-Aufgabe braucht "de" oder "q"`);
     if (ex.map) checkMap(ex.map, ex.mark ? [ex.mark] : []);
     if (ex.sound) checkSound(ex.sound);

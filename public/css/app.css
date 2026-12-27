@@ -513,6 +513,20 @@ a.werkstatt-card .sc-go { font-size: 1.8rem; color: var(--muted); line-height: 1
   display: inline-block; min-width: 3.2em; border-bottom: 4px solid var(--line); margin: 0 4px;
   color: var(--line); text-align: center;
 }
+/* Lückentext: der ganze Text, das Eingabefeld steht direkt in der Lücke */
+.qtext.story { font-size: clamp(1.1rem, 3.6vw, 1.3rem); font-weight: 500; line-height: 2.1; }
+.story-title { display: block; line-height: 1.4; margin-bottom: 6px; }
+.story-word { color: var(--go); }
+.story .gap { min-width: 4em; border-bottom-width: 3px; border-bottom-color: var(--rule); line-height: 1.3; }
+.story .gap.now { border-bottom-color: var(--line); }
+.story .gap-de { color: var(--muted); font-size: 0.85em; }
+.story .gap-slot .type-in {
+  display: inline-block; width: 8.5em; max-width: 100%; min-height: 48px; padding: 4px 10px; margin: 2px 4px;
+  font-size: 1.2rem; border-color: var(--line); vertical-align: middle;
+}
+.story .gap-slot .type-in.right { border-color: var(--go); }
+.story .gap-slot .type-in.wrong { border-color: var(--signal); }
+.story .gap-slot .type-in.almost { border-color: var(--star); }
 .qde { color: var(--muted); margin: 4px 0 0; }
 
 /* Karten (Geographie) */
@@ -1363,6 +1377,12 @@ table.data.units td:last-child { min-width: 190px; }
 .mc.blank { border: 2px dashed var(--rule); }
 /* „Lieber auswählen?“ unter dem Eingabefeld: Schreiben ist ein Angebot */
 .switch-row { margin: 10px 0 0; }
+.switch-row[hidden] { display: none; }
+/* Lückentext: Hinweis, Tipp und „Lieber auswählen?“ über den Knöpfen */
+.dock-help { max-width: 720px; margin: 0 auto; }
+.dock-help > * { margin: 0 0 10px; }
+.ride:has(.story) { padding-bottom: 220px; }
+.ride:has(.story) .answer-area { scroll-margin-bottom: 24px; }
 
 /* „Das sitzt“: was an mehreren Tagen mit Pausen richtig war */
 .known-line { font-weight: 600; color: var(--ink-2); }

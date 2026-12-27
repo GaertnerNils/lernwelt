@@ -5,6 +5,7 @@
   "order": 1,
   "speechLang": "en-GB",
   "lines": [
+    { "id": "geschichten", "name": "Geschichten-Linie", "short": "Geschichten", "color": "#00796B", "examCount": 10 },
     { "id": "uebersetzer", "name": "Übersetzer-Linie", "short": "Übersetzer", "color": "#2F5D50" },
     { "id": "signal", "name": "Signalwort-Linie", "short": "Signalwörter", "color": "#E65100" },
     { "id": "karten", "name": "Karteikarten-Linie", "short": "Karteikarten", "color": "#00695C" },

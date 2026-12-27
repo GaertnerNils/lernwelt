@@ -589,21 +589,24 @@ if ('speechSynthesis' in window) {
 
 export const canSpeak = () => 'speechSynthesis' in window;
 
-/** slow: deutlich langsamer (🐢), z. B. beim Diktat. */
+/** slow: deutlich langsamer (🐢), z. B. beim Diktat. text: auch eine Liste von Sätzen – lange Texte brechen manche Stimmen sonst ab. */
 export function speak(text, lang = 'en-GB', { slow = false } = {}) {
   if (!canSpeak() || !text) return;
   const synth = window.speechSynthesis;
   synth.cancel();
-  const u = new SpeechSynthesisUtterance(String(text).replace(/\*\*/g, ''));
-  u.lang = lang;
-  u.rate = slow ? 0.55 : 0.88;
   const base = lang.slice(0, 2);
-  u.voice =
+  const voice =
     voices.find((v) => v.lang === lang && /natural|online|google/i.test(v.name)) ||
     voices.find((v) => v.lang === lang) ||
     voices.find((v) => v.lang?.startsWith(base)) ||
     null;
-  synth.speak(u);
+  for (const part of [text].flat()) {
+    const u = new SpeechSynthesisUtterance(String(part).replace(/\*\*/g, ''));
+    u.lang = lang;
+    u.rate = slow ? 0.55 : 0.88;
+    u.voice = voice;
+    synth.speak(u);
+  }
 }
 
 // ---------------------------------------------------------------- Töne

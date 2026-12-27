@@ -90,6 +90,19 @@ function chooseForBlitz(candidates, stats, n) {
   return out.slice(0, n);
 }
 
+/**
+ * Lückentext: Die Lücken bleiben in der Reihenfolge der Geschichte. Eine kurze Fahrt nimmt ein Stück am Stück –
+ * dort, wo noch am meisten zu üben ist (sonst kämen bei 3er-Fahrten immer nur die ersten drei Lücken dran).
+ */
+function chooseForStory(candidates, stats, n) {
+  const today = localDay();
+  const p = candidates.map((c) => priority(stats.get(c.key), today));
+  const weight = (start) => p.slice(start, start + n).reduce((a, x) => a + x, 0);
+  let best = 0;
+  for (let i = 1; i + n <= candidates.length; i++) if (weight(i) > weight(best)) best = i;
+  return candidates.slice(best, best + n);
+}
+
 function unitCandidates(subjectId, unit, count) {
   if (unit.generator) {
     const gen = getGenerator(unit.generator);
@@ -264,7 +277,10 @@ function exerciseQuestion(subjectId, cand, canSpeak, stat = null, mode = 'unit')
   }
   return {
     ...base,
-    pub: { type: 'input', prompt: ex.task ?? 'Welches Wort fehlt?', text: ex.q, textDe: ex.de ?? null, map, hint: ex.hint ?? null, placeholder: ex.placeholder ?? '…', numeric: !!ex.numeric, ...dictation },
+    // "options" an einer Schreib-Aufgabe: „Lieber auswählen?“ gibt es erst nach dem ersten falschen Versuch.
+    // "form": Geübt wird die Endung (go → goes) – „ein Buchstabe stimmt noch nicht“ würde hier zu viel verraten.
+    ...(ex.options ? { choices: shuffle(ex.options), form: !!ex.form } : null),
+    pub: { type: 'input', prompt: ex.task ?? 'Welches Wort fehlt?', ...(ex.options ? { chooseLater: true } : null), ...(ex.gap != null ? { gap: ex.gap } : null), text: ex.q, textDe: ex.de ?? null, map, hint: ex.hint ?? null, placeholder: ex.placeholder ?? '…', numeric: !!ex.numeric, ...dictation },
     expected: [ex.answer, ...(ex.accept ?? [])], qtype: 'input',
   };
 }
@@ -339,6 +355,7 @@ export function startSession({ childId, subjectId, unitId, line: lineId, topic: 
   const chosen =
     mode === 'blitz' ? chooseForBlitz(candidates, stats, count)
     : mode === 'exam' ? takeDistinct(shuffle(candidates), count, !canSpeak) // Prüfung: bunt gemischt über die ganze Linie
+    : unit?.story ? chooseForStory(candidates, stats, count)
     : choose(candidates, stats, withMatch ? count - 1 : count, !canSpeak);
 
   const questions = chosen.map((c) => {
@@ -406,9 +423,21 @@ export function startSession({ childId, subjectId, unitId, line: lineId, topic: 
     // copy: nach einem Fehler die Lösung einmal abschreiben – bei Vokabeln und Schulkarten, wo es um die Schreibweise geht
     // canHint: es gibt den Tipp-Knopf (erster Buchstabe und Länge, dann höchstens ½ Punkt)
     questions: session.questions.map((q, i) => ({
-      id: i, unit: q.unitId, copy: q.kind === 'vocab' || !!subject.units.get(q.unitId)?.typePhrases || (spelling && q.hintable), canHint: q.hintable, ...q.pub,
+      id: i, unit: q.unitId, copy: q.kind === 'vocab' || (q.pub.chooseLater && q.hintable) || !!subject.units.get(q.unitId)?.typePhrases || (spelling && q.hintable), canHint: q.hintable, ...q.pub,
     })),
     units,
+    story: unit?.story ? publicStory(unit, questions) : null,
+  };
+}
+
+/** Der ganze Lückentext für die Fahrt. Beginnt eine kurze Fahrt mitten im Text, stehen die Wörter davor schon da. */
+function publicStory(unit, questions) {
+  const first = questions[0]?.pub.gap ?? 0;
+  return {
+    title: unit.story.title,
+    text: unit.story.text,
+    hints: unit.exercises.map((ex) => ex.hint ?? null),
+    filled: unit.exercises.slice(0, first).map((ex) => ex.answer),
   };
 }
 
@@ -502,6 +531,15 @@ export function answerQuestion(sessionId, qid, given) {
     s.combo = 0;
     log(false, true);
     return { correct: false, almost: true, caseOnly: !!result.caseOnly, tryAgain: true, firstTry: true, combo: 0 };
+  }
+
+  // Aufgaben mit Auswahl als Reserve (Lückentexte): Nach jedem ersten Fehlversuch darf das Kind es nochmal probieren
+  // oder lieber auswählen. Die Lösung kommt erst danach.
+  if (!q.answered && !q.secondChance && !result.correct && !result.skipped && q.pub.chooseLater && s.mode !== 'blitz') {
+    q.secondChance = true;
+    s.combo = 0;
+    log(false, true);
+    return { correct: false, almost: !!result.almost && !q.form, tryAgain: true, firstTry: true, combo: 0 };
   }
 
   const firstTry = !q.answered;
@@ -634,6 +672,7 @@ export function chooseQuestion(sessionId, qid) {
   const q = s.questions[qid];
   if (!q) throw httpError(400, 'Unbekannte Aufgabe.');
   if (!q.choices) throw httpError(400, 'Für diese Aufgabe gibt es keine Auswahl.');
+  if (q.pub.chooseLater && !q.secondChance && !q.answered) throw httpError(400, 'Die Auswahl gibt es nach dem ersten Versuch.');
   if (!q.answered) q.switched = true;
   return { options: q.choices };
 }

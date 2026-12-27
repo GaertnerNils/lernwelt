@@ -1,0 +1,39 @@
+{
+  "id": "story-creeper",
+  "line": "geschichten",
+  "order": 2,
+  "title": "Steve and the creeper",
+  "subtitle": "Lückentext: ein neues Haus",
+  "icon": "🟩",
+  "card": "one sheep, eight **sheep**: Das Schaf bleibt in der Mehrzahl gleich.",
+  "explain": [
+    { "p": "Steve baut ein Haus und bekommt nachts Besuch. In der Geschichte fehlen **sechs Wörter**, das deutsche Wort steht in Klammern." },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**house**", "Haus", "klingt fast wie im Deutschen, aber mit **ou** und einem **e** am Ende"],
+      ["**window**", "Fenster", "win-**dow**: Das **w** am Ende hört man nicht"],
+      ["**garden**", "Garten", "mit **d** statt t"],
+      ["**tired**", "müde", "tire + d, das **e** hört man kaum"]
+    ] } },
+    { "tip": "Manche Wörter sind in der Einzahl und Mehrzahl gleich: one fish, many **fish** – one sheep, two **sheep**." }
+  ],
+  "story": {
+    "title": "Steve and the creeper",
+    "text": [
+      "Steve builds a new ___ near the river.",
+      "It has got a red door and a big ___.",
+      "Behind it there is a ___ with flowers.",
+      "Steve has got eight ___ there.",
+      "At night he ___ a loud noise.",
+      "It is a green creeper!",
+      "But the creeper is ___ and goes home."
+    ]
+  },
+  "exercises": [
+    { "id": "house", "answer": "house", "hint": "Haus", "options": ["house", "horse", "home", "room"], "explain": "h-**ou**-s-**e**: Am Ende steht ein **e**, das man nicht hört." },
+    { "id": "window", "answer": "window", "hint": "Fenster", "options": ["window", "wall", "windy", "floor"], "explain": "win-**dow**: Am Ende steht ein **w**." },
+    { "id": "garden", "answer": "garden", "hint": "Garten", "options": ["garden", "kitchen", "playground", "hall"], "explain": "gar-**d**en: im Englischen mit **d**." },
+    { "id": "sheep", "answer": "sheep", "hint": "Schafe", "options": ["sheep", "sheeps", "ships", "chickens"], "explain": "one sheep, eight **sheep**: ohne -s, auch in der Mehrzahl." },
+    { "id": "hears", "answer": "hears", "hint": "hear", "form": true, "options": ["hears", "hear", "heares", "hearing"], "explain": "Steve = he. Bei he/she/it kommt ein **-s** ans Verb: he hear**s**." },
+    { "id": "tired", "answer": "tired", "hint": "müde", "options": ["tired", "hungry", "thirsty", "dirty"], "explain": "t-**ire**-d: Das **e** hört man kaum, es gehört aber dazu." }
+  ]
+}
