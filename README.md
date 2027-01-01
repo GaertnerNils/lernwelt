@@ -4,14 +4,14 @@ Eine kleine Lern-Webseite fürs Heimnetz. Dein Kind übt Englisch, Mathe, Deutsc
 
 ## Was drin ist
 
-**Englisch (Klasse 5, Grundlagen): 83 Stationen, gut 1000 Wörter und Aufgaben und der Satz-Trainer mit immer neuen Sätzen**
+**Englisch (Klasse 5, Grundlagen): 84 Stationen, gut 1000 Wörter und Aufgaben und der Satz-Trainer mit immer neuen Sätzen**
 
 Jede Linie hat 3 Stationen und danach den Endbahnhof. So ist eine Linie in ein paar Tagen geschafft, und die Lootbox dafür bleibt in Reichweite. Wörter und Grammatik sind nach Themen gemischt, die zusammenpassen.
 
 | Linie | Stationen |
 |---|---|
 | Geschichten-Linie | Vier Lückentexte zum Selberschreiben (Tim's day, Steve and the creeper, The big game, The hungry cat): kurze Geschichten mit je sechs Lücken, das deutsche Wort steht in Klammern. Geübt werden Wörter, die man anders schreibt, als man sie hört (Wednesday, because, friends, noise, fridge, beautiful), dazu je eine Verbform (go → goes, try → tries) |
-| Übersetzer-Linie | Vom Deutschen ins Englische: ich will = I want (will ist ein falscher Freund und heißt „werden“; das Verb rückt nach vorne: She wants to learn English), warten auf und zu spät kommen (wait for, be late, too oder to?), Wörter, die man anders schreibt, als man sie hört (because, friend, idea, answer, sure, noise) |
+| Übersetzer-Linie | Vom Deutschen ins Englische: ich will = I want (will ist ein falscher Freund und heißt „werden“; das Verb rückt nach vorne: She wants to learn English), warten auf und zu spät kommen (wait for, be late, too oder to?), Wörter, die man anders schreibt, als man sie hört (because, friend, idea, answer, sure, noise), Wörter, die gleich klingen oder fast gleich aussehen (to/too/two, no/know/now, so/sow, for/four, here/hear, see/sea, right/write, there/their) |
 | Signalwort-Linie | Present Progressive in zwei Schritten bauen (am/is/are + -ing, chase → chasing, swim → swimming), every day oder now? (erst das Signalwort suchen, Fragen mit is/does), an egg, an owl (auf das Wort direkt nach der Lücke schauen) |
 | Karteikarten-Linie | Die Vokabelkarten aus der Schule: Farben und Dinge, Verben mit „to“, kurze Sätze für jeden Tag |
 | Zimmer-Linie | Weitere Vokabelkarten: Rooms, Kitchen and bathroom, Furniture |

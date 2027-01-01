@@ -41,7 +41,7 @@
   "blitz": [
     {
       "id": "woerter", "title": "Wörter-Blitz", "icon": "⚡", "subtitle": "Englische Wörter so schnell du kannst", "types": ["choice"],
-      "units": ["uebersetzen-because", "karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "vokabel-subjects", "vokabel-at-break", "vokabel-quarter-to", "vokabel-typical", "vokabel-try-it", "vokabel-what-page", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
+      "units": ["uebersetzen-because", "klingt-gleich", "karten-dinge", "karten-tun", "karten-alltag", "karten-zimmer", "karten-kueche-bad", "karten-moebel", "karten-lucky", "karten-quiet", "karten-spelling", "karten-do-make", "karten-old-clock", "karten-lots-of-trees", "karten-off-we-go", "karten-in-a-hurry", "karten-helpful", "vokabel-subjects", "vokabel-at-break", "vokabel-quarter-to", "vokabel-typical", "vokabel-try-it", "vokabel-what-page", "test-schoolbag", "family-tree", "numbers","numbers-100", "colours", "days-months", "family", "school", "animals", "food", "body", "clothes", "home", "free-time", "verbs", "adjectives", "weather"]
     },
     {
       "id": "grammatik", "title": "Grammatik-Blitz", "icon": "🌩️", "subtitle": "Welche Form passt?", "types": ["choice"],

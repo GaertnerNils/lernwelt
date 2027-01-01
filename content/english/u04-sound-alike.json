@@ -1,0 +1,71 @@
+{
+  "id": "klingt-gleich",
+  "line": "uebersetzer",
+  "order": 4,
+  "title": "to, too or two?",
+  "subtitle": "Wörter, die gleich klingen oder fast gleich aussehen",
+  "icon": "👯",
+  "card": "Merke: **to** = zu, nach · **too** = auch, zu (viel) · **two** = 2. **no** = nein, kein · **know** = wissen · **now** = jetzt. **so** = so · **sow** = säen.",
+  "explain": [
+    { "p": "Manche englischen Wörter klingen genau gleich, und man schreibt sie trotzdem verschieden. Welches gemeint ist, verrät der **Satz**." },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**to**", "zu, nach", "zeigt die Richtung: **to** school"],
+      ["**too**", "auch; zu (viel)", "ein o **zu viel**: **too** late"],
+      ["**two**", "zwei", "**tw** wie in **tw**elve und **tw**enty"]
+    ] } },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**no**", "nein; kein", "das kürzeste der drei"],
+      ["**know**", "wissen, kennen", "klingt wie **no**, das **k** ist stumm"],
+      ["**now**", "jetzt", "klingt anders: reimt sich auf **cow** und **how**"]
+    ] } },
+    { "table": { "head": ["Wort", "Deutsch", "Trick"], "rows": [
+      ["**so**", "so; also", "wie im Deutschen"],
+      ["**sow**", "säen", "klingt wie **so**: **sow** seeds = Samen säen"]
+    ] } },
+    { "p": "Diese Paare klingen auch gleich:" },
+    { "table": { "head": ["Paar", "Deutsch", "Trick"], "rows": [
+      ["**for** – **four**", "für – vier", "f**ou**r hat vier Buchstaben"],
+      ["**here** – **hear**", "hier – hören", "in h**ear** steckt **ear**, das Ohr"],
+      ["**see** – **sea**", "sehen – Meer", "s**ee** hat zwei e, wie zwei Augen"],
+      ["**right** – **write**", "richtig, rechts – schreiben", "das **w** in **w**rite ist stumm"],
+      ["**there** – **their**", "dort – ihr (mehrere Personen)", "in t**here** steckt **here**: beides sind Orte"]
+    ] } },
+    { "tip": "Passt eine Zahl in die Lücke? Dann ist es **two** oder **four**." }
+  ],
+  "exercises": [
+    { "type": "choice", "q": "We go ___ school by bus.", "de": "Wir fahren mit dem Bus zur Schule.", "options": ["to", "too", "two"], "answer": "to", "recall": true, "say": true, "explain": "Richtung = **to**: to school." },
+    { "type": "choice", "q": "My cat has got ___ toys.", "de": "Meine Katze hat zwei Spielzeuge.", "options": ["two", "too", "to"], "answer": "two", "recall": true, "say": true, "explain": "Die Zahl 2 = **two**, mit tw wie in twelve." },
+    { "type": "choice", "q": "This bag is ___ big.", "de": "Diese Tasche ist zu groß.", "options": ["too", "to", "two"], "answer": "too", "recall": true, "say": true, "explain": "zu groß, also zu viel = **too**, mit einem o mehr." },
+    { "type": "choice", "q": "I like basketball, ___.", "de": "Ich mag auch Basketball.", "options": ["too", "two", "to"], "answer": "too", "recall": true, "say": true, "explain": "auch = **too**. Es steht am Ende des Satzes." },
+    { "type": "input", "q": "Tom is ten, and I'm ten, ___.", "de": "Tom ist zehn, und ich bin auch zehn.", "answer": "too", "say": true, "explain": "auch = **too**, mit zwei o." },
+    { "type": "input", "q": "Let's go ___ the park.", "de": "Lass uns in den Park gehen.", "answer": "to", "say": true, "explain": "Richtung = **to**: to the park." },
+    { "type": "input", "q": "There are ___ birds in the tree.", "de": "Im Baum sind zwei Vögel.", "answer": "two", "say": true, "explain": "Die Zahl 2 = **two**." },
+
+    { "type": "choice", "q": "There is ___ milk in the fridge.", "de": "Im Kühlschrank ist keine Milch.", "options": ["no", "now", "know", "not"], "answer": "no", "recall": true, "say": true, "explain": "kein, keine = **no**." },
+    { "type": "choice", "q": "We are at home ___.", "de": "Wir sind jetzt zu Hause.", "options": ["now", "no", "know", "new"], "answer": "now", "recall": true, "say": true, "explain": "jetzt = **now**. Es reimt sich auf cow." },
+    { "type": "choice", "q": "I ___ the answer.", "de": "Ich weiß die Antwort.", "options": ["know", "no", "now", "new"], "answer": "know", "recall": true, "say": true, "explain": "wissen = **know**. Das k ist stumm, darum klingt es wie no." },
+    { "type": "input", "q": "Do you ___ my friend Ben?", "de": "Kennst du meinen Freund Ben?", "answer": "know", "say": true, "explain": "kennen = **know**, mit stummem k." },
+    { "type": "input", "q": "It's raining ___.", "de": "Es regnet jetzt.", "answer": "now", "say": true, "explain": "jetzt = **now**." },
+
+    { "type": "choice", "q": "I'm ___ happy!", "de": "Ich bin so glücklich!", "options": ["so", "sow", "saw"], "answer": "so", "recall": true, "say": true, "explain": "so glücklich = **so** happy, wie im Deutschen." },
+    { "type": "choice", "q": "In spring we ___ seeds in the garden.", "de": "Im Frühling säen wir Samen im Garten.", "options": ["sow", "so", "saw"], "answer": "sow", "recall": true, "speak": false, "explain": "säen = **sow**. Es klingt wie so." },
+    { "type": "input", "q": "Farmers ___ seeds.", "de": "Bauern säen Samen.", "answer": "sow", "speak": false, "explain": "säen = **sow**, mit w am Ende." },
+
+    { "type": "choice", "q": "This present is ___ you.", "de": "Dieses Geschenk ist für dich.", "options": ["for", "four", "from"], "answer": "for", "recall": true, "say": true, "explain": "für = **for**. four ist die Zahl 4." },
+    { "type": "choice", "q": "A dog has got ___ legs.", "de": "Ein Hund hat vier Beine.", "options": ["four", "for", "five"], "answer": "four", "recall": true, "say": true, "explain": "Die Zahl 4 = **four**, mit ou." },
+    { "type": "choice", "q": "Can you ___ the music?", "de": "Kannst du die Musik hören?", "options": ["hear", "here", "her"], "answer": "hear", "recall": true, "say": true, "explain": "hören = **hear**. Darin steckt ear, das Ohr." },
+    { "type": "choice", "q": "Come ___, please.", "de": "Komm bitte hierher.", "options": ["here", "hear", "her"], "answer": "here", "recall": true, "say": true, "explain": "hier, hierher = **here**." },
+    { "type": "choice", "q": "We swim in the ___.", "de": "Wir schwimmen im Meer.", "options": ["sea", "see", "she"], "answer": "sea", "recall": true, "say": true, "explain": "das Meer = **sea**, wie in seagull (Möwe)." },
+    { "type": "choice", "q": "I can ___ a big ship.", "de": "Ich kann ein großes Schiff sehen.", "options": ["see", "sea", "she"], "answer": "see", "recall": true, "say": true, "explain": "sehen = **see**, mit zwei e wie zwei Augen." },
+    { "type": "choice", "q": "I ___ a letter to my grandma.", "de": "Ich schreibe meiner Oma einen Brief.", "options": ["write", "right", "white"], "answer": "write", "recall": true, "say": true, "explain": "schreiben = **write**. Das w ist stumm." },
+    { "type": "choice", "q": "Your answer is ___.", "de": "Deine Antwort ist richtig.", "options": ["right", "write", "white"], "answer": "right", "recall": true, "say": true, "explain": "richtig = **right**. write heißt schreiben." },
+    { "type": "choice", "q": "Tom and Mia love ___ dog.", "de": "Tom und Mia lieben ihren Hund.", "options": ["their", "there", "they"], "answer": "their", "recall": true, "say": true, "explain": "Der Hund gehört Tom und Mia: **their** dog." },
+    { "type": "choice", "q": "Look, my bike is over ___.", "de": "Schau, mein Fahrrad ist da drüben.", "options": ["there", "their", "they"], "answer": "there", "recall": true, "say": true, "explain": "dort, da drüben = **there**. Darin steckt here: beides sind Orte." },
+
+    { "type": "choice", "task": "Welches Wort klingt genauso?", "q": "**know**", "audio": "know", "options": ["no", "now", "new", "knee"], "answer": "no", "explain": "Das k in **know** ist stumm. Darum klingt es wie **no**." },
+    { "type": "choice", "task": "Welches Wort reimt sich?", "q": "**now**", "audio": "now", "options": ["cow", "know", "no", "snow"], "answer": "cow", "explain": "**now** reimt sich auf **cow**. know, no und snow reimen sich untereinander." },
+    { "type": "choice", "task": "Welcher Satz ist richtig geschrieben?", "q": "Ich habe auch zwei Katzen.", "options": ["I have two cats, too.", "I have too cats, two.", "I have to cats, too.", "I have two cats, to."], "answer": "I have two cats, too.", "explain": "zwei = **two**, auch = **too**." },
+    { "type": "choice", "task": "Welcher Satz ist richtig geschrieben?", "q": "Jetzt weiß ich es.", "options": ["Now I know it.", "No I know it.", "Now I no it.", "Know I now it."], "answer": "Now I know it.", "explain": "jetzt = **now**, wissen = **know**." },
+    { "type": "choice", "task": "Welcher Satz ist richtig geschrieben?", "q": "Ich kann dich hier hören.", "options": ["I can hear you here.", "I can here you hear.", "I can hear you hear.", "I can here you here."], "answer": "I can hear you here.", "explain": "hören = **hear** (mit ear, dem Ohr), hier = **here**." }
+  ]
+}
